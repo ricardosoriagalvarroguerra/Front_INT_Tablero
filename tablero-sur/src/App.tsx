@@ -20,9 +20,9 @@ const COMUNES = [
 ];
 const TECLA: Record<string, Iso> = { p: 'PRY', a: 'ARG', b: 'BRA' };
 
-/** #arg/fiscal → país y pestaña (enlace directo). */
+/** #arg-fiscal → país y pestaña (enlace directo). */
 function deHash(): { iso: Iso; tab: string } {
-  const [p, t] = window.location.hash.replace('#', '').split('/');
+  const [p, t] = window.location.hash.replace('#', '').split(/[-/]/);
   const iso = ISOS.find((x) => x.toLowerCase() === p) ?? 'PRY';
   const ids = [...PAISES[iso].pestanas.map((x) => x.id), ...COMUNES.map((x) => x.id)];
   return { iso, tab: ids.includes(t) ? t : 'resumen' };
@@ -53,8 +53,8 @@ export default function App() {
     try { localStorage.setItem('sur_tema', oscuro ? 'dark' : 'light'); } catch { /* sin almacenamiento */ }
   }, [oscuro]);
   useEffect(() => {
-    const h = `#${iso.toLowerCase()}/${tab}`;
-    if (window.location.hash !== h) history.replaceState(null, '', h);
+    const h = `#${iso.toLowerCase()}-${tab}`;
+    if (window.location.hash !== h) { try { history.replaceState(null, '', h); } catch { /* marco sin historial */ } }
     document.title = `${NOMBRE[iso]} · Tablero Sur`;
   }, [iso, tab]);
   // En el móvil las pestañas se desplazan en horizontal: la activa siempre queda a la vista.

@@ -32,7 +32,7 @@ cualquier carpeta o alojamiento estático.
 | **Biblioteca** | Todos los gráficos con búsqueda, tabla, CSV, lectura y fuente |
 
 Atajos: `P` `A` `B` país · `1`–`8`, `H`, `0` pestañas · `/` buscar · `N` nota imprimible · `F` fuentes · `D` tema.
-Enlace directo: `#arg/fiscal`.
+Enlace directo: `#arg-fiscal`.
 
 ## Datos: de dónde salen y qué límites tienen
 
