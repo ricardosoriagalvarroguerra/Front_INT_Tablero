@@ -35,7 +35,9 @@ export function useDatos(): { d: Datos; cargando: boolean; recargar: () => void 
     put('fx', api.fx(c.signal));
     put('comercio', api.comercio(c.signal));
     put('conflictos', api.conflictos(c.signal));
-    put('agenda', api.calendario(c.signal));
+    // El API incluye los últimos siete días; la agenda sólo muestra lo que viene.
+    const hoy = new Date().toISOString().slice(0, 10);
+    put('agenda', api.calendario(c.signal).then((x) => x.filter((e) => e.fecha.slice(0, 10) >= hoy)));
     put('fuentes', api.fuentes(c.signal));
     put('agregados', api.agregados(c.signal));
     put('pulso', api.pulso(c.signal));

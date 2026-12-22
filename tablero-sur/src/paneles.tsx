@@ -39,7 +39,9 @@ function Noticias({ iso }: { iso: Iso }) {
   )} />;
 }
 function Agenda({ iso }: { iso: Iso }) {
-  const h = DATOS[iso].agenda;
+  const hoy = new Date().toISOString();
+  const h = DATOS[iso].agenda.filter((x) => x.fecha >= hoy.slice(0, x.fecha.length)); // lo vencido sale solo
+  if (!h.length) return <div className="row subtle">Sin fechas confirmadas.</div>;
   return <FitList items={h} rowH={30} render={(x) => (
     <div key={x.fecha + x.evento} className="row" style={{ justifyContent: 'flex-start' }}>
       <span className="subtle num shrink-0" style={{ width: 62 }}>{x.fecha.length === 10 ? fecha(x.fecha, true) : fecha(x.fecha).replace(' 2027', '')}</span>
