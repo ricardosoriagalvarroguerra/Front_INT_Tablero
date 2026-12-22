@@ -1,4 +1,5 @@
-// Tablero Sur — tres países, el mismo sistema. Una pantalla por pestaña, sin scroll de página en escritorio.
+// Tableros PRY, ARG y BRA: un mismo código, un despliegue por país (VITE_PAIS).
+// Sin VITE_PAIS se ven los tres juntos con un selector: es el modo de trabajo. Una pantalla por pestaña, sin scroll de página en escritorio.
 
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Iso } from './tipos';
@@ -18,12 +19,15 @@ const COMUNES = [
   { id: 'historico', label: 'Histórico', key: 'h' },
   { id: 'biblioteca', label: 'Biblioteca de gráficos', key: '0' },
 ];
+/** País de este despliegue; nulo en el modo de trabajo. */
+const UNICO: Iso | null = ISOS.find((x) => x === import.meta.env.VITE_PAIS) ?? null;
 const TECLA: Record<string, Iso> = { p: 'PRY', a: 'ARG', b: 'BRA' };
 
-/** #arg-fiscal → país y pestaña (enlace directo). */
+/** Enlace directo: #fiscal en el tablero de un país, #arg-fiscal en el modo de trabajo. */
 function deHash(): { iso: Iso; tab: string } {
-  const [p, t] = window.location.hash.replace('#', '').split(/[-/]/);
-  const iso = ISOS.find((x) => x.toLowerCase() === p) ?? 'PRY';
+  const h = window.location.hash.replace('#', '').split(/[-/]/);
+  const t = h[h.length - 1];
+  const iso = UNICO ?? ISOS.find((x) => x.toLowerCase() === h[0]) ?? 'PRY';
   const ids = [...PAISES[iso].pestanas.map((x) => x.id), ...COMUNES.map((x) => x.id)];
   return { iso, tab: ids.includes(t) ? t : 'resumen' };
 }
@@ -53,9 +57,9 @@ export default function App() {
     try { localStorage.setItem('sur_tema', oscuro ? 'dark' : 'light'); } catch { /* sin almacenamiento */ }
   }, [oscuro]);
   useEffect(() => {
-    const h = `#${iso.toLowerCase()}-${tab}`;
+    const h = UNICO ? `#${tab}` : `#${iso.toLowerCase()}-${tab}`;
     if (window.location.hash !== h) { try { history.replaceState(null, '', h); } catch { /* marco sin historial */ } }
-    document.title = `${NOMBRE[iso]} · Tablero Sur`;
+    document.title = `Tablero ${iso} · Economía de ${NOMBRE[iso]}`;
   }, [iso, tab]);
   // En el móvil las pestañas se desplazan en horizontal: la activa siempre queda a la vista.
   useEffect(() => { document.getElementById(`tab-${tab}`)?.scrollIntoView({ block: 'nearest', inline: 'center' }); }, [tab, iso]);
@@ -71,7 +75,7 @@ export default function App() {
       const k = e.key.toLowerCase();
       const dest = tabs.find((x) => x.key === k);
       if (dest) setTab(dest.id);
-      else if (TECLA[k]) setPais(TECLA[k]);
+      else if (!UNICO && TECLA[k]) setPais(TECLA[k]);
       else if (k === '/') busca.current?.focus();
       else if (k === 'd') setOscuro((x) => !x);
       else if (k === 'n') setCapa('nota');
@@ -92,12 +96,12 @@ export default function App() {
     <div className="app">
       <header className="top">
         <div className="brand">
-          <h1>Tablero Sur</h1>
-          <p>Economía {d.gentilicio} · datos al <b>{fechaCorta(DATOS[iso].corte)}</b></p>
+          <h1>Tablero {iso}</h1>
+          <p>Economía de {NOMBRE[iso]} · datos al <b>{fechaCorta(DATOS[iso].corte)}</b></p>
         </div>
-        <nav className="paises" aria-label="País">
+        {!UNICO && <nav className="paises" aria-label="País">
           {ISOS.map((p) => <button key={p} aria-pressed={p === iso} title={`${NOMBRE[p]} [${NOMBRE[p][0]}]`} onClick={() => setPais(p)}>{NOMBRE[p]}</button>)}
-        </nav>
+        </nav>}
         <div className="flex-1" />
         <label className="search" title="Buscar gráficos [/]">
           <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden style={{ color: 'var(--fg-3)' }}><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" strokeWidth="1.5" /><line x1="11" y1="11" x2="15" y2="15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>

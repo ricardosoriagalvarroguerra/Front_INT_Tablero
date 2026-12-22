@@ -1,6 +1,6 @@
-# Tablero Sur · Paraguay, Argentina y Brasil
+# Tableros PRY, ARG y BRA
 
-Tres economías con el mismo sistema: coyuntura, series históricas, comparación regional y análisis
+Tres tableros independientes —Paraguay, Argentina y Brasil— que comparten código: coyuntura, series históricas, comparación regional y análisis
 propio de cada país. Cada pestaña abre con su conclusión y debajo muestra los gráficos que la sostienen.
 
 Comparte el diseño **«tinta sobre papel»** de los tableros URU, BOL e INT: una sola tinta, sin cajas,
@@ -15,6 +15,25 @@ npm run dev        # http://localhost:5190
 npm run build      # revisa tipos y deja la versión estática en dist/
 npm run verificar  # paneles, fuentes, y series que coinciden con sus indicadores
 ```
+
+## Un despliegue por país
+
+La variable `VITE_PAIS` decide qué tablero se compila. Cada uno sale con su nombre, sin selector de país y
+con su propio enlace. Sin la variable se ven los tres juntos, que es el modo de trabajo.
+
+```bash
+VITE_PAIS=PRY npm run build   # Tablero PRY · también ARG o BRA; otro valor frena el build
+```
+
+En Railway, un servicio por tablero, todos desde este repositorio:
+
+| Servicio | Root directory | Variable |
+|---|---|---|
+| Tablero PRY | `/tablero-sur` | `VITE_PAIS=PRY` |
+| Tablero ARG | `/tablero-sur` | `VITE_PAIS=ARG` |
+| Tablero BRA | `/tablero-sur` | `VITE_PAIS=BRA` |
+
+La variable se lee al compilar: si se cambia, hay que volver a desplegar.
 
 No necesita backend: los datos viajan en `src/datos/`. `dist/` usa rutas relativas y sirve desde
 cualquier carpeta o alojamiento estático.
@@ -31,8 +50,8 @@ cualquier carpeta o alojamiento estático.
 | **Histórico** | Década por década, año por año, y nueve series largas desde 1980 |
 | **Biblioteca** | Todos los gráficos con búsqueda, tabla, CSV, lectura y fuente |
 
-Atajos: `P` `A` `B` país · `1`–`8`, `H`, `0` pestañas · `/` buscar · `N` nota imprimible · `F` fuentes · `D` tema.
-Enlace directo: `#arg-fiscal`.
+Atajos: `1`–`8`, `H`, `0` pestañas · `/` buscar · `N` nota imprimible · `F` fuentes · `D` tema.
+Enlace directo a una pestaña: `#fiscal`. En el modo de trabajo, `P` `A` `B` cambian de país y el enlace es `#arg-fiscal`.
 
 ## Datos: de dónde salen y qué límites tienen
 

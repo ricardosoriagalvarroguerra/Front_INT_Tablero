@@ -45,7 +45,7 @@ export interface PestanaDef {
   paneles: Record<string, RefPanel>;
 }
 export interface PaisDef {
-  iso: Iso; nombre: string; gentilicio: string;
+  iso: Iso; nombre: string;
   pestanas: PestanaDef[];
   puntos: string[];
   riesgos: Riesgo[];

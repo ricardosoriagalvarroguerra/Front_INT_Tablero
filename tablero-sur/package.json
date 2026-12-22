@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Tablero Sur — economía de Paraguay, Argentina y Brasil: coyuntura, series históricas y análisis por país.",
+  "description": "Tableros PRY, ARG y BRA: economía de Paraguay, Argentina y Brasil. Un mismo código, un despliegue por país (VITE_PAIS).",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

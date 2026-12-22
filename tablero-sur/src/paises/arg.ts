@@ -2,7 +2,7 @@ import type { PaisDef } from '../tipos';
 
 /** Argentina: ancla fiscal, recesión y un calendario de pagos exigente. Lectura al 22 de diciembre de 2026. */
 export const ARG: PaisDef = {
-  iso: 'ARG', nombre: 'Argentina', gentilicio: 'argentina',
+  iso: 'ARG', nombre: 'Argentina',
   puntos: [
     'La inflación mensual bajó a 1,5% en noviembre. Doce meses a ese ritmo dan 19,6%: casi exactamente el 20% que el FMI espera para 2027.',
     'La economía está en recesión técnica: −1,0% y −1,6% en el segundo y tercer trimestre. La inversión cae 11,3% interanual y el desempleo sube a 8,3%.',

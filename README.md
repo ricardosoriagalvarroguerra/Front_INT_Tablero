@@ -12,8 +12,8 @@ ocre identifican series). En escritorio cada pestaña entra completa en la venta
 > fecha de corte. Si una fuente falla, la UI lo muestra como `s/d` / "fuente
 > caída" — nunca se rellena. Ver [`docs/SOURCES.md`](docs/SOURCES.md).
 
-> **[`tablero-sur/`](tablero-sur/README.md)** — tablero aparte, sin backend, con Paraguay, Argentina y
-> Brasil en detalle: coyuntura, historia desde 2015, comparación y análisis por país.
+> **[`tablero-sur/`](tablero-sur/README.md)** — tres tableros independientes, sin backend, para Paraguay,
+> Argentina y Brasil: coyuntura, historia desde 1980, comparación y análisis. Cada uno se despliega por separado.
 
 ## Stack y decisiones
 

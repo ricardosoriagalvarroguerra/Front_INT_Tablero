@@ -2,7 +2,7 @@ import type { PaisDef } from '../tipos';
 
 /** Brasil: tasa alta, deuda que crece sola. Lectura al 22 de diciembre de 2026. */
 export const BRA: PaisDef = {
-  iso: 'BRA', nombre: 'Brasil', gentilicio: 'brasileña',
+  iso: 'BRA', nombre: 'Brasil',
   meta: { centro: 3, piso: 1.5, techo: 4.5, label: 'meta 3% ± 1,5' },
   puntos: [
     'Los intereses cuestan 9,0% del PIB al año; el déficit primario, 0,4%. Casi todo el desequilibrio brasileño es financiero.',

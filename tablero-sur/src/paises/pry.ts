@@ -2,7 +2,7 @@ import type { PaisDef } from '../tipos';
 
 /** Paraguay: el alumno ordenado que descubre un riesgo bancario. Lectura al 22 de diciembre de 2026. */
 export const PRY: PaisDef = {
-  iso: 'PRY', nombre: 'Paraguay', gentilicio: 'paraguaya',
+  iso: 'PRY', nombre: 'Paraguay',
   meta: { centro: 3.5, piso: 1.5, techo: 5.5, label: 'meta 3,5% ± 2' },
   puntos: [
     'La economía se frenaba antes de la crisis: creció 7,3% interanual en el primer trimestre, 4,0% en el segundo y 1,5% en octubre, un mes antes de Ueno.',
