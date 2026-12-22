@@ -123,6 +123,13 @@ function LinePlot({
           .y1((d) => y(d[1] as number))
           .curve(curve === 'step' ? curveStepAfter : curveLinear)(series[0].values.map((v, i) => [i, v] as [number, number | null])) ?? ''
       : '';
+    // Series mensuales de más de seis años: el eje marca años, no meses sueltos.
+    let anios: { v: number; px: number }[] | null = null;
+    if (xs && /^[a-z]{3} \d\d/.test(labels[0]) && pos[N - 1] - pos[0] > 6) {
+      const paso = [1, 2, 3, 5, 10].find((k) => (sx(k) - sx(0)) >= textW('2000') + 14) ?? 10;
+      anios = [];
+      for (let a = Math.ceil(pos[0]); a <= pos[N - 1]; a++) if (a % paso === 0 && sx(a) >= pl + 4 && sx(a) < w - pr - 12) anios.push({ v: a, px: sx(a) });
+    }
     // Etiquetas del eje X sin solaparse; la última siempre visible (pasada voraz desde el final).
     const lw = Math.max(...labels.map((l) => textW(l))) + 10;
     const cap = Math.max(1, Math.floor((w - pl - pr) / lw));
@@ -145,7 +152,31 @@ function LinePlot({
         edge = a;
       }
     }
-    return { x, cerca, y, ticks, tf, vf, pl, pr, paths, area: areaPath, xl, lastIdx, shownEnds, pt, pb };
+    // Entre dos datos separados por un hueco, un punteado tenue: el hueco se ve, pero la vista no se pierde.
+    const puentes = series.map((s) => {
+      const k = s.values.flatMap((v, i) => (v != null ? [i] : []));
+      return k.slice(1).flatMap((b, j) => (b - k[j] > 1 ? [`M${x(k[j])},${y(s.values[k[j]]!)}L${x(b)},${y(s.values[b]!)}`] : [])).join('');
+    });
+    // Una referencia lleva rótulo sólo donde no pisa ninguna línea.
+    const libre = refs.map((r) => {
+      const tw = textW(r.label, 10.5);
+      const top = y(r.value) - 15;
+      const bot = y(r.value) + 1;
+      if (!r.label) return null;
+      for (let x0 = pl + 4; x0 + tw <= w - pr; x0 += 8) {
+        const choca = series.some((s) => s.values.some((v, i) => {
+          if (v == null) return false;
+          const j = s.values[i + 1] == null ? i : i + 1;
+          const [xa, xb] = [x(i), x(j)];
+          if (xb < x0 - 4 || xa > x0 + tw + 4) return false;
+          const [ya, yb] = [y(v), y(s.values[j]!)];
+          return Math.max(ya, yb) > top && Math.min(ya, yb) < bot;
+        }));
+        if (!choca) return x0;
+      }
+      return null;
+    });
+    return { anios, puentes, libre, x, cerca, y, ticks, tf, vf, pl, pr, paths, area: areaPath, xl, lastIdx, shownEnds, pt, pb };
   }, [labels, xs, series, fmt, tickFmt, band, refs, zero, curve, domain, tickOverride, endLabels, area, log, w, h]);
 
   const { x, y } = g;
@@ -178,9 +209,6 @@ function LinePlot({
     });
   }
 
-  // El rótulo de una referencia va en el extremo donde la línea queda más lejos.
-  const vs = series[0]?.values.filter((v): v is number => v != null) ?? [];
-  const izq = (r: number) => vs.length > 1 && Math.abs(vs[0] - r) > Math.abs(vs[vs.length - 1] - r) * 1.2;
   return (
     <svg width={w} height={h} className="block select-none" style={{ overflow: 'visible' }} role="img">
       {shadeFrom != null && shadeFrom < N && (
@@ -211,17 +239,20 @@ function LinePlot({
           </text>
         </g>
       ))}
-      {refs.map((r) => (
+      {refs.map((r, k) => (
         <g key={r.label}>
           <line x1={g.pl} x2={w - g.pr + 4} y1={y(r.value)} y2={y(r.value)} strokeWidth="1" strokeDasharray="3 3" style={{ stroke: 'var(--axis-cur)' }} />
-          {!small && (
-            <text x={izq(r.value) ? g.pl + 4 : w - g.pr + 2} y={y(r.value) - 4} textAnchor={izq(r.value) ? 'start' : 'end'} fontSize="10.5" style={{ fill: 'var(--fg-3)' }}>
+          {!small && g.libre[k] != null && (
+            <text x={g.libre[k]!} y={y(r.value) - 4} fontSize="10.5" style={{ fill: 'var(--fg-3)' }}>
               {r.label}
             </text>
           )}
         </g>
       ))}
-      {labels.map((l, i) =>
+      {g.anios?.map((a) => (
+        <text key={a.v} x={a.px} y={h - 5} textAnchor="middle" fontSize="11" className="num" style={{ fill: 'var(--fg-3)' }}>{a.v}</text>
+      ))}
+      {!g.anios && labels.map((l, i) =>
         g.xl[i] ? (
           <text key={i} x={x(i)} y={h - 5} textAnchor={N === 1 ? 'middle' : i === 0 ? 'start' : i === N - 1 ? 'end' : 'middle'} dx={N > 1 && i === 0 ? -4 : 0} fontSize="11" className="num" style={{ fill: i === N - 1 ? 'var(--fg-2)' : 'var(--fg-3)' }}>
             {l}
@@ -233,6 +264,7 @@ function LinePlot({
       {[...series.keys()].reverse().map((i) => (
         <path key={i} d={g.paths[i]} strokeWidth={i === 0 ? 2 : 1.6} strokeDasharray={series[i].dash ? '4 3' : undefined} strokeLinejoin="round" strokeLinecap="round" style={{ fill: 'none', stroke: colorOf(i) }} />
       ))}
+      {g.puentes.map((d, i) => d && <path key={`p${i}`} d={d} strokeWidth="1.2" strokeDasharray="1.5 3.5" strokeLinecap="round" style={{ fill: 'none', stroke: colorOf(i), opacity: 0.6 }} />)}
       {/* Dato aislado entre dos huecos: se marca con un punto para que no desaparezca. */}
       {series.map((s, i) => s.values.map((v, k) => (v != null && s.values[k - 1] == null && s.values[k + 1] == null && k !== g.lastIdx[i] ? <circle key={`${i}-${k}`} cx={x(k)} cy={y(v)} r="2.4" style={{ fill: colorOf(i) }} /> : null)))}
       {series.map((s, i) => {

@@ -42,7 +42,7 @@ function Grid({ cols: todas, rows: all, fmt, onPick, w, h }: HeatGridProps & { w
   return (
     <svg width={w} height={head + rh * rows.length} className="block select-none" role="img">
       {cols.map((c, j) => (
-        <text key={c.id} x={lw + cw * (j + 1) - (textW(c.label, 11) > cw - 12 ? 2 : 8)} y={12} textAnchor="end" fontSize="11" style={{ fill: 'var(--fg-3)' }}>{cut(c.label, cw - 4)}</text>
+        <text key={c.id} x={lw + cw * (j + 1) - (textW(c.label, 11) > cw - 12 ? 2 : 8)} y={12} textAnchor="end" fontSize="11" style={{ fill: 'var(--fg-3)' }}>{cut(c.label, cw - 1)}</text>
       ))}
       {rows.map((r, i) => (
         <g key={r.id} transform={`translate(0 ${head + i * rh})`} opacity={hi && hi !== r.id ? 0.5 : 1} style={{ cursor: onPick ? 'pointer' : 'default' }} onClick={() => onPick?.(r.id)}

@@ -43,8 +43,9 @@ export function Pestana({ c, t }: { c: Ctx; t: PestanaDef }) {
 export function Comparar({ c }: { c: Ctx }) {
   const [id, setId] = useState('pib');
   const [anio, setAnio] = useState<number>(WEO.proy);
+  const [larga, setLarga] = useState(false);
   const I = IND_WEO.find((i) => i.id === id)!;
-  const def = c.C[`cmp_${id}`];
+  const def = c.C[`cmp_${id}${larga ? '_l' : ''}`];
   const anios = useMemo(() => [...new Set(SUDAMERICA.flatMap((p) => weo(p, id).filter((x) => x[0] >= 2015 && x[0] <= WEO.proy + 5).map((x) => x[0])))].sort(), [id]);
   const filas = SUDAMERICA.flatMap((p) => { const v = weoV(p, id, anio); return v == null ? [] : [{ label: NOMBRE[p], value: v, strong: p === c.iso, color: (ISOS as string[]).includes(p) ? COLOR[p as Iso] : 'var(--axis)' }]; }).sort((a, b) => (I.pol === 'up' ? b.value - a.value : a.value - b.value));
   const neg = filas.some((f) => f.value < 0);
@@ -53,7 +54,7 @@ export function Comparar({ c }: { c: Ctx }) {
       <Lead title={c.d.comparar.titulo}>{c.d.comparar.bajada}</Lead>
       <Panel area="a" title={I.label} meta={def?.fecha} mh={320} onTitle={def ? () => c.open(def.id) : undefined}>
         <div className="absolute inset-0 flex flex-col gap-2">
-          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Indicador">{IND_WEO.map((i) => <button key={i.id} className="chip" aria-pressed={i.id === id} onClick={() => setId(i.id)}>{i.corto}</button>)}</div>
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Indicador">{IND_WEO.map((i) => <button key={i.id} className="chip" aria-pressed={i.id === id} onClick={() => setId(i.id)}>{i.corto}</button>)}<span className="flex-1" /><button className="chip" aria-pressed={larga} onClick={() => setLarga((x) => !x)}>Desde 1980</button></div>
           <div className="relative flex-1 min-h-0">{def && <Grafico s={def.spec} />}</div>
         </div>
       </Panel>
@@ -80,13 +81,16 @@ export function Analisis({ c }: { c: Ctx }) {
   );
 }
 
+/** Títulos cortos para los paneles chicos. */
+const TITULO: Record<string, string> = { convergencia: 'Ingreso, % del de EE. UU.', cmp_pobreza: 'Pobreza, US$ 8,30 por día', fiscal_largo: 'Resultado fiscal', deuda_larga: 'Deuda pública', tcr: 'Tipo de cambio real', ipc_largo: 'Inflación, escala log' };
 export function Historico({ c }: { c: Ctx }) {
   const A = ['a', 'b', 'd', 'e', 'f', 'g', 'i', 'j', 'k'];
   return (
-    <TabGrid areas={['lead lead lead lead', 'r a b d', 'r e f g', 'r i j k']} cols="minmax(0, 1.35fr) repeat(3, minmax(0, 1fr))" rows="auto repeat(3, minmax(0, 1fr))">
+    <TabGrid areas={['lead lead lead lead', 'z a b d', 'r e f g', 'r i j k']} cols="minmax(0, 1.3fr) repeat(3, minmax(0, 1fr))" rows="auto minmax(0, 0.92fr) repeat(2, minmax(0, 1fr))" min={740}>
       <Lead title={c.d.historia.titulo}>{c.d.historia.bajada}</Lead>
-      <P c={c} area="r" r={{ id: 'radiografia', meta: '% · * proyección', mh: 360 }} />
-      {c.d.historico.slice(0, 9).map((id, i) => <P key={id} c={c} area={A[i]} r={{ id, mh: 200, titulo: id === 'tasa_larga' ? 'Tasa de política' : undefined }} />)}
+      <P c={c} area="z" r={{ id: 'decadas', titulo: 'Década por década', meta: 'promedios, %', mh: 220 }} />
+      <P c={c} area="r" r={{ id: 'radiografia', titulo: 'Año por año', meta: '% · * proyección', mh: 360 }} />
+      {c.d.historico.slice(0, 9).map((id, i) => <P key={id} c={c} area={A[i]} r={{ id, mh: 220, titulo: TITULO[id] }} />)}
     </TabGrid>
   );
 }

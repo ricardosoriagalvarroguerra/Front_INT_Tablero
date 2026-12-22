@@ -72,6 +72,10 @@ function ColPlot({ labels, values, fmt, tickFmt, color, refs = [], labelMode = '
     const lw = Math.max(...labels.map((l) => textW(l))) + 8;
     const step = Math.max(1, Math.ceil(lw / band));
     const xl = labels.map((_, i) => (N - 1 - i) % step === 0);
+    // La última etiqueta se corre hacia adentro si no entra: la anterior cede su lugar cuando quedan pegadas.
+    const uw = textW(labels[N - 1] ?? '');
+    const ux = Math.min(cx(N - 1), w - uw / 2 - 1) - uw / 2;
+    for (let i = 0; i < N - 1; i++) if (xl[i] && cx(i) + textW(labels[i]) / 2 + 7 > ux) xl[i] = false;
     return { y, ticks, tf, vf, pl, bw, band, cx, xl, pt, pb };
   }, [labels, values, fmt, tickFmt, refs, w, h]);
   const { y } = g;
@@ -94,6 +98,12 @@ function ColPlot({ labels, values, fmt, tickFmt, color, refs = [], labelMode = '
     }
     return null;
   };
+  // El valor de una columna positiva se apoya sobre la más alta de las que tiene debajo, para no pisarlas.
+  const techo = (v: number, i: number) => {
+    const tw = textW(g.vf(v), 11, 600);
+    const c = Math.max(g.pl + tw / 2, Math.min(g.cx(i), w - tw / 2 - 1));
+    return Math.min(...values.map((u, j) => (u != null && Math.abs(g.cx(j) - c) < tw / 2 + g.bw / 2 + 1 ? y(Math.max(0, u)) : Infinity)), y(v)) - 5;
+  };
   const colorOf = (v: number, i: number) => (color ? color(v, i) : i === N - 1 ? 'var(--fg)' : 'var(--axis-cur)');
 
   return (
@@ -115,7 +125,7 @@ function ColPlot({ labels, values, fmt, tickFmt, color, refs = [], labelMode = '
           <g key={i} opacity={hi == null || hi === i ? 1 : 0.55}>
             <path d={barPath(x, g.bw, y(0), y(v))} style={{ fill: colorOf(v, i), opacity: proj ? 0.45 : 1 }} />
             {show && hi == null && (
-              <text x={Math.max(g.pl + textW(g.vf(v), 11, 600) / 2, Math.min(g.cx(i), w - textW(g.vf(v), 11, 600) / 2 - 1))} y={v >= 0 ? y(v) - 5 : y(v) + 13} textAnchor="middle" fontSize="11" fontWeight="600" className="num" style={{ fill: 'var(--fg)' }}>
+              <text x={Math.max(g.pl + textW(g.vf(v), 11, 600) / 2, Math.min(g.cx(i), w - textW(g.vf(v), 11, 600) / 2 - 1))} y={v >= 0 ? techo(v, i) : y(v) + 13} textAnchor="middle" fontSize="11" fontWeight="600" className="num" style={{ fill: 'var(--fg)' }}>
                 {g.vf(v)}
               </text>
             )}

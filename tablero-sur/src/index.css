@@ -84,6 +84,8 @@ button, input, select { font: inherit; color: inherit; }
 @media (min-width: 1100px) and (min-height: 600px) {
   .app { height: 100vh; height: 100dvh; overflow: hidden; }
   .view { overflow: hidden; }
+  /* Salvo el Histórico en pantallas bajas: se desplaza antes que apretar doce gráficos. */
+  .view:has(.tab-grid.alta) { overflow-y: auto; }
 }
 
 header.top { display: flex; align-items: center; gap: 12px 24px; padding: 12px var(--px) 0; flex-wrap: wrap; }

@@ -3,11 +3,11 @@
 
 import type { Iso, PaisDef, Serie } from './tipos';
 import type { Spec } from './spec';
-import { COLOR, CORTO, DATOS, EMBI, IND_WEO, ISOS, NOMBRE, POL, SUDAMERICA, WEO, desvio, estabilizador, ind, media, mediana, periodo, semaforo, serie, sinSaltos, val, weo, weoV } from './datos';
+import { COLOR, CORTO, DATOS, EMBI, GLOBAL, IND_WEO, ISOS, NOMBRE, POL, SUDAMERICA, WEO, desvio, estabilizador, ind, media, mediana, periodo, semaforo, serie, sinSaltos, val, weo, weoV } from './datos';
 import { fechaCorta, n, sg } from './fmt';
 import { propios } from './propios';
 
-export const CATS = ['Precios y tasas', 'Actividad y empleo', 'Fiscal y deuda', 'Externo', 'Mercados', 'Agro, energía y banca', 'Análisis', 'Comparación'] as const;
+export const CATS = ['Precios y tasas', 'Actividad y empleo', 'Fiscal y deuda', 'Externo', 'Mercados', 'Agro, energía y banca', 'Análisis', 'Comparación', 'Historia larga'] as const;
 export type Cat = (typeof CATS)[number];
 
 export interface ChartDef {
@@ -52,7 +52,7 @@ export function catalogo(iso: Iso, def: PaisDef): ChartDef[] {
   // ── constructores ──────────────────────────────────────────────────────
   /** Serie anual del FMI en columnas, con proyecciones atenuadas. */
   const anualWeo = (id: string, ind: string, titulo: string, cat: Cat, nota: string, o: { desde?: number; hasta?: number; pol?: 'up' | 'down' | 'none'; prom?: boolean; fmt?: (v: number) => string; tags?: string[] } = {}) => {
-    const s = weo(iso, ind).filter((p) => p[0] >= (o.desde ?? 0) && p[0] <= (o.hasta ?? Y + 2));
+    const s = weo(iso, ind).filter((p) => p[0] >= (o.desde ?? 2015) && p[0] <= (o.hasta ?? Y + 2));
     if (s.length < 4) return;
     const corto = s.length <= 24;
     const vals = s.map((p) => p[1]);
@@ -107,19 +107,14 @@ export function catalogo(iso: Iso, def: PaisDef): ChartDef[] {
   if ((S('tasa_mensual')?.puntos[0][0] ?? '9') < '2020') linea('tasa_larga', [['tasa_mensual', 'Tasa de política']], `Tasa de política desde ${S('tasa_mensual')?.puntos[0][0].slice(0, 4) ?? ''}`, 'Precios y tasas', 'Tasa vigente cada mes.', { curve: 'step', tags: ['tasa', 'interés', 'historia'] });
   if (S('tasa_real')) linea('tasa_ipc', [['tasa_mensual', 'Tasa de política'], ['ipc_interanual', 'Inflación interanual', 'var(--c2)']], 'Tasa de política e inflación', 'Precios y tasas', 'La distancia entre las dos líneas es la tasa real.', { desde: S('ipc_interanual')?.puntos[0][0], tags: ['tasa', 'inflación', 'real'] });
   linea('tasa_real', [['tasa_real', 'Tasa real']], 'Tasa real de política', 'Precios y tasas', 'Tasa de política menos inflación de los últimos 12 meses (ex post).', { zero: true, area: true, tags: ['tasa', 'real'] });
-  {
-    // Larga historia de la inflación en escala logarítmica
-    const s = weo(iso, 'ipc').filter((p) => p[0] < Y + 1);
-    if (s.length > 20) add({ id: 'ipc_largo', titulo: 'Inflación en el largo plazo', cat: 'Precios y tasas', ...FMI, fecha: `${s[0][0]}–${Y}`, nota: 'Inflación promedio anual en escala logarítmica: cada marca multiplica por diez la anterior.', tags: ['inflación', 'historia', 'hiperinflación'], spec: { t: 'linea', log: true, labels: s.map((p) => String(p[0])), series: [{ name: nom, values: s.map((p) => p[1]) }], fmt: p1, tickFmt: (v) => n(v, 0) + '%' } });
-  }
   anualWeo('ipc_anual', 'ipc_cierre', 'Inflación a diciembre', 'Precios y tasas', 'Variación del IPC entre diciembres.', { prom: false, pol: 'down', tags: ['ipc', 'anual'] });
 
   // ── Actividad ─────────────────────────────────────────────────────────
   anualWeo('pib', 'pib', 'Crecimiento del PIB', 'Actividad y empleo', 'Variación anual del PIB real.', { pol: 'up', tags: ['crecimiento', 'actividad'] });
   barras('pib_trim', 'pib_interanual', 'PIB trimestral', 'Actividad y empleo', 'Variación frente al mismo trimestre del año anterior.', { fmt: p1, tags: ['crecimiento', 'trimestre'] });
-  barras('actividad', 'actividad_mensual', 'Actividad mensual', 'Actividad y empleo', 'Indicador mensual de actividad, variación interanual.', { fmt: p1, tags: ['actividad', 'emae', 'ibc-br', 'imaep'] });
+  barras('actividad', 'actividad_mensual', 'Actividad mensual', 'Actividad y empleo', 'Indicador mensual de actividad, variación interanual.', { fmt: p1, ultimos: 24, tags: ['actividad', 'emae', 'ibc-br', 'imaep'] });
   anualWeo('desempleo', 'desempleo', 'Desempleo', 'Actividad y empleo', 'Tasa de desempleo, promedio del año.', { tags: ['empleo', 'trabajo'] });
-  linea('desempleo_corto', [[S('desempleo_mensual') ? 'desempleo_mensual' : 'desempleo_trim', 'Desempleo']], 'Desempleo reciente', 'Actividad y empleo', 'Tasa de desempleo de la encuesta oficial de hogares.', { tags: ['empleo', 'trabajo'] });
+  linea('desempleo_corto', [[S('desempleo_mensual') ? 'desempleo_mensual' : 'desempleo_trim', 'Desempleo']], S('desempleo_mensual') ? 'Desempleo mensual desde 2012' : 'Desempleo reciente', 'Actividad y empleo', 'Tasa de desempleo de la encuesta oficial de hogares.', { tags: ['empleo', 'trabajo'] });
   if (S('pobreza_sem')) linea('pobreza', [['pobreza_sem', 'Pobreza']], 'Pobreza', 'Actividad y empleo', 'Personas bajo la línea de pobreza.', { tags: ['social'] });
   else barras('pobreza', 'pobreza', 'Pobreza', 'Actividad y empleo', 'Personas bajo la línea de pobreza.', { tags: ['social'] });
   {
@@ -225,7 +220,7 @@ export function catalogo(iso: Iso, def: PaisDef): ChartDef[] {
   const P = (D.proyecciones ?? []).filter((p) => !/superad/i.test(p.nota ?? ''));
   const casa = (f: string) => f.split(' · ')[0];
   const quien = (f: string) => (P.filter((p) => casa(p.fuente) === casa(f)).length > 1 ? `${casa(f)}, ${/\b(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)\b/.exec(f)?.[0] ?? ''}` : casa(f));
-  for (const [k, titulo, id] of [['pib', 'PIB 2026 y 2027 según cada fuente', 'proy_pib'], ['ipc', 'Inflación 2026 y 2027 según cada fuente', 'proy_ipc']] as const) {
+  for (const [k, titulo, id] of [['pib', 'PIB 2026 y 2027 por fuente', 'proy_pib'], ['ipc', 'Inflación 2026 y 2027 por fuente', 'proy_ipc']] as const) {
     const f = P.filter((p) => p[`${k}2026`] != null || p[`${k}2027`] != null);
     if (f.length < 2) continue;
     const vs = f.flatMap((p) => [p[`${k}2026`], p[`${k}2027`]]).filter((v): v is number => v != null);
@@ -235,12 +230,74 @@ export function catalogo(iso: Iso, def: PaisDef): ChartDef[] {
 
   // ── Comparación (iguales para los tres) ───────────────────────────────
   for (const i of IND_WEO) {
-    const ser = ISOS.map((c) => ({ name: NOMBRE[c], color: COLOR[c], s: new Map(weo(c, i.id).filter((p) => p[0] >= 2015)) }));
-    const lat = new Map(weo('LATAM', i.id).filter((p) => p[0] >= 2015));
+    for (const desde of [2015, 1980]) {
+      const ser = ISOS.map((c) => ({ name: NOMBRE[c], color: COLOR[c], s: new Map(weo(c, i.id).filter((p) => p[0] >= desde)) }));
+    const lat = new Map(weo('LATAM', i.id).filter((p) => p[0] >= desde));
     const an = [...new Set(ser.flatMap((x) => [...x.s.keys()]))].sort();
     if (an.length < 5) continue;
     const log = i.id === 'ipc_cierre';
-    add({ id: `cmp_${i.id}`, titulo: `${i.label}: tres países`, cat: 'Comparación', ...FMI, fecha: `${an[0]}–${an[an.length - 1]}`, nota: `${i.unidad === '%' ? 'En %' : 'En % del PIB'}.${log ? ' Escala logarítmica.' : ''} Zona sombreada: proyección del FMI.`, tags: ['comparación', 'región', i.id], spec: { t: 'linea', log, labels: an.map(String), series: [...ser.map((x) => ({ name: x.name, color: x.color, values: an.map((a) => x.s.get(a) ?? null) })), ...(lat.size ? [{ name: 'América Latina', color: 'var(--axis-cur)', dash: true, values: an.map((a) => lat.get(a) ?? null) }] : [])], shadeFrom: an.indexOf(Y), fmt: p1, tickFmt: (v) => n(v, 0), endLabels: 'all', zero: i.id === 'pib' } });
+    add({ id: `cmp_${i.id}${desde < 2015 ? '_l' : ''}`, titulo: `${i.label}: tres países${desde < 2015 ? ', historia larga' : ''}`, cat: 'Comparación', ...FMI, fecha: `${an[0]}–${an[an.length - 1]}`, nota: `${i.unidad === '%' ? 'En %' : 'En % del PIB'}.${log ? ' Escala logarítmica.' : ''} Zona sombreada: proyección del FMI.`, tags: ['comparación', 'región', i.id], spec: { t: 'linea', log, labels: an.map(String), series: [...ser.map((x) => ({ name: x.name, color: x.color, values: an.map((a) => x.s.get(a) ?? null) })), ...(lat.size ? [{ name: 'América Latina', color: 'var(--axis-cur)', dash: true, values: an.map((a) => lat.get(a) ?? null) }] : [])], shadeFrom: an.indexOf(Y), fmt: p1, tickFmt: (v) => n(v, 0), endLabels: 'all', zero: i.id === 'pib' } });
+    }
+  }
+  // ── Historia larga: desde 1980 o desde que la fuente publica ──────────
+  {
+    anualWeo('pib_largo', 'pib', 'Crecimiento desde 1980', 'Historia larga', 'Variación anual del PIB real.', { desde: 1980, pol: 'up', tags: ['historia', 'crecimiento'] });
+    anualWeo('fiscal_largo', 'fiscal', 'Resultado fiscal, serie larga', 'Historia larga', 'Gobierno general, en % del PIB.', { desde: 1980, pol: iso === 'BRA' ? 'none' : 'up', tags: ['historia', 'déficit'] });
+    anualWeo('deuda_larga', 'deuda', 'Deuda pública, serie larga', 'Historia larga', 'Deuda bruta, en % del PIB.', { desde: 1980, tags: ['historia', 'deuda'] });
+    anualWeo('externo_largo', 'cuenta_corriente', 'Cuenta corriente desde 1980', 'Historia larga', 'En % del PIB.', { desde: 1980, pol: 'up', tags: ['historia', 'externo'] });
+    anualWeo('desempleo_largo', 'desempleo', 'Desempleo, serie larga', 'Historia larga', 'Promedio del año.', { desde: 1980, tags: ['historia', 'empleo'] });
+    barras('reservas_largo', 'reservas_largo', 'Reservas desde 1980', 'Historia larga', 'Millones de dólares.', { tags: ['historia', 'reservas'] });
+    barras('exportaciones_largo', 'exportaciones_largo', 'Exportaciones de bienes desde 1980', 'Historia larga', `Millones de dólares corrientes.${iso === 'PRY' ? ' No incluye reexportaciones: por eso es menor que la cifra del BCP.' : ''}`, { tags: ['historia', 'comercio'] });
+    barras('ied', 'ied', 'Inversión extranjera directa', 'Historia larga', 'Entradas netas, en % del PIB.', { prom: true, tags: ['historia', 'inversión'] });
+    const tc = S('tcr') ? 'tcr' : 'tcr_anual';
+    const t = S(tc);
+    if (t) {
+      const m = media(t.puntos.filter((p) => p[0] >= '2003').map((p) => p[1]));
+      linea('tcr', [[tc, 'Tipo de cambio real']], '¿Está cara la moneda? Tipo de cambio real', 'Mercados', 'Precio de la moneda frente a las de sus socios, descontada la inflación.', { desde: '2003', refs: [{ value: m, label: `promedio desde 2003: ${n(m, 0)}` }], fmt: (v: number) => n(v, 0), tags: ['tipo de cambio', 'competitividad', 'real'] });
+    }
+    linea('selic_larga', [['selic_larga', 'Selic']], 'Selic desde 1999', 'Historia larga', 'Meta de la tasa básica.', { curve: 'step', zero: true, tags: ['tasa', 'historia'] });
+    linea('ahorro_intereses', [['primario_mensual', 'Resultado primario', 'var(--c2)'], ['intereses_mensual', 'Intereses', 'var(--fg)']], 'Lo que ahorra y lo que paga', 'Fiscal y deuda', 'Resultado primario del sector público e intereses de la deuda, en % del PIB. Hasta 2013 el ahorro cubría una buena parte de los intereses.', { zero: true, tags: ['primario', 'intereses', 'historia'] });
+    linea('deuda_mensual', [['deuda_mensual', 'Deuda bruta']], 'Deuda bruta, mes a mes', 'Fiscal y deuda', 'En % del PIB.', { tags: ['deuda', 'dbgg', 'mensual'] });
+
+    const lineas = (id: string, titulo: string, cat: Cat, nota: string, tags: string[], fuente: Pick<ChartDef, 'fuente' | 'url'>, vals: { name: string; color?: string; dash?: boolean; m: Map<number, number> }[], extra: Partial<Extract<Spec, { t: 'linea' }>>) => {
+      const an = [...new Set(vals.flatMap((v) => [...v.m.keys()]))].sort((a, b) => a - b);
+      if (an.length > 5) add({ id, titulo, cat, ...fuente, fecha: `${an[0]}–${an[an.length - 1]}`, nota, tags: ['historia', 'comparación', ...tags], spec: { t: 'linea', labels: an.map(String), xs: an, series: vals.map((v) => ({ name: v.name, color: v.color, dash: v.dash, values: an.map((a) => v.m.get(a) ?? null) })), endLabels: 'all', fmt: p1, tickFmt: (v) => n(v, 0), ...extra } });
+    };
+    const de = (id: string) => ISOS.map((c) => ({ name: NOMBRE[c], color: COLOR[c], m: new Map((serie(c, id)?.puntos ?? []).map((p) => [Number(p[0]), p[1]] as [number, number])) }));
+    const bm = (id: string) => ({ fuente: 'Banco Mundial', url: S(id)?.url });
+    lineas('ipc_largo', 'Inflación desde 1980', 'Historia larga', 'Deflactor del PIB, que existe para los tres países desde 1980. Escala logarítmica: de 10% en adelante, cada marca multiplica por diez la anterior.', ['hiperinflación', 'inflación'], bm('deflactor'), de('deflactor'), { log: true, tickFmt: (v) => `${n(v, 0)}%` });
+    lineas('cmp_pobreza', 'Pobreza con una misma vara', 'Historia larga', 'Personas que viven con menos de 8,30 dólares internacionales por día, en %. Es comparable entre países y distinta de las líneas nacionales. Argentina: sólo población urbana.', ['pobreza', 'social'], bm('pobreza_int'), de('pobreza_int'), { zero: true });
+    lineas('cmp_gini', 'Desigualdad del ingreso', 'Historia larga', 'Índice de Gini: 0 es igualdad total y 100, desigualdad total. Argentina: sólo población urbana.', ['gini', 'desigualdad', 'social'], bm('gini'), de('gini'), {});
+    const eeuu = new Map(weo('USA', 'pib_pc'));
+    lineas('convergencia', 'Ingreso por habitante frente a Estados Unidos', 'Historia larga', `PIB por habitante a paridad de poder adquisitivo, en % del de Estados Unidos. ${Y} es proyección del FMI.`, ['pib per cápita', 'convergencia', 'desarrollo'], FMI, ISOS.map((c) => ({ name: NOMBRE[c], color: COLOR[c], m: new Map(weo(c, 'pib_pc').filter((p) => p[0] <= Y && eeuu.has(p[0])).map((p) => [p[0], Math.round((p[1] / eeuu.get(p[0])!) * 1000) / 10] as [number, number])) })), { zero: true });
+    const cadena = (c: string) => { let v = 100; const m = new Map([[1980, 100]]); for (const [a, g] of weo(c, 'pib')) if (a > 1980 && a <= Y) { v *= 1 + g / 100; m.set(a, Math.round(v * 10) / 10); } return m; };
+    lineas('indice_largo', 'PIB real, 1980 = 100', 'Historia larga', `Encadena las tasas de crecimiento desde 1980. ${Y} es proyección del FMI.`, ['crecimiento', 'pib'], FMI, [...ISOS.map((c) => ({ name: NOMBRE[c], color: COLOR[c] as string, m: cadena(c) })), { name: 'América Latina', color: 'var(--axis-cur)', dash: true, m: cadena('LATAM') }], { fmt: (v) => n(v, 0) });
+
+    // Década por década: promedios; la inflación, en mediana, porque un solo año de hiperinflación arrastra el promedio.
+    const dec10 = [[1981, 1990], [1991, 2000], [2001, 2010], [2011, 2020], [2021, Y - 1]] as const;
+    const defl = new Map((S('deflactor')?.puntos ?? []).map((p) => [Number(p[0]), p[1]] as [number, number]));
+    const cols: { id: string; label: string; polarity: 'up' | 'down'; f: (a: number, b: number) => number | null }[] = [
+      { id: 'pib', label: 'PIB', polarity: 'up', f: (a, b) => { const g = weo(iso, 'pib').filter((p) => p[0] >= a && p[0] <= b); return g.length ? (g.reduce((x, p) => x * (1 + p[1] / 100), 1) ** (1 / g.length) - 1) * 100 : null; } },
+      { id: 'inf', label: 'Inflac.', polarity: 'down', f: (a, b) => mediana([...defl].filter((p) => p[0] >= a && p[0] <= b).map((p) => p[1])) },
+      ...(['desempleo', 'fiscal', 'deuda', 'cuenta_corriente'] as const).map((k) => ({ id: k, label: { desempleo: 'Desemp.', fiscal: 'Fiscal', deuda: 'Deuda', cuenta_corriente: 'Cta. cte.' }[k], polarity: (k === 'desempleo' || k === 'deuda' ? 'down' : 'up') as 'up' | 'down', f: (a: number, b: number) => { const v = weo(iso, k).filter((p) => p[0] >= a && p[0] <= b).map((p) => p[1]); return v.length >= (b - a + 1) / 2 ? media(v) : null; } })),
+    ];
+    const filas = dec10.map(([a, b]) => ({ a, b, v: Object.fromEntries(cols.map((c) => [c.id, c.f(a, b)])) as Record<string, number | null> }));
+    const z = (id: string, v: number | null) => { const h = filas.map((f) => f.v[id]).filter((x): x is number => x != null).map((x) => (id === 'inf' ? Math.log10(Math.max(1, x)) : x)); if (v == null || h.length < 3) return null; const u = id === 'inf' ? Math.log10(Math.max(1, v)) : v; return (u - media(h)) / (desvio(h) || 1); };
+    add({ id: 'decadas', titulo: `${nom}, década por década`, cat: 'Historia larga', ...FMI, fecha: `1981–${Y - 1}`, nota: 'Crecimiento medio anual; inflación mediana (deflactor del PIB, Banco Mundial); el resto, promedio de la década. «·» indica que la fuente cubre menos de la mitad de los años. El color compara cada década con las demás del mismo país.', tags: ['historia', 'décadas', 'panorama'], spec: { t: 'calor', cols: cols.map(({ id, label, polarity }) => ({ id, label, polarity })), fmt: (v) => n(v, Math.abs(v) >= 100 ? 0 : 1), rows: filas.map((f) => ({ id: String(f.a), label: `${f.a}–${String(f.b).slice(2)}`, cells: Object.fromEntries(cols.map((c) => [c.id, { v: f.v[c.id], z: z(c.id, f.v[c.id]) }])) })) } });
+
+    // Precio internacional de lo que cada país vende
+    const M: Record<Iso, string[]> = { PRY: ['soja'], ARG: ['soja', 'petroleo'], BRA: ['soja', 'petroleo', 'hierro'] };
+    const mat = M[iso].map((k) => GLOBAL[k]).filter(Boolean);
+    if (mat.length) {
+      const per = mat[0].puntos.map((p) => p[0]).filter((p) => p >= '2015');
+      const uno = mat.length === 1;
+      const G = ['var(--fg)', 'var(--c2)', 'var(--c3)'];
+      add({
+        id: 'materias', titulo: uno ? 'Precio internacional de la soja' : `Lo que vende ${nom}: precios internacionales`, cat: 'Externo', fuente: mat[0].fuente, url: mat[0].url, fecha: `${periodo(per[0]).l} – ${periodo(per[per.length - 1]).l}`,
+        nota: uno ? 'Dólares por tonelada, promedio de cada mes.' : `Promedio de cada mes, con 2015–${Y - 1} = 100 para poder compararlos.`, tags: ['soja', 'petróleo', 'hierro', 'precios', 'términos de intercambio'],
+        spec: { t: 'linea', labels: per.map((p) => periodo(p).l), xs: per.map((p) => periodo(p).x), series: mat.map((x, i) => { const m = new Map(x.puntos); const b = uno ? 100 : media(x.puntos.filter((p) => p[0] >= '2015' && p[0] < String(Y)).map((p) => p[1])); return { name: x.label, color: G[i], values: per.map((p) => { const v = m.get(p); return v == null ? null : Math.round((v / b) * 1000) / 10; }) }; }), refs: uno ? undefined : [{ value: 100, label: '' }], fmt: (v) => n(v, 0), endLabels: 'all' },
+      });
+    }
   }
   {
     const base = 2014;
@@ -267,13 +324,13 @@ export function catalogo(iso: Iso, def: PaisDef): ChartDef[] {
 /** Gráfico que abre cada indicador. */
 export const ABRE: Record<string, string[]> = {
   ipc: ['ipc', 'ipc_anual'], ipc_mensual: ['ipc_mensual'], ipc_nucleo: ['ipc'], tasa_politica: ['tasa', 'tasa_ipc'], pib_trim: ['pib_trim', 'pib'], actividad: ['actividad', 'proy_pib'], desempleo: ['desempleo_corto', 'desempleo'],
-  dolar: ['dolar', 'dolar_ueno', 'dolar_anual'], reservas: ['reservas_mensual', 'reservas'], riesgo_pais: ['riesgo', 'riesgo_anual'], resultado_fiscal: ['fiscal_partes', 'fiscal'], resultado_primario: ['primario', 'fiscal'], deuda_publica: ['deuda_proy', 'deuda_nac', 'deuda'],
-  cuenta_corriente: ['cuenta_corriente'], exportaciones: ['comercio', 'exportaciones'], saldo_comercial: ['saldo_mensual', 'comercio', 'exportaciones'], pobreza: ['pobreza'], intereses: ['fiscal_partes'], tasa_real_exante: ['tasa_real', 'tasa_ipc'],
+  dolar: ['dolar', 'dolar_ueno', 'dolar_anual'], reservas: ['reservas_mensual', 'reservas'], riesgo_pais: ['riesgo', 'riesgo_anual'], resultado_fiscal: ['fiscal_partes', 'fiscal'], resultado_primario: ['ahorro_intereses', 'primario', 'fiscal'], deuda_publica: ['deuda_mensual', 'deuda_nac', 'deuda'],
+  cuenta_corriente: ['cuenta_corriente'], exportaciones: ['comercio', 'exportaciones'], saldo_comercial: ['saldo_mensual', 'comercio', 'exportaciones'], pobreza: ['pobreza'], intereses: ['ahorro_intereses'], tasa_real_exante: ['tasa_real', 'tasa_ipc'],
   expectativa_ipc_12m: ['focus', 'proy_ipc'], vencimientos_me_2027: ['vencimientos'], reservas_netas: ['vencimientos'], brecha: ['banda'], petroleo: ['saldo_energetico'], maquila: ['motores'], remesas: ['motores'], credito: ['ueno_escala'], depositos: ['ueno_escala'], morosidad: ['ueno_escala'],
 };
 /** Serie corta que acompaña a cada indicador. */
 export const CHISPA: Record<string, string[]> = {
   ipc: ['ipc_interanual'], ipc_mensual: ['ipc_mensual'], tasa_politica: ['tasa_mensual', 'tasa_decisiones'], pib_trim: ['pib_interanual'], actividad: ['actividad_mensual'], desempleo: ['desempleo_mensual', 'desempleo_trim'], dolar: ['dolar_mensual'],
-  reservas: ['reservas_mensual', 'reservas'], riesgo_pais: ['riesgo_pais_mensual', 'riesgo_pais'], resultado_fiscal: ['resultado_nominal', 'resultado_fiscal'], resultado_primario: ['resultado_primario'], deuda_publica: ['deuda_publica'], saldo_comercial: ['saldo_comercial_mensual'], exportaciones: ['exportaciones'], pobreza: ['pobreza_sem', 'pobreza'],
+  reservas: ['reservas_mensual', 'reservas'], riesgo_pais: ['riesgo_pais_mensual', 'riesgo_pais'], resultado_fiscal: ['resultado_nominal', 'resultado_fiscal'], resultado_primario: ['primario_mensual', 'resultado_primario'], deuda_publica: ['deuda_mensual', 'deuda_publica'], intereses: ['intereses_mensual'], cuenta_corriente: ['cc_mensual'], saldo_comercial: ['saldo_comercial_mensual'], exportaciones: ['exportaciones'], pobreza: ['pobreza_sem', 'pobreza'],
 };
 export { CORTO };

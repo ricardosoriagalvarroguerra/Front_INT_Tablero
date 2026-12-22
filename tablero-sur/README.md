@@ -28,7 +28,7 @@ cualquier carpeta o alojamiento estático.
 | **Propia de cada país** | Paraguay: *Ueno, agro y crédito*. Argentina: *Cambio y reservas*. Brasil: *Selic y deuda* |
 | **Comparar** | Seis indicadores de tres países, ranking de nueve por año, semáforo y riesgo país |
 | **Análisis** | Trayectoria crecimiento–inflación, pronósticos por fuente, desvíos frente a su historia, riesgos y escenarios |
-| **Histórico** | Tabla año por año desde 2015 y nueve series largas |
+| **Histórico** | Década por década, año por año, y nueve series largas desde 1980 |
 | **Biblioteca** | Todos los gráficos con búsqueda, tabla, CSV, lectura y fuente |
 
 Atajos: `P` `A` `B` país · `1`–`8`, `H`, `0` pestañas · `/` buscar · `N` nota imprimible · `F` fuentes · `D` tema.
@@ -36,20 +36,23 @@ Enlace directo: `#arg/fiscal`.
 
 ## Datos: de dónde salen y qué límites tienen
 
-- **Series anuales comparables**: FMI, World Economic Outlook de octubre de 2026 (2015–2031).
+- **Series anuales comparables**: FMI, World Economic Outlook de octubre de 2026 (1980–2031), por API.
+- **Historia larga**: Banco Mundial (deflactor, reservas, exportaciones, pobreza, Gini, inversión directa), por API.
+- **Brasil**: deuda, primario, intereses, Selic, empleo, actividad y reservas salen de la base del Banco Central (SGS), por API.
+- **Tipo de cambio real** (BIS) y **precios internacionales** (FMI), vía FRED.
 - **Tasas de política**: BIS para Argentina y Brasil; decisiones del BCP para Paraguay.
-- **Coyuntura nacional**: INDEC, BCRA, Ministerio de Economía; IBGE, Banco Central do Brasil, Secex, IFI;
-  BCP, MEF, INE y Capeco. **Estas cifras se tomaron de resúmenes de búsqueda y prensa económica, sin poder
+- **Coyuntura de Argentina y Paraguay**, y parte de la de Brasil: INDEC, BCRA, Ministerio de Economía;
+  BCP, MEF, INE y Capeco; Secex e IFI. **Estas cifras se tomaron de resúmenes de búsqueda y prensa económica, sin poder
   abrir cada publicación.** El enlace de cada una lleva a la fuente: conviene abrirla antes de citarla.
-- Los meses sin dato confirmado quedan como hueco en el gráfico; no se interpolan.
+- Los períodos sin dato confirmado quedan a la vista: un punteado tenue une los datos vecinos, sin inventar valores intermedios.
 - `*` marca un período incompleto (por ejemplo, `’26*` = enero–noviembre) o una proyección.
-- La deuda de Brasil aparece con dos definiciones: 83,7% del PIB (Banco Central) y 97% (FMI, más amplia).
+- La deuda de Brasil aparece con dos definiciones: 83,3% del PIB (Banco Central) y 97% (FMI, más amplia).
 - Las **probabilidades de los escenarios** y los cortes del **semáforo** son criterio del tablero, no una
   estimación estadística. Los cortes son iguales para los tres países y se leen en cada gráfico.
 - Lo que no se pudo confirmar está listado por país en **Fuentes** (`F`).
 
-`npm run datos` actualiza las series del FMI y agrega historia larga del Banco Mundial y del Banco Central
-do Brasil; requiere salida a internet hacia esos sitios.
+`npm run datos` vuelve a descargar todo lo que viene de API (FMI, Banco Mundial, BCB, FRED). Después conviene
+correr `npm run verificar`: avisa si un indicador cargado a mano quedó atrás de su serie.
 
 ## Estructura
 

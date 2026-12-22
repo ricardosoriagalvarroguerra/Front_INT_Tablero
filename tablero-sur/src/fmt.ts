@@ -27,7 +27,7 @@ export function decimalsFor(values: number[]): number {
 /** Formateador compacto para ejes: 18.216 → 18,2 mil. */
 export function axisFmt(values: number[]): (v: number) => string {
   const max = Math.max(...values.map((v) => Math.abs(v)), 0);
-  if (max >= 10000) return (v) => n(v / 1000, Math.abs(v) % 1000 === 0 ? 0 : 1) + ' mil';
+  if (max >= 10000) return (v) => (v === 0 ? '0' : n(v / 1000, Math.abs(v) % 1000 === 0 ? 0 : 1) + ' mil');
   if (max >= 1000) return (v) => n(v, 0);
   if (max >= 20) return (v) => n(v, 0);
   return (v) => n(v, Number.isInteger(v) ? 0 : 1);

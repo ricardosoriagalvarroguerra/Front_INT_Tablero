@@ -50,7 +50,7 @@ export const PRY: PaisDef = {
       bajada: 'Hasta noviembre el saldo suma USD 573 millones, contra un déficit de 871 un año antes. Aun así, el FMI ve la cuenta corriente en −2,8% del PIB: el mayor déficit externo de los nueve países de la región.',
       kpis: ['exportaciones', 'saldo_comercial', 'cuenta_corriente', 'reservas', 'dolar', 'remesas'],
       areas: ['a a b', 'c d e'], cols: 'repeat(3, minmax(0, 1fr))', rows: 'minmax(0, 1fr) minmax(0, 1fr)',
-      paneles: { a: 'cuenta_corriente', b: 'reservas', c: 'motores', d: 'destinos', e: 'exportaciones' },
+      paneles: { a: 'cuenta_corriente', b: 'reservas', c: { id: 'materias', titulo: 'Precio de la soja, US$ por tonelada' }, d: 'destinos', e: 'exportaciones' },
     },
     {
       id: 'ueno', label: 'Ueno, agro y crédito',
@@ -63,7 +63,7 @@ export const PRY: PaisDef = {
   ],
   comparar: { titulo: 'Paraguay es el que más crece de Sudamérica y el que tiene el mayor déficit externo', bajada: 'El FMI le proyecta 4,5% en 2026, primero entre nueve países. También la cuenta corriente más negativa (−2,8% del PIB). Su deuda, 37% del PIB, es la segunda más baja entre los que publican el dato.' },
   analisis: { titulo: 'El consenso ve entre 4,5% y 5,0% en 2026 y un 2027 más lento', bajada: 'Todas las cifras se calcularon con poca o ninguna información sobre el efecto de Ueno en el crédito: el riesgo de esas proyecciones está hacia abajo.' },
-  historia: { titulo: 'En once años el PIB creció 40%, con sólo dos en rojo', bajada: 'Entre 2015 y 2025 Paraguay avanzó 3,1% por año: más del doble que América Latina (1,3%). La deuda pública, en cambio, se duplicó: de 19% a 38% del PIB.' },
+  historia: { titulo: 'Desde 1980 Paraguay cuadruplicó su PIB; Argentina apenas duplicó el suyo', bajada: 'Creció 3,2% por año, contra 2,3% de América Latina, y nunca tuvo hiperinflación. Aun así, el ingreso por habitante es 24% del de Estados Unidos: menos que el 28% de 1980.' },
   riesgos: [
     { tipo: 'riesgo', titulo: 'Contagio al resto de los bancos', detalle: 'Un retiro de depósitos en otras entidades secaría un crédito que crecía 16,5%.', impacto: 'alto' },
     { tipo: 'riesgo', titulo: 'Que el Estado cubra el déficit de Ueno', detalle: 'Sumaría hasta 3,1% del PIB a la deuda pública de una sola vez.', impacto: 'alto' },
@@ -81,6 +81,15 @@ export const PRY: PaisDef = {
   ],
   deuda: { tasaReal: 2.5, crecimiento: 3.8, primario: -1.5, nota: 'Parte de la deuda que publica el FMI para 2026. Crecimiento: el de largo plazo del FMI (3,8%). Primario: el de los últimos 12 meses (−1,5%). La tasa real es un supuesto del tablero.' },
   lecturas: {
+    pib_largo: 'Nueve años de caída en 45, ninguno peor que 3%. El máximo, 11,7%, fue en 1980, con Itaipú en obra.',
+    indice_largo: 'Paraguay sacó ventaja a la región en los ochenta, la perdió casi toda hacia 2005 y desde entonces la amplió como nunca.',
+    convergencia: 'El ingreso relativo tocó fondo en 2002 (17% del de Estados Unidos) y desde entonces recuperó siete puntos. Crecer más que los vecinos no alcanzó todavía para volver al nivel de 1980.',
+    ipc_largo: 'El máximo paraguayo fue 37% en 1990. Argentina y Brasil pasaron de 2.000%: esa memoria explica buena parte de sus tasas actuales.',
+    fiscal_largo: 'Hasta 2011 el superávit fue lo normal. El déficit permanente empieza en 2012 y ya lleva catorce años.',
+    deuda_larga: 'De 67% del PIB en 1990 a 11% en 2011, y otra vez 38%. El nivel es bajo; el cambio de rumbo es claro.',
+    cmp_pobreza: 'Con la misma vara, Paraguay pasó de 58% en 2002 a 21% en 2024 y alcanzó a Brasil.',
+    tcr: 'El guaraní real casi no se movió desde 2015. La serie es anual y termina en 2025: no recoge el sacudón de Ueno.',
+    materias: 'En 2026 la soja vale en promedio 14% más que un año antes, y las ventas crecieron 44,5%: el salto exportador es más volumen que precio.',
     dolar_ueno: 'El dólar saltó 9,5% entre el 26 de octubre y el 5 de noviembre y después devolvió un tercio de la subida. El BCP vendió apenas USD 27 millones en noviembre: la calma vino de la confianza en las reservas, no de su uso.',
     regla: 'El tope de 1,5% nació para que los vaivenes políticos no llegaran a la deuda. Cinco incumplimientos seguidos lo convierten en una aspiración; el 3,9% de 2027 incluye pagar obligaciones atrasadas, lo que al menos sincera las cuentas.',
     ipc: 'La inflación pasó todo 2026 debajo de la meta, ayudada por un guaraní fuerte. El rebote de noviembre (0,6% en el mes) coincide con el salto del dólar: conviene mirar los bienes importados antes de hablar de tendencia.',
@@ -95,5 +104,5 @@ export const PRY: PaisDef = {
     cuenta_corriente: 'La única gran caída (2022) fue una sequía histórica. El saldo ronda −2,5% del PIB: financiable, pero ya no hay colchón corriente.',
     estabilizador: 'Con el resultado de 2026, la deuda subiría despacio. Un punto de ajuste alcanza para estabilizarla: es un problema de regla, no de solvencia.',
   },
-  historico: ['pib', 'ipc_anual', 'desempleo', 'fiscal', 'deuda', 'cuenta_corriente', 'cmp_indice', 'reservas', 'trayectoria'],
+  historico: ['pib_largo', 'indice_largo', 'convergencia', 'ipc_largo', 'fiscal_largo', 'deuda_larga', 'externo_largo', 'reservas_largo', 'cmp_pobreza'],
 };

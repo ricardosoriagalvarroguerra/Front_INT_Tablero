@@ -22,11 +22,12 @@ export function useFitMode(): boolean {
 const FitCtx = createContext(false);
 
 /** En escritorio la pestaña llena la ventana sin desplazarse; en pantallas chicas los paneles se apilan. */
-export function TabGrid({ areas, cols, rows, children }: { areas: string[]; cols: string; rows: string; children: ReactNode }) {
+/** `min`: alto por debajo del cual la vista se desplaza en lugar de apretar los gráficos. */
+export function TabGrid({ areas, cols, rows, min, children }: { areas: string[]; cols: string; rows: string; min?: number; children: ReactNode }) {
   const fit = useFitMode();
   return (
     <FitCtx.Provider value={fit}>
-      <div className={`tab-grid fade${fit ? ' fit' : ''}`} style={fit ? { gridTemplateAreas: areas.map((a) => `"${a}"`).join(' '), gridTemplateColumns: cols, gridTemplateRows: rows } : undefined}>
+      <div className={`tab-grid fade${fit ? ' fit' : ''}${min ? ' alta' : ''}`} style={fit ? { gridTemplateAreas: areas.map((a) => `"${a}"`).join(' '), gridTemplateColumns: cols, gridTemplateRows: rows, minHeight: min } : undefined}>
         {children}
       </div>
     </FitCtx.Provider>

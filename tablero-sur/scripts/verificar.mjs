@@ -24,7 +24,8 @@ const pide = (ok, msg) => { hechas++; if (!ok) fallas.push(msg); };
 const ESPECIALES = ['@hitos', '@noticias', '@agenda', '@riesgos', '@escenarios', '@simulador'];
 const anio = (p) => Number(String(p).slice(0, 4));
 /** Series que terminan en el mismo período que su indicador y deben dar la misma cifra. */
-const PARES = { ipc: 'ipc_interanual', ipc_mensual: 'ipc_mensual', actividad: 'actividad_mensual', pib_trim: 'pib_interanual', tasa_politica: 'tasa_mensual', riesgo_pais: 'riesgo_pais_mensual', reservas: 'reservas', saldo_comercial: 'saldo_comercial_anual', exportaciones: 'exportaciones', resultado_primario: 'resultado_primario', pobreza: 'pobreza_sem' };
+const PARES = { ipc: 'ipc_interanual', ipc_mensual: 'ipc_mensual', actividad: 'actividad_mensual', pib_trim: 'pib_interanual', tasa_politica: 'tasa_mensual', riesgo_pais: 'riesgo_pais_mensual', reservas: 'reservas', saldo_comercial: 'saldo_comercial_anual', exportaciones: 'exportaciones', resultado_primario: 'resultado_primario', pobreza: 'pobreza_sem',
+  deuda_publica: 'deuda_mensual', intereses: 'intereses_mensual', cuenta_corriente: 'cc_mensual', desempleo: 'desempleo_mensual' };
 
 for (const iso of ISOS) {
   const d = PAISES[iso];
@@ -82,7 +83,7 @@ for (const iso of ISOS) {
     pide(Math.abs(comp - v) < 0.15 + v * 0.03, `${iso}: inflación ${p} = ${v}, pero las mensuales componen ${comp.toFixed(2)}`);
   }
   for (const id of ['pib', 'ipc_cierre', 'desempleo', 'fiscal', 'deuda', 'cuenta_corriente']) {
-    const s = weo(iso, id);
+    const s = weo(iso, id).filter((p) => p[0] >= 2017);
     pide(s.length > 10 && s.every((p, i) => i === 0 || p[0] === s[i - 1][0] + 1), `${iso}/${id}: la serie del FMI tiene huecos`);
     pide(s.some((p) => p[0] === WEO.proy), `${iso}/${id}: el FMI no llega a ${WEO.proy}`);
   }

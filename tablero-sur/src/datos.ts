@@ -1,15 +1,21 @@
-// Datos embebidos, todos con fuente y fecha. weo.json = FMI (WEO); un JSON por país = coyuntura y series nacionales.
+// Datos embebidos, todos con fuente y fecha. weo.json = FMI (WEO); un JSON por país = coyuntura y series nacionales;
+// largo.json = historia larga descargada de las API oficiales (npm run datos), que manda sobre lo tomado de prensa.
 
 import weoJson from './datos/weo.json';
 import arg from './datos/arg.json';
 import bra from './datos/bra.json';
 import pry from './datos/pry.json';
 import embi from './datos/embi.json';
+import largo from './datos/largo.json';
 import type { Iso, PaisDatos, Pol, Serie } from './tipos';
 import { n, sg } from './fmt';
 
 export const ISOS: Iso[] = ['PRY', 'ARG', 'BRA'];
 export const DATOS = { ARG: arg, BRA: bra, PRY: pry } as unknown as Record<Iso, PaisDatos>;
+const L = largo as unknown as { consultado: string; series: Record<Iso | 'GLOBAL', Record<string, Serie>> };
+for (const iso of ISOS) Object.assign(DATOS[iso].series, L.series[iso]);
+/** Precios internacionales mensuales. */
+export const GLOBAL = L.series.GLOBAL;
 export const NOMBRE: Record<string, string> = {
   PRY: 'Paraguay', ARG: 'Argentina', BRA: 'Brasil', URY: 'Uruguay', BOL: 'Bolivia', CHL: 'Chile', COL: 'Colombia', ECU: 'Ecuador', PER: 'Perú', LATAM: 'América Latina', MUNDO: 'Mundo', EMERG: 'Emergentes',
 };
