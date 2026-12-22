@@ -25,13 +25,15 @@ con su propio enlace. Sin la variable se ven los tres juntos, que es el modo de 
 VITE_PAIS=PRY npm run build   # Tablero PRY · también ARG o BRA; otro valor frena el build
 ```
 
-En Railway, un servicio por tablero, todos desde este repositorio:
+En Railway, un proyecto por tablero, todos desde este repositorio con Root Directory `/tablero-sur`:
 
-| Servicio | Root directory | Variable |
+| Proyecto | Enlace | Variable |
 |---|---|---|
-| Tablero PRY | `/tablero-sur` | `VITE_PAIS=PRY` |
-| Tablero ARG | `/tablero-sur` | `VITE_PAIS=ARG` |
-| Tablero BRA | `/tablero-sur` | `VITE_PAIS=BRA` |
+| Tablero PRY | https://tablero-pry-production.up.railway.app | `VITE_PAIS=PRY` |
+| Tablero ARG | https://tablero-arg-production.up.railway.app | `VITE_PAIS=ARG` |
+| Tablero BRA | https://tablero-bra-production.up.railway.app | `VITE_PAIS=BRA` |
+
+Sólo se vuelven a desplegar cuando cambia algo dentro de `tablero-sur/`.
 
 La variable se lee al compilar: si se cambia, hay que volver a desplegar.
 
