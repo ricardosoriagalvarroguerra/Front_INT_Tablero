@@ -2,20 +2,26 @@
 // con el análisis vigente: tesis, semáforo, alertas, tablas clave y riesgos.
 // Imprimir / guardar como PDF desde el navegador (Ctrl/Cmd + P).
 
-import { useEffect } from 'react';
+import { useEffect, useMemo } from 'react';
 import { useAnalisis } from '../../lib/useAnalisis';
+import { pulirTodo } from '../../lib/pulir';
 import { useOrigen } from '../../lib/useOrigen';
-import { NIVEL_TXT, fmtFecha, fmtMes } from '../analisis/ui';
+import { dia as fmtFecha, mes } from '../../charts/catalog';
+import { n as num, sg } from '../../fmt';
+import type { Nivel } from '../../types-analisis';
+
+const NIVEL_TXT: Record<Nivel, string> = { verde: 'Favorable', ambar: 'Atención', rojo: 'Riesgo', sd: 'Sin dato' };
+const fmtMes = (m: string) => mes(`${m}-01`);
 
 // Colores fijos (la nota se imprime sobre blanco, sin tokens de tema).
-const HEX_NIVEL = { verde: '#10b981', ambar: '#f59e0b', rojo: '#ef4444', sd: '#a1a1aa' } as const;
-const HEX_SEV = { alta: '#ef4444', media: '#f59e0b', info: '#3b82f6' } as const;
+const HEX_NIVEL = { verde: '#2a78d6', ambar: '#585858', rojo: '#dd5a2b', sd: '#8f8f8c' } as const;
+const HEX_SEV = { alta: '#dd5a2b', media: '#585858', info: '#8f8f8c' } as const;
 
-const n = (v: number | null | undefined, d = 1, signo = false) =>
-  v == null ? 's/d' : `${signo && v > 0 ? '+' : ''}${v.toLocaleString('es', { minimumFractionDigits: d, maximumFractionDigits: d })}`;
+const n = (v: number | null | undefined, d = 1, signo = false) => (signo ? sg(v, d) : num(v, d));
 
 export function NotaEjecutiva({ onClose }: { onClose: () => void }) {
-  const { data: a } = useAnalisis();
+  const { data } = useAnalisis();
+  const a = useMemo(() => pulirTodo(data), [data]);
   const { origen, snapshot } = useOrigen();
   useEffect(() => {
     const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
@@ -24,22 +30,22 @@ export function NotaEjecutiva({ onClose }: { onClose: () => void }) {
   }, [onClose]);
 
   return (
-    <div className="nota-overlay fixed inset-0 z-50 overflow-auto bg-black/60 print:bg-white" onClick={onClose}>
+    <div className="nota nota-overlay fixed inset-0 z-50 overflow-auto print:bg-white" style={{ background: 'color-mix(in srgb, var(--bg) 82%, var(--fg))' }} onClick={onClose}>
       <div className="no-print sticky top-0 flex justify-center gap-2 py-2">
-        <button onClick={(e) => (e.stopPropagation(), window.print())} className="px-3 h-8 rounded-[4px] bg-accent text-[#0a0a0b] text-[12px] font-medium">Imprimir / PDF</button>
-        <button onClick={onClose} className="px-3 h-8 rounded-[4px] surface text-[12px]">Cerrar (Esc)</button>
+        <button onClick={(e) => (e.stopPropagation(), window.print())} className="chip" aria-pressed="true">Imprimir / PDF</button>
+        <button onClick={onClose} className="chip" style={{ background: 'var(--bg)' }}>Cerrar (Esc)</button>
       </div>
-      <article className="nota mx-auto my-4 bg-white text-[#18181b] w-[210mm] max-w-full px-[16mm] py-[14mm] text-[10.5px] leading-[1.45] shadow-xl" onClick={(e) => e.stopPropagation()}>
+      <article className="hoja mx-auto my-4 bg-white text-[#161616] w-[210mm] max-w-full px-[16mm] py-[14mm] text-[10.5px] leading-[1.45] shadow-xl" onClick={(e) => e.stopPropagation()}>
         {!a ? (
           <p>Análisis no disponible.</p>
         ) : (
           <>
-            <header className="flex items-end justify-between border-b-2 border-[#18181b] pb-2 mb-3">
+            <header className="flex items-end justify-between border-b-2 border-[#161616] pb-2 mb-3">
               <div>
-                <div className="text-[9px] tracking-[0.2em] text-[#71717a]">Tablero INT · nota ejecutiva</div>
-                <h1 className="text-[17px] font-bold leading-tight mt-0.5">Economía internacional al {fmtFecha(a.corte.mercados)}</h1>
+                <div className="text-[9px] tracking-[0.2em] text-[#8f8f8c]">Tablero INT · nota ejecutiva</div>
+                <h1 className="text-[17px] font-bold leading-tight mt-0.5">Economía internacional al {a.corte.mercados ? fmtFecha(a.corte.mercados) : 's/d'}</h1>
               </div>
-              <div className="text-right text-[9px] text-[#71717a]">
+              <div className="text-right text-[9px] text-[#8f8f8c]">
                 Generada {new Date(a.generado).toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' })}
                 <br />
                 {origen === 'respaldo' ? `respaldo embebido (${snapshot ? new Date(snapshot.generado).toLocaleDateString('es') : 's/d'})` : 'datos en vivo'}
@@ -47,7 +53,7 @@ export function NotaEjecutiva({ onClose }: { onClose: () => void }) {
             </header>
 
             <p className="text-[13px] font-semibold leading-snug">{a.tesis.titular}</p>
-            <p className="mt-1"><span className="text-[#dc2626]">{a.tesis.focos}</span> <span className="text-[#059669]">{a.tesis.apoyos}</span></p>
+            <p className="mt-1"><span className="text-[#dd5a2b]">{a.tesis.focos}</span> <span className="text-[#2a78d6]">{a.tesis.apoyos}</span></p>
 
             <h2 className="nota-h2">Semáforo</h2>
             <table className="nota-t">
@@ -141,13 +147,13 @@ export function NotaEjecutiva({ onClose }: { onClose: () => void }) {
             <div className="grid grid-cols-2 gap-4">
               {(['bajista', 'alcista'] as const).map((s) => (
                 <ul key={s} className="space-y-0.5">
-                  <li className="font-semibold" style={{ color: s === 'bajista' ? '#dc2626' : '#059669' }}>{s === 'bajista' ? 'A la baja' : 'Al alza'}</li>
+                  <li className="font-semibold" style={{ color: s === 'bajista' ? '#dd5a2b' : '#2a78d6' }}>{s === 'bajista' ? 'A la baja' : 'Al alza'}</li>
                   {a.riesgos.filter((r) => r.sesgo === s).map((r) => <li key={r.id}><b>{r.titulo}.</b> {r.evidencia}</li>)}
                 </ul>
               ))}
             </div>
 
-            <footer className="mt-4 pt-2 border-t border-[#e4e4e7] text-[8.5px] text-[#71717a]">
+            <footer className="mt-4 pt-2 border-t border-[#e7e7e4] text-[8.5px] text-[#8f8f8c]">
               Fuentes: FMI WEO (DataMapper), BIS (tasas de política), FRED (Tesoro, spreads ICE BofA, NFCI, dólar amplio), BCE, OCDE, Yahoo Finance, World Bank, UN Comtrade, GDELT.
               Lecturas generadas por reglas explícitas sobre los datos (sin texto escrito a mano sobre el estado del mundo). e = estimación del año en curso; p = proyección FMI.
             </footer>
