@@ -1,26 +1,26 @@
-# Tablero Inteligente INT · Global Command Center
+# Tablero INT · Economía internacional
 
-Dashboard de **inteligencia económica internacional** — un *command center* tipo
-Bloomberg Terminal que consolida, en una sola vista, las señales macro globales,
-de riesgo soberano, FX & commodities, flujos comerciales y geopolítica que un
-economista usaría a diario, más un **muro de medios en vivo**.
+Las señales macro del mundo en una pantalla: crecimiento, inflación y tasas, mercados, deuda,
+comercio, América Latina, 42 países y geopolítica. Cada pestaña abre con su conclusión y debajo
+muestra los gráficos que la sostienen.
 
-Hereda la estética de **Tablero ARG/BOL** (§7): densidad informativa (Bloomberg),
-tipografía y jerarquías (Linear), minimalismo (Vercel), calma visual (Are.na).
-Paleta monocromática + acento ámbar, modo claro/oscuro, Inter + JetBrains Mono.
-**React 18 + TypeScript + Vite + Tailwind**, gráficos con **D3** tematizado,
-backend **Fastify + `pg`**, BDR **PostgreSQL** (`internacional`).
+Diseño **«tinta sobre papel»**, compartido con los tableros URU y BOL: una sola tinta, sin cajas,
+y color sólo cuando significa algo (azul = favorable, naranja = desfavorable; en líneas, azul y
+ocre identifican series). En escritorio cada pestaña entra completa en la ventana.
 
 > **Regla de oro: cero datos inventados.** Cada cifra es trazable a su fuente y
 > fecha de corte. Si una fuente falla, la UI lo muestra como `s/d` / "fuente
 > caída" — nunca se rellena. Ver [`docs/SOURCES.md`](docs/SOURCES.md).
 
+> **[`tablero-sur/`](tablero-sur/README.md)** — tres tableros independientes, sin backend, para Paraguay,
+> Argentina y Brasil: coyuntura, historia desde 1980, comparación y análisis. Cada uno se despliega por separado.
+
 ## Stack y decisiones
 
 | Capa | Elección | Por qué |
 |---|---|---|
-| Frontend | React 18 + Vite + TS + Tailwind | Homogéneo con ARG/BOL |
-| Gráficos | **D3** (d3-scale/shape/geo/array) tematizado a los tokens | Un solo motor; cubre choropleth mundial, heatmap, curvas, correlaciones que las primitivas SVG no dan; ya presente en el ADN de ARG (Donut usa d3) |
+| Frontend | React 18 + Vite + TS + Tailwind | Igual que URU y BOL |
+| Gráficos | **D3** (d3-scale/shape/geo/array) tematizado a los tokens | Un solo motor; cubre choropleth mundial, heatmap, curvas, dispersiones y mapas de calor |
 | Backend | **Fastify 5 + `pg`** (Node/TS) | Idéntico patrón a ARG/BOL (`server/routes` + `repo.ts`) |
 | BDR | PostgreSQL `internacional`, esquema **dimensional** | Multipaís: `dim_country` × `dim_indicator` × `fact_*` |
 | Ingesta | Conectores Node idempotentes (upsert por clave natural) + `etl_run_log` | Provenance por fila, observabilidad |
@@ -55,36 +55,37 @@ npm start                                       # Fastify :5176
 cd .. && npm install && npm run dev             # Vite :5182  (proxy /api → :5176)
 ```
 
-Si el API no responde, el frontend degrada con **estado visible** ("fuente
-caída"), nunca con datos inventados. El footer indica origen y frescura por panel.
+Si el API no responde, el encabezado dice «datos guardados» y se usa la última foto real; nunca
+hay datos inventados. El enlace del encabezado abre el estado de cada fuente.
 
-## Módulos / vistas (§5)
+## Pestañas
 
-| Vista | Pregunta que responde |
-|-------|-----------------------|
-| **Resumen** | Tesis del día, semáforo de 9 dimensiones, alertas, mercados, vulnerabilidad |
-| **Análisis** | Ciclo global (FMI), inflación, ciclo monetario (BIS), condiciones financieras y curva, dinámica de deuda (r − g, balance estabilizador), posición fiscal/externa, monedas (carry/vol), commodities, ranking de vulnerabilidad, balance de riesgos |
-| **Histórico** | País vs país vs agregado FMI, 2015 → 2031 (proyecciones punteadas) + tasa de política y 10A |
-| Pulso global | ¿Qué cambió hoy y por qué importa? |
-| Heatmap macro | ¿Qué economías están en estrés? (países × indicadores, z-score) |
-| Riesgo soberano | Rendimientos, curvas, spreads + scorecard de riesgo país |
-| FX & commodities | Variaciones, correlaciones, régimen risk-on/off |
-| Inflación y tasas reales | Inflación vs tasa de política → tasa real ex-post |
-| Comercio y flujos | Balanza / cuenta corriente y principales socios |
-| Conflictos / geopolítica | Intensidad y tono por país (GDELT/ACLED) |
-| Foco LatAm | Panel denso dedicado a la región |
-| Calendario | Bancos centrales / próximos releases |
-| Muro de medios | Bloomberg TV en vivo + grid de canales configurable |
+| Pestaña | Pregunta que responde |
+|---|---|
+| **Resumen** | ¿Cómo está el mundo hoy? Tesis, siete cifras, semáforo de 9 dimensiones, alertas y riesgos |
+| **Crecimiento** | ¿Quién crece y quién frena? Agregados 2015–2031, regiones, mapa y ranking |
+| **Inflación y tasas** | ¿La política monetaria es restrictiva? Tasa frente a inflación, tasa real, difusión de bancos centrales |
+| **Mercados** | ¿Qué precio tiene el dinero? Curva de EE.UU., condiciones financieras, monedas, carry y materias primas |
+| **Deuda y riesgo** | ¿La deuda es sostenible? Trayectoria a 2031, r − g frente a brecha fiscal, vulnerabilidad por factor |
+| **Comercio** | ¿Quién financia a quién? Déficits gemelos, cuenta corriente, saldo comercial y destinos |
+| **América Latina** | ¿Cómo se compara la región? Panorama por país, fiscal, inflación y brecha con el mundo |
+| **Países** | Historia 2015–2031 de cada una de las 42 economías frente al promedio mundial |
+| **Geopolítica** | Tono de la prensa (GDELT), balance de riesgos y canales en vivo |
+| **Biblioteca** | Todos los gráficos, con buscador por tema, forma y palabra |
+
+El catálogo único está en `src/charts/catalog.tsx`: un gráfico se define una vez y aparece en su
+pestaña, en la biblioteca y ampliado. Las formas reutilizables están en `src/viz/`.
 
 ## Atajos de teclado
 
-- `/` — filtrar países · `D` — claro/oscuro · `R` — refrescar · `N` — nota ejecutiva imprimible · `Esc` — cerrar overlays
+`1`–`9` pestañas · `0` o `B` biblioteca · `/` buscar · `D` claro u oscuro · `N` nota ejecutiva · `R` actualizar ·
+`←` `→` gráfico anterior o siguiente · `Esc` cerrar
 
 ## Respaldo embebido
 
 Si el API no responde, el tablero usa la última foto **real** de la ingesta
 (`src/data/snapshot.json`, chunk aparte que sólo se descarga en ese caso) y el
-encabezado avisa «Respaldo al …». Para regenerarla con el API local poblado:
+encabezado avisa «datos guardados». Para regenerarla con el API local poblado:
 
 ```bash
 npm run snapshot                                  # API en :5176

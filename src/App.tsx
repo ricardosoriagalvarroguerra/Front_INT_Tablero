@@ -1,175 +1,137 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { Theme } from './types';
-import { ThemeContext } from './theme';
-import { FiltrosProvider, useFiltros } from './lib/filters';
-import { SerieProvider } from './lib/serie';
-import { SerieModal } from './components/overlays/SerieModal';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Header } from './components/Header';
-import { FilterBar } from './components/FilterBar';
-import { HealthFooter } from './components/modules/HealthFooter';
-import { MediaWall } from './components/modules/MediaWall';
-import { ResumenPanel } from './components/modules/ResumenPanel';
-import { PulsoPanel } from './components/modules/PulsoPanel';
-import { HeatmapPanel } from './components/modules/HeatmapPanel';
-import { RiesgoPanel } from './components/modules/RiesgoPanel';
-import { FxPanel } from './components/modules/FxPanel';
-import { TasasPanel } from './components/modules/TasasPanel';
-import { ComercioPanel } from './components/modules/ComercioPanel';
-import { ConflictosPanel } from './components/modules/ConflictosPanel';
-import { LatamPanel } from './components/modules/LatamPanel';
-import { CalendarioPanel } from './components/modules/CalendarioPanel';
-import { AnalisisPanel } from './components/modules/AnalisisPanel';
-import { HistoricoPanel } from './components/modules/HistoricoPanel';
+import { Tabs, type TabDef } from './components/Tabs';
+import { ChartModal } from './components/overlays/ChartModal';
+import { FuentesModal } from './components/overlays/FuentesModal';
 import { NotaEjecutiva } from './components/overlays/NotaEjecutiva';
-import { invalidarAnalisis } from './lib/useAnalisis';
+import { buildCatalog, dia, type TabId } from './charts/catalog';
+import { useDatos } from './lib/useDatos';
+import { useOrigen } from './lib/useOrigen';
+import { Biblioteca } from './tabs/Biblioteca';
+import { Comercio, Crecimiento, Deuda, Geopolitica, Latam, Mercados, Paises, Resumen, Tasas } from './tabs/vistas';
+import type { TabProps } from './tabs/common';
+import type { Theme } from './types';
 
-interface Nav {
-  goto: (t: string) => void;
-  pais: string;
-  verPais: (iso3: string) => void;
-}
-
-interface TabDef {
-  id: string;
-  label: string;
-  /** Sólo estas vistas responden a los filtros región/grupo → la barra se muestra ahí. */
-  filtrable?: boolean;
-  render: (now: Date, nav: Nav) => ReactNode;
-}
-
-const TABS: TabDef[] = [
-  { id: 'resumen', label: 'Resumen', render: (now, n) => <ResumenPanel now={now} onGoto={n.goto} /> },
-  { id: 'analisis', label: 'Análisis', render: (_, n) => <AnalisisPanel onGoto={n.goto} onPais={n.verPais} /> },
-  { id: 'historico', label: 'Histórico', render: (_, n) => <HistoricoPanel key={n.pais} inicial={n.pais} /> },
-  { id: 'pulso', label: 'Pulso', render: (now) => <PulsoPanel now={now} /> },
-  { id: 'heatmap', label: 'Mapa de calor', filtrable: true, render: (now) => <HeatmapPanel now={now} /> },
-  { id: 'riesgo', label: 'Riesgo soberano', filtrable: true, render: (now) => <RiesgoPanel now={now} /> },
-  { id: 'fx', label: 'Monedas y commodities', render: (now) => <FxPanel now={now} /> },
-  { id: 'tasas', label: 'Inflación y tasas', filtrable: true, render: (now) => <TasasPanel now={now} /> },
-  { id: 'comercio', label: 'Comercio', filtrable: true, render: (now) => <ComercioPanel now={now} /> },
-  { id: 'conflictos', label: 'Geopolítica', render: (now) => <ConflictosPanel now={now} /> },
-  { id: 'latam', label: 'América Latina', render: (now) => <LatamPanel now={now} /> },
-  { id: 'calendario', label: 'Calendario', render: (now) => <CalendarioPanel now={now} /> },
-  { id: 'medios', label: 'Medios', render: () => <MediaWall /> },
+const TABS: (TabDef & { id: TabId })[] = [
+  { id: 'resumen', label: 'Resumen' },
+  { id: 'crecimiento', label: 'Crecimiento' },
+  { id: 'tasas', label: 'Inflación y tasas' },
+  { id: 'mercados', label: 'Mercados' },
+  { id: 'deuda', label: 'Deuda y riesgo' },
+  { id: 'comercio', label: 'Comercio' },
+  { id: 'latam', label: 'América Latina' },
+  { id: 'paises', label: 'Países' },
+  { id: 'geopolitica', label: 'Geopolítica' },
+  { id: 'biblioteca', label: 'Biblioteca de gráficos' },
 ];
+const VIEWS: Record<Exclude<TabId, 'biblioteca'>, (p: TabProps) => JSX.Element> = {
+  resumen: Resumen, crecimiento: Crecimiento, tasas: Tasas, mercados: Mercados, deuda: Deuda, comercio: Comercio, latam: Latam, paises: Paises, geopolitica: Geopolitica,
+};
+const tabInicial = (): TabId => {
+  const h = window.location.hash.replace('#', '') as TabId;
+  return TABS.some((t) => t.id === h) ? h : 'resumen';
+};
 
-function Shell() {
-  const [theme, setTheme] = useState<Theme>('dark');
-  const [now, setNow] = useState(() => new Date(0));
-  const [nowSlow, setNowSlow] = useState(() => new Date(0));
-  const [active, setActive] = useState('resumen');
-  const [refreshing, setRefreshing] = useState(false);
-  const [refreshKey, setRefreshKey] = useState(0);
+export default function App() {
+  const { d, cargando, recargar } = useDatos();
+  const { origen, snapshot } = useOrigen();
+  const [theme, setTheme] = useState<Theme>(() => (document.documentElement.classList.contains('dark') ? 'dark' : 'light'));
+  const [tab, setTabState] = useState<TabId>(tabInicial);
+  const [query, setQuery] = useState('');
+  const [chart, setChart] = useState<{ id: string; list: string[] } | null>(null);
   const [nota, setNota] = useState(false);
-  const [pais, setPais] = useState('ARG');
+  const [fuentes, setFuentes] = useState(false);
+  const [pais, setPais] = useState('BRA');
   const searchRef = useRef<HTMLInputElement>(null);
-  const filtros = useFiltros();
 
-  // reloj rápido (header) + lento (frescura de paneles, cada 30 s)
-  useEffect(() => {
-    setNow(new Date());
-    setNowSlow(new Date());
-    const fast = setInterval(() => setNow(new Date()), 1000);
-    const slow = setInterval(() => setNowSlow(new Date()), 30_000);
-    return () => {
-      clearInterval(fast);
-      clearInterval(slow);
-    };
+  const setTab = useCallback((t: TabId) => {
+    setTabState(t);
+    history.replaceState(null, '', `#${t}`);
   }, []);
-
+  useEffect(() => {
+    const onHash = () => setTabState(tabInicial());
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark');
+    try {
+      localStorage.setItem('int_tema', theme);
+    } catch {
+      /* sin almacenamiento */
+    }
   }, [theme]);
+  useEffect(() => {
+    document.documentElement.classList.toggle('nota-abierta', nota);
+  }, [nota]);
 
-  const refresh = () => {
-    invalidarAnalisis();
-    setRefreshing(true);
-    setRefreshKey((k) => k + 1);
-    setTimeout(() => setRefreshing(false), 800);
-  };
+  const charts = useMemo(() => buildCatalog(d), [d]);
+  const C = useMemo(() => Object.fromEntries(charts.map((c) => [c.id, c])), [charts]);
 
+  const hayModal = !!(chart || nota || fuentes);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      const tag = (e.target as HTMLElement)?.tagName;
-      const typing = tag === 'INPUT' || tag === 'TEXTAREA';
-      if (e.key === '/' && !typing) {
+      const el = e.target as HTMLElement | null;
+      if (el && ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName)) {
+        if (e.key === 'Escape') el.blur();
+        return;
+      }
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'Escape') {
+        setChart(null);
+        setNota(false);
+        setFuentes(false);
+        return;
+      }
+      if (hayModal) return;
+      const k = e.key.toLowerCase();
+      if (e.key === '/') {
         e.preventDefault();
         searchRef.current?.focus();
-      } else if ((e.key === 'd' || e.key === 'D') && !typing) {
-        setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
-      } else if ((e.key === 'r' || e.key === 'R') && !typing) {
-        refresh();
-      } else if ((e.key === 'n' || e.key === 'N') && !typing && !e.metaKey && !e.ctrlKey) {
-        setNota((v) => !v);
-      } else if (e.key === 'Escape') {
-        searchRef.current?.blur();
+      } else if (/^[1-9]$/.test(e.key)) setTab(TABS[Number(e.key) - 1].id);
+      else if (e.key === '0' || k === 'b') {
+        e.preventDefault(); // la biblioteca enfoca su buscador: que la tecla no se escriba ahí
+        setTab('biblioteca');
       }
+      else if (k === 'd') setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
+      else if (k === 'n') setNota(true);
+      else if (k === 'r') recargar();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, []);
+  }, [hayModal, recargar, setTab]);
 
-  const activeTab = TABS.find((t) => t.id === active) ?? TABS[0];
-  const goto = (t: string) => {
-    setActive(TABS.some((x) => x.id === t) ? t : 'analisis');
-    window.scrollTo({ top: 0 });
+  const props: TabProps = {
+    d, C, pais, go: setTab,
+    verPais: (iso) => {
+      setPais(iso);
+      setTab('paises');
+    },
+    openChart: (id) => setChart({ id, list: charts.filter((c) => c.tab === tab || c.id === id).map((c) => c.id) }),
   };
-  const nav: Nav = { goto, pais, verPais: (iso3) => (setPais(iso3), goto('historico')) };
+  const View = tab === 'biblioteca' ? null : VIEWS[tab];
+  const corte = d.a?.corte.mercados ? dia(d.a.corte.mercados) : '…';
 
   return (
-    <ThemeContext.Provider value={theme}>
-      <div className="min-h-screen flex flex-col">
-        <Header
-          theme={theme}
-          setTheme={setTheme}
-          refreshing={refreshing}
-          onRefresh={refresh}
-          searchRef={searchRef}
-          query={filtros.query}
-          setQuery={(q) => filtros.set('query', q)}
-          now={now}
-          onNota={() => setNota(true)}
-          onAlertas={() => goto('analisis')}
-        />
-
-        <nav className="sticky top-12 z-20 surface border-l-0 border-r-0 border-t-0 border-token">
-          <div className="flex items-center gap-0.5 px-2 sm:px-3 overflow-x-auto scrollbar-thin">
-            {TABS.map((t) => (
-              <button
-                key={t.id}
-                onClick={() => setActive(t.id)}
-                className={`text-[12px] px-2.5 h-9 flex items-center whitespace-nowrap border-b-2 transition-colors ${
-                  active === t.id
-                    ? 'border-[var(--accent)] text-[var(--fg)] font-medium'
-                    : 'border-transparent text-muted hover:text-[var(--fg)]'
-                }`}
-              >
-                {t.label}
-              </button>
-            ))}
-          </div>
-        </nav>
-
-        {activeTab.filtrable && <FilterBar />}
-
-        <main key={refreshKey} className="flex-1 p-3 sm:p-4 max-w-[1600px] w-full mx-auto">
-          {activeTab.render(nowSlow, nav)}
-        </main>
-
-        <HealthFooter now={nowSlow} />
-        <SerieModal />
-        {nota && <NotaEjecutiva onClose={() => setNota(false)} />}
-      </div>
-    </ThemeContext.Provider>
-  );
-}
-
-export default function App() {
-  return (
-    <FiltrosProvider>
-      <SerieProvider>
-        <Shell />
-      </SerieProvider>
-    </FiltrosProvider>
+    <div className="app">
+      <Header theme={theme} toggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))} corte={corte} enVivo={origen === 'api'} cargando={cargando} query={query}
+        setQuery={(q) => {
+          setQuery(q);
+          if (q.trim() && tab !== 'biblioteca') setTab('biblioteca');
+        }}
+        searchRef={searchRef} onNota={() => setNota(true)} onFuentes={() => setFuentes(true)} onRefresh={recargar} />
+      <Tabs tabs={TABS} active={tab} onChange={(id) => setTab(id as TabId)} sepBefore="biblioteca" />
+      <main className="view" key={tab}>
+        {View ? <View {...props} /> : <Biblioteca charts={charts} query={query} setQuery={setQuery} onOpen={(id, list) => setChart({ id, list })} />}
+      </main>
+      <ChartModal c={chart ? C[chart.id] ?? null : null} list={chart?.list ?? []} onClose={() => setChart(null)} onNav={(id) => setChart((c) => (c ? { ...c, id } : c))}
+        onGo={(t) => {
+          setChart(null);
+          setTab(t);
+        }} />
+      <FuentesModal abierta={fuentes} fuentes={d.fuentes} onClose={() => setFuentes(false)}
+        origen={origen === 'api' ? 'Datos en vivo del servidor.' : snapshot ? `Copia guardada el ${dia(snapshot.generado)}: el servidor no respondió.` : 'Conectando…'} />
+      {nota && <NotaEjecutiva onClose={() => setNota(false)} />}
+    </div>
   );
 }

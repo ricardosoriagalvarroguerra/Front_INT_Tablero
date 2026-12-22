@@ -1,9 +1,9 @@
 {
   "name": "tablero-inteligente-int",
   "private": true,
-  "version": "0.9.0",
+  "version": "1.0.0",
   "type": "module",
-  "description": "Tablero Inteligente INT — command center de inteligencia económica internacional (frontend).",
+  "description": "Tablero Inteligente INT — economía internacional en una pantalla (frontend).",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
