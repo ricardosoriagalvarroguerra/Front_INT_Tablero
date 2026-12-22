@@ -55,8 +55,16 @@ await Promise.all(Object.entries(FMI).map(([id, cod]) => intenta(`FMI ${cod}`, a
 })));
 
 // ── Series largas: se guardan con su fuente, enlace y nota ───────────────────
-const largo = { consultado: hoy, series: { ARG: {}, BRA: {}, PRY: {}, GLOBAL: {} } };
-const guarda = (iso, id, label, unidad, frecuencia, puntos, fuente, url, nota = '') => { if (puntos.length) largo.series[iso][id] = { label, unidad, frecuencia, puntos, fuente, url, nota }; };
+// Se parte de lo ya guardado: si una fuente falla, su serie anterior queda como estaba.
+const largo = JSON.parse(readFileSync(ruta('largo.json'), 'utf8'));
+const fallasFmi = fallas.length;
+let n = 0;
+const guarda = (iso, id, label, unidad, frecuencia, puntos, fuente, url, nota = '') => {
+  // Vacía es falla sólo si antes había datos: hay series que la fuente nunca publicó para un país.
+  if (!puntos.length) { if (largo.series[iso][id]) throw new Error('respuesta sin valores'); return; }
+  largo.series[iso][id] = { label, unidad, frecuencia, puntos, fuente, url, nota };
+  n++;
+};
 
 // Banco Mundial
 const ISO2 = { ARG: 'AR', BRA: 'BR', PRY: 'PY' };
@@ -116,11 +124,12 @@ await Promise.all(Object.entries(FRED).map(([cod, [iso, id, label, unidad, nota]
   guarda(iso, id, label, unidad, 'mensual', s, iso === 'GLOBAL' ? 'FMI, precios de productos primarios (vía FRED)' : 'BIS (vía FRED)', `https://fred.stlouisfed.org/series/${cod}`, nota);
 })));
 
-const n = Object.values(largo.series).reduce((s, x) => s + Object.keys(x).length, 0);
-console.log(`FMI: ${cambios} series con cambios. Banco Mundial, BCB y FRED: ${n} series.`);
+console.log(`FMI: ${cambios} series con cambios. Banco Mundial, BCB y FRED: ${n} series descargadas.`);
 for (const f of fallas) console.error(`sin actualizar  ${f}`);
 if (!VER) {
   if (cambios) { weo.consultado = hoy; writeFileSync(ruta('weo.json'), JSON.stringify(weo)); }
+  // La fecha de consulta avanza sólo si se renovó todo.
+  if (fallas.length === fallasFmi) largo.consultado = hoy;
   if (n) writeFileSync(ruta('largo.json'), JSON.stringify(largo));
 }
 process.exit(fallas.length && !cambios && !n ? 1 : 0);

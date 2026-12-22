@@ -1,6 +1,6 @@
 import { scaleLinear } from 'd3-scale';
-import { useState } from 'react';
-import { Frame, useFrame } from './Frame';
+import { useRef, useState } from 'react';
+import { Desplaza, Frame, useFrame } from './Frame';
 import { textW } from './useSize';
 
 export interface DotRow {
@@ -50,7 +50,7 @@ function DotPlot({ rows, domain, fmt, band, cuts = [], ticks, w, h }: DotScalePr
   const [hi, setHi] = useState<number | null>(null);
   const N = rows.length;
   const axisH = 18;
-  const rh = Math.max(24, Math.min(46, (h - axisH) / Math.max(1, N)));
+  const rh = Math.max(16, Math.min(46, (h - axisH) / Math.max(1, N)));
   const lw = Math.min(Math.max(...rows.map((r) => textW(r.label, 12.5))) + 14, w * 0.42);
   const vw = Math.max(...rows.map((r) => textW(r.display ?? (r.value != null ? fmt(r.value) : 's/d'), 12.5, 600))) + 18;
   const x = scaleLinear().domain(domain).range([lw + vw + 8, w - 10]).clamp(true);
@@ -72,8 +72,10 @@ function DotPlot({ rows, domain, fmt, band, cuts = [], ticks, w, h }: DotScalePr
     return Math.min(Math.max(x(t), lw + vw - 8 + tw / 2), w - tw / 2);
   };
   const total = rh * N + axisH;
+  const caja = useRef<HTMLDivElement>(null);
   return (
-    <svg width={w} height={Math.min(h, total)} className="block select-none" role="img">
+    <Desplaza caja={caja} w={w} h={h} ancho={w} alto={total}>
+    <svg width={w} height={total} className="block select-none" role="img">
       {rows.map((r, i) => {
         const cy = i * rh + rh / 2;
         const shown = r.display ?? (r.value != null ? fmt(r.value) : 's/d');
@@ -85,7 +87,7 @@ function DotPlot({ rows, domain, fmt, band, cuts = [], ticks, w, h }: DotScalePr
               setHi(i);
               setTip({
                 x: r.value != null ? x(r.value) : lw,
-                y: cy - 8,
+                y: cy - 8 - (caja.current?.scrollTop ?? 0),
                 title: r.label,
                 lines: [{ v: shown }, ...(r.ref != null ? [{ k: r.refLabel ?? 'ref.', v: fmt(r.ref) }] : []), ...(r.note ? [{ v: r.note }] : [])],
               });
@@ -121,5 +123,6 @@ function DotPlot({ rows, domain, fmt, band, cuts = [], ticks, w, h }: DotScalePr
         ))}
       </g>
     </svg>
+    </Desplaza>
   );
 }

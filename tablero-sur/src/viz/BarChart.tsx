@@ -211,7 +211,7 @@ function HPlot({ items: todos, fmt = (v) => String(v), mode = 'share', polarity 
   // Si no caben todas las filas se dicen cuántas faltan: en un ranking con signo se conservan las dos puntas.
   const max = Math.max(2, Math.floor(h / 16));
   const corte = todos.length > max ? (mode === 'diverging' ? Math.ceil((max - 1) / 2) : max - 1) : -1;
-  const items: HItem[] = corte < 0 ? todos : [...todos.slice(0, corte), { label: `⋯ ${todos.length - max + 1} más`, value: null, hueco: true }, ...(mode === 'diverging' ? todos.slice(-(max - 1 - corte)) : [])];
+  const items: HItem[] = corte < 0 ? todos : [...todos.slice(0, corte), { label: `⋯ ${todos.length - max + 1} más`, value: null, hueco: true }, ...(mode === 'diverging' && max - 1 > corte ? todos.slice(-(max - 1 - corte)) : [])];
   const N = items.length;
   const rh = Math.max(16, Math.min(46, h / Math.max(1, N)));
   const t = Math.max(6, Math.min(15, rh * 0.42));

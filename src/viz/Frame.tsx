@@ -1,5 +1,5 @@
 import { createContext, useContext, useState } from 'react';
-import type { ReactNode } from 'react';
+import type { ReactNode, Ref } from 'react';
 import { useSize } from './useSize';
 
 export interface Tip {
@@ -43,6 +43,16 @@ export function Frame({ children, className = '' }: { children: (w: number, h: n
         )}
       </div>
     </FrameCtx.Provider>
+  );
+}
+
+/** Cuando el contenido no cabe, se desplaza dentro del panel: ninguna fila ni columna desaparece en silencio. */
+export function Desplaza({ caja, w, h, ancho, alto, children }: { caja?: Ref<HTMLDivElement>; w: number; h: number; ancho: number; alto: number; children: ReactNode }) {
+  const { setTip } = useFrame();
+  return (
+    <div ref={caja} onScroll={() => setTip(null)} style={{ width: w, height: h, overflowX: ancho > w + 1 ? 'auto' : 'hidden', overflowY: alto > h + 1 ? 'auto' : 'hidden' }}>
+      {children}
+    </div>
   );
 }
 
