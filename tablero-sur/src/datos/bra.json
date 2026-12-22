@@ -1,0 +1,2431 @@
+{
+ "iso": "BRA",
+ "corte": "2026-12-22",
+ "indicadores": [
+  {
+   "id": "ipc",
+   "label": "Inflación interanual (IPCA)",
+   "valor": 4.82,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": 4.63,
+   "previoPeriodo": "oct 2026",
+   "fuente": "IBGE",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro",
+   "nota": "Por encima del techo de tolerancia de la meta (4,50%; centro 3%). Acumulado ene–nov: 4,47%."
+  },
+  {
+   "id": "ipc_mensual",
+   "label": "Inflación mensual (IPCA)",
+   "valor": 0.36,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": 0.14,
+   "previoPeriodo": "oct 2026",
+   "fuente": "IBGE",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro",
+   "nota": ""
+  },
+  {
+   "id": "ipc_nucleo",
+   "label": "Inflación núcleo (media de los núcleos)",
+   "valor": 4.46,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": 4.51,
+   "previoPeriodo": "oct 2026",
+   "fuente": "Banco Central do Brasil, vía Riconnect",
+   "url": "https://riconnect.rico.com.vc/analises/resultado-ipca-acumulado/",
+   "nota": "Interanual, media de los núcleos que sigue el BC. Paulo Gala da 4,5% (redondeado)."
+  },
+  {
+   "id": "tasa_politica",
+   "label": "Tasa Selic",
+   "valor": 13.75,
+   "unidad": "% anual",
+   "fecha": "2026-12-09",
+   "periodo": "dic 2026",
+   "previo": 13.75,
+   "previoPeriodo": "nov 2026",
+   "fuente": "Copom / Banco Central do Brasil, vía O Investimento Certo",
+   "url": "https://oinvestimentocerto.com/calendario-copom/",
+   "nota": "Segunda pausa seguida, unánime, tras cinco recortes de 0,25 pp entre marzo y septiembre de 2026."
+  },
+  {
+   "id": "pib_trim",
+   "label": "PIB, variación interanual",
+   "valor": 1.1,
+   "unidad": "%",
+   "fecha": "2026-09-30",
+   "periodo": "T3 2026",
+   "previo": 2.4,
+   "previoPeriodo": "T2 2026",
+   "fuente": "IBGE",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026",
+   "nota": "Desestacionalizado: -0,4% frente a T2, primera caída desde T2 2021. El dato de T2 fue revisado de 2,0% a 2,4%."
+  },
+  {
+   "id": "actividad",
+   "label": "Actividad económica (IBC-Br), interanual",
+   "valor": -0.7,
+   "unidad": "%",
+   "fecha": "2026-10-31",
+   "periodo": "oct 2026",
+   "previo": null,
+   "previoPeriodo": "",
+   "fuente": "Banco Central do Brasil, vía Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc",
+   "nota": "Sin ajuste estacional (109,21 frente a 109,99). Con ajuste: +0,12% mensual. En 12 meses: +1,3%."
+  },
+  {
+   "id": "desempleo",
+   "label": "Tasa de desocupación (PNAD Contínua)",
+   "valor": 5.1,
+   "unidad": "%",
+   "fecha": "2026-10-31",
+   "periodo": "ago–oct 2026",
+   "previo": 5.2,
+   "previoPeriodo": "jul–sep 2026",
+   "fuente": "IBGE, vía Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/taxa-de-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro",
+   "nota": "Iguala el mínimo de la serie (dic 2025). El IBGE la compara con el trimestre sin solape may–jul: 5,3%; un año antes: 5,4%."
+  },
+  {
+   "id": "dolar",
+   "label": "Dólar comercial",
+   "valor": 5.655,
+   "unidad": "BRL por USD",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": 5.66,
+   "previoPeriodo": "18 dic 2026",
+   "fuente": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-21-dezembro-2026/",
+   "nota": "Cierre del dólar comercial (CNN 5,6551; Suno 5,6565; SpaceMoney 5,642). La PTAX del BC era 5,7256 el 17-dic."
+  },
+  {
+   "id": "reservas",
+   "label": "Reservas internacionales",
+   "valor": 365540,
+   "unidad": "M USD",
+   "fecha": "2026-12-17",
+   "periodo": "17 dic 2026",
+   "previo": 359797,
+   "previoPeriodo": "nov 2026",
+   "fuente": "Banco Central do Brasil (SGS 13982), vía O Cafezinho",
+   "url": "https://www.ocafezinho.com/2026-12-18/brasil-acumula-us-3655-bilhoes-em-reservas-sete-vezes-acima-do-colchao-bruto-da-argentina",
+   "nota": "Concepto liquidez; en concepto caja, 356.040 M USD. El previo es el cierre de noviembre según Trading Economics."
+  },
+  {
+   "id": "riesgo_pais",
+   "label": "Riesgo país (EMBI)",
+   "valor": 187,
+   "unidad": "pb",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "JP Morgan (EMBI), vía Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/",
+   "nota": "Cierre de noviembre, misma fuente que los demás países. Otra publicación daba 220 pb el 22 de noviembre."
+  },
+  {
+   "id": "resultado_fiscal",
+   "label": "Resultado nominal del sector público",
+   "valor": -9.43,
+   "unidad": "% PIB",
+   "fecha": "2026-10-31",
+   "periodo": "12 meses a oct 2026",
+   "previo": null,
+   "previoPeriodo": "",
+   "fuente": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202611_Texto_de_estatisticas_fiscais.pdf",
+   "nota": "Déficit de 1.269,5 mil millones de reales en 12 meses."
+  },
+  {
+   "id": "resultado_primario",
+   "label": "Resultado primario del sector público",
+   "valor": -0.4,
+   "unidad": "% PIB",
+   "fecha": "2026-10-31",
+   "periodo": "12 meses a oct 2026",
+   "previo": -0.52,
+   "previoPeriodo": "12 meses a sep 2026",
+   "fuente": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202611_Texto_de_estatisticas_fiscais.pdf",
+   "nota": "Déficit de 53,5 mil millones de reales en 12 meses."
+  },
+  {
+   "id": "intereses",
+   "label": "Gasto en intereses del sector público",
+   "valor": 9.03,
+   "unidad": "% PIB",
+   "fecha": "2026-10-31",
+   "periodo": "12 meses a oct 2026",
+   "previo": 7.84,
+   "previoPeriodo": "12 meses a oct 2025",
+   "fuente": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202611_Texto_de_estatisticas_fiscais.pdf",
+   "nota": "1.216,0 mil millones de reales en 12 meses."
+  },
+  {
+   "id": "deuda_publica",
+   "label": "Deuda bruta del gobierno general (DBGG)",
+   "valor": 83.7,
+   "unidad": "% PIB",
+   "fecha": "2026-10-31",
+   "periodo": "oct 2026",
+   "previo": 82.9,
+   "previoPeriodo": "ago 2026",
+   "fuente": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202611_Texto_de_estatisticas_fiscais.pdf",
+   "nota": "Definición del Banco Central. El FMI usa otra más amplia y da una cifra más alta: 93,3% en 2025 frente a 78,6% del BC."
+  },
+  {
+   "id": "cuenta_corriente",
+   "label": "Cuenta corriente",
+   "valor": -2.34,
+   "unidad": "% PIB",
+   "fecha": "2026-10-31",
+   "periodo": "12 meses a oct 2026",
+   "previo": -2.36,
+   "previoPeriodo": "12 meses a sep 2026",
+   "fuente": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202611_Texto_de_estatisticas_do_setor_externo.pdf",
+   "nota": "Déficit de 60,6 mil millones de USD; un año antes, 3,39% del PIB. Inversión directa: 3,37% del PIB."
+  },
+  {
+   "id": "exportaciones",
+   "label": "Exportaciones de bienes, acumulado",
+   "valor": 356750,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": 317568.2,
+   "previoPeriodo": "ene–nov 2025",
+   "fuente": "Secex/MDIC, vía Jornal GGN",
+   "url": "https://jornalggn.com.br/economia/balanca-comercial-superavit-novembro-2026/",
+   "nota": "+12,3% interanual. Ya supera el récord de todo 2025 (348.700 M USD)."
+  },
+  {
+   "id": "saldo_comercial",
+   "label": "Saldo comercial, acumulado",
+   "valor": 78470,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": 58745.2,
+   "previoPeriodo": "ene–nov 2025",
+   "fuente": "Secex/MDIC, vía Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/superavit-brasileiro-ultrapassa-os-us-7-bilhoes-no-mes-de-novembro",
+   "nota": "+33,6% interanual. Preliminar hasta la segunda semana de diciembre: 81.100 M USD."
+  },
+  {
+   "id": "pobreza",
+   "label": "Pobreza (línea de US$ 8,30 PPA/día)",
+   "valor": 24.8,
+   "unidad": "% de la población",
+   "fecha": "2025-12-31",
+   "periodo": "2025",
+   "previo": 26.5,
+   "previoPeriodo": "2024",
+   "fuente": "IBGE, Síntese de Indicadores Sociais 2026",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8",
+   "nota": "Mínimo de la serie iniciada en 2012. Pobreza extrema (US$ 3,00/día): 4,6%."
+  },
+  {
+   "id": "salario_minimo",
+   "label": "Salario mínimo mensual",
+   "valor": 1621,
+   "unidad": "BRL",
+   "fecha": "2026-12-22",
+   "periodo": "2026",
+   "previo": null,
+   "previoPeriodo": "",
+   "fuente": "Gobierno federal, vía Portal Brasil",
+   "url": "https://portalbrasil.net/indices/salariominimo/salario-minimo-2027/",
+   "nota": "Anunciado 1.743 BRL (+7,53%) desde el 1-ene-2027; el decreto no constaba publicado al 20-dic."
+  },
+  {
+   "id": "expectativa_ipc_12m",
+   "label": "Inflación esperada a 12 meses",
+   "valor": 5.52,
+   "unidad": "%",
+   "fecha": "2026-12-09",
+   "periodo": "dic 2026",
+   "previo": 4.99,
+   "previoPeriodo": "nov 2026",
+   "fuente": "Focus/BCB, vía ranking MoneYou–Lev (AVNews)",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/juro-real-brasil-cai-ao-3-lugar-com-selic-parada",
+   "nota": "Mediana Focus a 12 meses usada en el ranking (5,5158%). Una sola fuente; fecha aproximada, la del Copom de diciembre."
+  },
+  {
+   "id": "tasa_real_exante",
+   "label": "Tasa de interés real ex ante",
+   "valor": 7.91,
+   "unidad": "% anual",
+   "fecha": "2026-12-09",
+   "periodo": "dic 2026",
+   "previo": 9.05,
+   "previoPeriodo": "nov 2026",
+   "fuente": "MoneYou / Lev Intelligence, vía AVNews",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/juro-real-brasil-cai-ao-3-lugar-com-selic-parada",
+   "nota": "Curva de DI a 12 meses menos inflación esperada. Tercera más alta de 40 países, tras Turquía y Rusia. Fecha aproximada, la del Copom."
+  },
+  {
+   "id": "bolsa",
+   "label": "Ibovespa",
+   "valor": 167388,
+   "unidad": "puntos",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": 165061,
+   "previoPeriodo": "18 dic 2026",
+   "fuente": "B3, vía SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-21-12-2026/",
+   "nota": "+1,41% en el día."
+  }
+ ],
+ "series": {
+  "reservas": {
+   "label": "Reservas",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2022",
+     324700
+    ],
+    [
+     "2023",
+     355030
+    ],
+    [
+     "2024",
+     329730
+    ],
+    [
+     "2025",
+     358230
+    ],
+    [
+     "2026*",
+     365540
+    ]
+   ],
+   "fuente": "Banco Central do Brasil, Relatório de Gestão das Reservas",
+   "url": "https://www.bcb.gov.br/content/publicacoes/relgestaoreservas/GESTAORESERVAS202603-relatorio_anual_reservas_internacionais_2026.pdf",
+   "nota": "Concepto caja al cierre. 2026*: 17 de diciembre, concepto liquidez."
+  },
+  "dolar": {
+   "label": "Dólar PTAX venta, cierre de año",
+   "unidad": "BRL por USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2015",
+     3.9048
+    ],
+    [
+     "2016",
+     3.2591
+    ],
+    [
+     "2017",
+     3.308
+    ],
+    [
+     "2018",
+     3.8748
+    ],
+    [
+     "2019",
+     4.0307
+    ],
+    [
+     "2020",
+     5.1967
+    ],
+    [
+     "2021",
+     5.5805
+    ],
+    [
+     "2022",
+     5.2177
+    ],
+    [
+     "2023",
+     4.8413
+    ],
+    [
+     "2024",
+     6.1923
+    ],
+    [
+     "2025",
+     5.5024
+    ],
+    [
+     "2026*",
+     5.7256
+    ]
+   ],
+   "fuente": "Banco Central do Brasil (PTAX), vía Trivision, Falazuki y moed.as",
+   "url": "https://trivisiontechglobal.com/pt/economia/dolar/",
+   "nota": "PTAX. 2026*: 17 de diciembre."
+  },
+  "riesgo_pais": {
+   "label": "EMBI+ Brasil, cierre de año",
+   "unidad": "pb",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2015",
+     523
+    ],
+    [
+     "2016",
+     328
+    ],
+    [
+     "2017",
+     240
+    ],
+    [
+     "2018",
+     276
+    ],
+    [
+     "2019",
+     214
+    ],
+    [
+     "2020",
+     260
+    ],
+    [
+     "2021",
+     326
+    ],
+    [
+     "2022",
+     256
+    ],
+    [
+     "2023",
+     195
+    ]
+   ],
+   "fuente": "J.P. Morgan/Ipeadata, vía Pente Fino Brasil",
+   "url": "https://pentefinobrasil.app/indicador/risco-pais-embi",
+   "nota": "EMBI+ de JP Morgan, vía Ipeadata, que dejó de publicarlo en julio de 2024. No comparable con el EMBI que se usa para comparar países."
+  },
+  "exportaciones": {
+   "label": "Exportaciones",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2021",
+     280394
+    ],
+    [
+     "2022",
+     335007
+    ],
+    [
+     "2023",
+     339673
+    ],
+    [
+     "2024",
+     337036
+    ],
+    [
+     "2025",
+     348700
+    ],
+    [
+     "2026*",
+     356750
+    ]
+   ],
+   "fuente": "Secex/MDIC",
+   "url": "https://www.infomoney.com.br/?p=3162397",
+   "nota": "Cifras de cada cierre anual, sin revisiones posteriores. 2026*: enero–noviembre."
+  },
+  "importaciones": {
+   "label": "Importaciones",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2021",
+     219386
+    ],
+    [
+     "2022",
+     272697
+    ],
+    [
+     "2023",
+     240835
+    ],
+    [
+     "2024",
+     262484
+    ],
+    [
+     "2025",
+     280400
+    ],
+    [
+     "2026*",
+     278280
+    ]
+   ],
+   "fuente": "Secex/MDIC",
+   "url": "https://www.infomoney.com.br/?p=3162397",
+   "nota": "2026*: enero–noviembre, como exportaciones menos saldo."
+  },
+  "resultado_primario": {
+   "label": "Resultado primario del sector público consolidado",
+   "unidad": "% PIB",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2015",
+     -1.86
+    ],
+    [
+     "2016",
+     -2.48
+    ],
+    [
+     "2017",
+     -1.68
+    ],
+    [
+     "2018",
+     -1.55
+    ],
+    [
+     "2019",
+     -0.84
+    ],
+    [
+     "2020",
+     -9.24
+    ],
+    [
+     "2021",
+     0.72
+    ],
+    [
+     "2022",
+     1.25
+    ],
+    [
+     "2023",
+     -2.28
+    ],
+    [
+     "2024",
+     -0.4
+    ],
+    [
+     "2025",
+     -0.43
+    ],
+    [
+     "2026*",
+     -0.4
+    ]
+   ],
+   "fuente": "Banco Central do Brasil (SGS 5793), vía Dado Bruto",
+   "url": "https://dadobruto.com/brasil-em-numeros/resultado-primario",
+   "nota": "Sector público consolidado. 2026*: 12 meses a octubre."
+  },
+  "resultado_nominal": {
+   "label": "Resultado nominal del sector público consolidado",
+   "unidad": "% PIB",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2023",
+     -8.84
+    ],
+    [
+     "2024",
+     -8.47
+    ],
+    [
+     "2025",
+     -8.34
+    ],
+    [
+     "2026*",
+     -9.43
+    ]
+   ],
+   "fuente": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202601_Texto_de_estatisticas_fiscais.pdf",
+   "nota": "Sector público consolidado. 2026*: 12 meses a octubre."
+  },
+  "deuda_publica": {
+   "label": "Deuda bruta del gobierno general, definición BCB",
+   "unidad": "% PIB",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2015",
+     65.5
+    ],
+    [
+     "2016",
+     69.84
+    ],
+    [
+     "2017",
+     73.72
+    ],
+    [
+     "2018",
+     75.27
+    ],
+    [
+     "2019",
+     74.44
+    ],
+    [
+     "2020",
+     86.94
+    ],
+    [
+     "2021",
+     77.31
+    ],
+    [
+     "2022",
+     71.68
+    ],
+    [
+     "2023",
+     73.83
+    ],
+    [
+     "2024",
+     76.27
+    ],
+    [
+     "2025",
+     78.64
+    ],
+    [
+     "2026*",
+     83.7
+    ]
+   ],
+   "fuente": "Banco Central do Brasil, vía Daily Journal",
+   "url": "https://dailyjournal.news/indicadores/brasil/divida-bruta-pib",
+   "nota": "Deuda bruta del gobierno general, definición del Banco Central. 2026*: octubre. El FMI usa una definición más amplia (93% en 2025)."
+  },
+  "dbgg_proyeccion": {
+   "label": "DBGG proyectada, escenario base de la IFI",
+   "unidad": "% PIB",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2026",
+     82.8
+    ],
+    [
+     "2028",
+     89.4
+    ],
+    [
+     "2029",
+     91.5
+    ],
+    [
+     "2030",
+     93.7
+    ],
+    [
+     "2032",
+     98.5
+    ],
+    [
+     "2037",
+     109.7
+    ]
+   ],
+   "fuente": "Instituição Fiscal Independente (Senado)",
+   "url": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf",
+   "nota": "Proyección de la IFI, escenario base de diciembre de 2026. En 2037: 73,8% en el optimista y 171,7% en el pesimista."
+  },
+  "ipc_interanual": {
+   "label": "IPCA interanual",
+   "unidad": "%",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2024-12",
+     4.83
+    ],
+    [
+     "2025-01",
+     4.56
+    ],
+    [
+     "2025-02",
+     5.06
+    ],
+    [
+     "2025-03",
+     5.48
+    ],
+    [
+     "2025-04",
+     5.53
+    ],
+    [
+     "2025-05",
+     5.32
+    ],
+    [
+     "2025-06",
+     5.35
+    ],
+    [
+     "2025-07",
+     5.23
+    ],
+    [
+     "2025-08",
+     5.13
+    ],
+    [
+     "2025-09",
+     5.17
+    ],
+    [
+     "2025-10",
+     4.68
+    ],
+    [
+     "2025-11",
+     4.46
+    ],
+    [
+     "2025-12",
+     4.26
+    ],
+    [
+     "2026-01",
+     4.44
+    ],
+    [
+     "2026-02",
+     3.81
+    ],
+    [
+     "2026-03",
+     4.14
+    ],
+    [
+     "2026-04",
+     4.39
+    ],
+    [
+     "2026-05",
+     4.72
+    ],
+    [
+     "2026-06",
+     4.64
+    ],
+    [
+     "2026-07",
+     4.44
+    ],
+    [
+     "2026-08",
+     4.22
+    ],
+    [
+     "2026-09",
+     4.58
+    ],
+    [
+     "2026-10",
+     4.63
+    ],
+    [
+     "2026-11",
+     4.82
+    ]
+   ],
+   "fuente": "IBGE, vía tablas de IPCA",
+   "url": "https://investidor10.com.br/indices/ipca/",
+   "nota": ""
+  },
+  "ipc_mensual": {
+   "label": "IPCA mensual",
+   "unidad": "%",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2024-12",
+     0.52
+    ],
+    [
+     "2025-01",
+     0.16
+    ],
+    [
+     "2025-02",
+     1.31
+    ],
+    [
+     "2025-03",
+     0.56
+    ],
+    [
+     "2025-04",
+     0.43
+    ],
+    [
+     "2025-05",
+     0.26
+    ],
+    [
+     "2025-06",
+     0.24
+    ],
+    [
+     "2025-07",
+     0.26
+    ],
+    [
+     "2025-08",
+     -0.11
+    ],
+    [
+     "2025-09",
+     0.48
+    ],
+    [
+     "2025-10",
+     0.09
+    ],
+    [
+     "2025-11",
+     0.18
+    ],
+    [
+     "2025-12",
+     0.33
+    ],
+    [
+     "2026-01",
+     0.33
+    ],
+    [
+     "2026-02",
+     0.7
+    ],
+    [
+     "2026-03",
+     0.88
+    ],
+    [
+     "2026-04",
+     0.67
+    ],
+    [
+     "2026-05",
+     0.58
+    ],
+    [
+     "2026-06",
+     0.16
+    ],
+    [
+     "2026-07",
+     0.07
+    ],
+    [
+     "2026-08",
+     -0.32
+    ],
+    [
+     "2026-09",
+     0.82
+    ],
+    [
+     "2026-10",
+     0.14
+    ],
+    [
+     "2026-11",
+     0.36
+    ]
+   ],
+   "fuente": "IBGE, vía tablas de IPCA",
+   "url": "https://investidor10.com.br/indices/ipca/",
+   "nota": ""
+  },
+  "dolar_mensual": {
+   "label": "Dólar PTAX venta, cierre de mes",
+   "unidad": "BRL por USD",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-11",
+     5.3338
+    ],
+    [
+     "2025-12",
+     5.5024
+    ],
+    [
+     "2026-01",
+     5.2301
+    ],
+    [
+     "2026-02",
+     5.1495
+    ],
+    [
+     "2026-03",
+     5.2194
+    ],
+    [
+     "2026-04",
+     4.9886
+    ],
+    [
+     "2026-05",
+     5.0569
+    ],
+    [
+     "2026-06",
+     5.1766
+    ],
+    [
+     "2026-07",
+     5.0773
+    ],
+    [
+     "2026-08",
+     5.1816
+    ],
+    [
+     "2026-09",
+     5.1809
+    ],
+    [
+     "2026-10",
+     5.4212
+    ],
+    [
+     "2026-11",
+     5.5501
+    ],
+    [
+     "2026-12*",
+     5.655
+    ]
+   ],
+   "fuente": "Banco Central do Brasil (PTAX), vía Portal de Finanças, moed.as y O Investimento Certo",
+   "url": "https://oinvestimentocerto.com/dolar-hoje/",
+   "nota": "PTAX de fin de mes. Diciembre*: 21 de diciembre."
+  },
+  "desempleo_mensual": {
+   "label": "Desocupación, trimestre móvil terminado en el mes",
+   "unidad": "%",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-03",
+     7.0
+    ],
+    [
+     "2025-04",
+     6.6
+    ],
+    [
+     "2025-06",
+     5.8
+    ],
+    [
+     "2025-07",
+     5.6
+    ],
+    [
+     "2025-08",
+     5.6
+    ],
+    [
+     "2025-09",
+     5.6
+    ],
+    [
+     "2025-10",
+     5.4
+    ],
+    [
+     "2025-11",
+     5.2
+    ],
+    [
+     "2025-12",
+     5.1
+    ],
+    [
+     "2026-01",
+     5.4
+    ],
+    [
+     "2026-02",
+     5.8
+    ],
+    [
+     "2026-03",
+     6.1
+    ],
+    [
+     "2026-05",
+     5.6
+    ],
+    [
+     "2026-06",
+     5.4
+    ],
+    [
+     "2026-07",
+     5.3
+    ],
+    [
+     "2026-08",
+     5.3
+    ],
+    [
+     "2026-09",
+     5.2
+    ],
+    [
+     "2026-10",
+     5.1
+    ]
+   ],
+   "fuente": "IBGE, PNAD Contínua (SIDRA, tabla 6381)",
+   "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/17270-pnad-continua.html",
+   "nota": "Trimestre móvil terminado en cada mes. Sin dato confirmado de may 2025 y abr 2026."
+  },
+  "pib_interanual": {
+   "label": "PIB, variación interanual",
+   "unidad": "%",
+   "frecuencia": "trimestral",
+   "puntos": [
+    [
+     "2025-T1",
+     3.1
+    ],
+    [
+     "2025-T2",
+     2.4
+    ],
+    [
+     "2025-T3",
+     2.4
+    ],
+    [
+     "2025-T4",
+     2.2
+    ],
+    [
+     "2026-T1",
+     2.4
+    ],
+    [
+     "2026-T2",
+     2.4
+    ],
+    [
+     "2026-T3",
+     1.1
+    ]
+   ],
+   "fuente": "IBGE, vía Brasil Indicadores y BNDES",
+   "url": "https://brasilindicadores.com.br/pib/",
+   "nota": "Serie revisada por el IBGE en diciembre de 2026."
+  },
+  "tasa_decisiones": {
+   "label": "Selic: decisiones del Copom",
+   "unidad": "% anual",
+   "frecuencia": "evento",
+   "puntos": [
+    [
+     "2021-01-20",
+     2.0
+    ],
+    [
+     "2021-03-17",
+     2.75
+    ],
+    [
+     "2021-05-05",
+     3.5
+    ],
+    [
+     "2021-06-16",
+     4.25
+    ],
+    [
+     "2021-08-04",
+     5.25
+    ],
+    [
+     "2021-09-22",
+     6.25
+    ],
+    [
+     "2021-10-27",
+     7.75
+    ],
+    [
+     "2021-12-08",
+     9.25
+    ],
+    [
+     "2022-02-02",
+     10.75
+    ],
+    [
+     "2022-03-16",
+     11.75
+    ],
+    [
+     "2022-05-04",
+     12.75
+    ],
+    [
+     "2022-06-15",
+     13.25
+    ],
+    [
+     "2022-08-03",
+     13.75
+    ],
+    [
+     "2022-09-21",
+     13.75
+    ],
+    [
+     "2022-10-26",
+     13.75
+    ],
+    [
+     "2022-12-07",
+     13.75
+    ],
+    [
+     "2023-02-01",
+     13.75
+    ],
+    [
+     "2023-03-22",
+     13.75
+    ],
+    [
+     "2023-05-03",
+     13.75
+    ],
+    [
+     "2023-06-21",
+     13.75
+    ],
+    [
+     "2023-08-02",
+     13.25
+    ],
+    [
+     "2023-09-20",
+     12.75
+    ],
+    [
+     "2023-11-01",
+     12.25
+    ],
+    [
+     "2023-12-13",
+     11.75
+    ],
+    [
+     "2024-01-31",
+     11.25
+    ],
+    [
+     "2024-03-20",
+     10.75
+    ],
+    [
+     "2024-05-08",
+     10.5
+    ],
+    [
+     "2024-09-18",
+     10.75
+    ],
+    [
+     "2024-11-06",
+     11.25
+    ],
+    [
+     "2024-12-11",
+     12.25
+    ],
+    [
+     "2025-01-29",
+     13.25
+    ],
+    [
+     "2025-03-19",
+     14.25
+    ],
+    [
+     "2025-05-07",
+     14.75
+    ],
+    [
+     "2025-06-18",
+     15.0
+    ],
+    [
+     "2026-01-28",
+     15.0
+    ],
+    [
+     "2026-03-18",
+     14.75
+    ],
+    [
+     "2026-04-29",
+     14.5
+    ],
+    [
+     "2026-06-17",
+     14.25
+    ],
+    [
+     "2026-08-05",
+     14.0
+    ],
+    [
+     "2026-09-16",
+     13.75
+    ],
+    [
+     "2026-11-04",
+     13.75
+    ],
+    [
+     "2026-12-09",
+     13.75
+    ]
+   ],
+   "fuente": "Banco Central do Brasil, vía O Investimento Certo, Yahii y Boombust",
+   "url": "https://oinvestimentocerto.com/tabela-selic/",
+   "nota": "Todos los cambios desde 2021."
+  },
+  "tasa_mensual": {
+   "label": "Selic",
+   "unidad": "% anual",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2015-01",
+     12.25
+    ],
+    [
+     "2015-02",
+     12.25
+    ],
+    [
+     "2015-03",
+     12.75
+    ],
+    [
+     "2015-04",
+     13.25
+    ],
+    [
+     "2015-05",
+     13.25
+    ],
+    [
+     "2015-06",
+     13.75
+    ],
+    [
+     "2015-07",
+     14.25
+    ],
+    [
+     "2015-08",
+     14.25
+    ],
+    [
+     "2015-09",
+     14.25
+    ],
+    [
+     "2015-10",
+     14.25
+    ],
+    [
+     "2015-11",
+     14.25
+    ],
+    [
+     "2015-12",
+     14.25
+    ],
+    [
+     "2016-01",
+     14.25
+    ],
+    [
+     "2016-02",
+     14.25
+    ],
+    [
+     "2016-03",
+     14.25
+    ],
+    [
+     "2016-04",
+     14.25
+    ],
+    [
+     "2016-05",
+     14.25
+    ],
+    [
+     "2016-06",
+     14.25
+    ],
+    [
+     "2016-07",
+     14.25
+    ],
+    [
+     "2016-08",
+     14.25
+    ],
+    [
+     "2016-09",
+     14.25
+    ],
+    [
+     "2016-10",
+     14
+    ],
+    [
+     "2016-11",
+     14
+    ],
+    [
+     "2016-12",
+     13.75
+    ],
+    [
+     "2017-01",
+     13
+    ],
+    [
+     "2017-02",
+     12.25
+    ],
+    [
+     "2017-03",
+     12.25
+    ],
+    [
+     "2017-04",
+     11.25
+    ],
+    [
+     "2017-05",
+     11.25
+    ],
+    [
+     "2017-06",
+     10.25
+    ],
+    [
+     "2017-07",
+     9.25
+    ],
+    [
+     "2017-08",
+     9.25
+    ],
+    [
+     "2017-09",
+     8.25
+    ],
+    [
+     "2017-10",
+     7.5
+    ],
+    [
+     "2017-11",
+     7.5
+    ],
+    [
+     "2017-12",
+     7
+    ],
+    [
+     "2018-01",
+     7
+    ],
+    [
+     "2018-02",
+     6.75
+    ],
+    [
+     "2018-03",
+     6.5
+    ],
+    [
+     "2018-04",
+     6.5
+    ],
+    [
+     "2018-05",
+     6.5
+    ],
+    [
+     "2018-06",
+     6.5
+    ],
+    [
+     "2018-07",
+     6.5
+    ],
+    [
+     "2018-08",
+     6.5
+    ],
+    [
+     "2018-09",
+     6.5
+    ],
+    [
+     "2018-10",
+     6.5
+    ],
+    [
+     "2018-11",
+     6.5
+    ],
+    [
+     "2018-12",
+     6.5
+    ],
+    [
+     "2019-01",
+     6.5
+    ],
+    [
+     "2019-02",
+     6.5
+    ],
+    [
+     "2019-03",
+     6.5
+    ],
+    [
+     "2019-04",
+     6.5
+    ],
+    [
+     "2019-05",
+     6.5
+    ],
+    [
+     "2019-06",
+     6.5
+    ],
+    [
+     "2019-07",
+     6.5
+    ],
+    [
+     "2019-08",
+     6
+    ],
+    [
+     "2019-09",
+     5.5
+    ],
+    [
+     "2019-10",
+     5
+    ],
+    [
+     "2019-11",
+     5
+    ],
+    [
+     "2019-12",
+     4.5
+    ],
+    [
+     "2020-01",
+     4.5
+    ],
+    [
+     "2020-02",
+     4.25
+    ],
+    [
+     "2020-03",
+     3.75
+    ],
+    [
+     "2020-04",
+     3.75
+    ],
+    [
+     "2020-05",
+     3
+    ],
+    [
+     "2020-06",
+     2.25
+    ],
+    [
+     "2020-07",
+     2.25
+    ],
+    [
+     "2020-08",
+     2
+    ],
+    [
+     "2020-09",
+     2
+    ],
+    [
+     "2020-10",
+     2
+    ],
+    [
+     "2020-11",
+     2
+    ],
+    [
+     "2020-12",
+     2
+    ],
+    [
+     "2021-01",
+     2
+    ],
+    [
+     "2021-02",
+     2
+    ],
+    [
+     "2021-03",
+     2.75
+    ],
+    [
+     "2021-04",
+     2.75
+    ],
+    [
+     "2021-05",
+     3.5
+    ],
+    [
+     "2021-06",
+     4.25
+    ],
+    [
+     "2021-07",
+     4.25
+    ],
+    [
+     "2021-08",
+     5.25
+    ],
+    [
+     "2021-09",
+     6.25
+    ],
+    [
+     "2021-10",
+     7.75
+    ],
+    [
+     "2021-11",
+     7.75
+    ],
+    [
+     "2021-12",
+     9.25
+    ],
+    [
+     "2022-01",
+     9.25
+    ],
+    [
+     "2022-02",
+     10.75
+    ],
+    [
+     "2022-03",
+     11.75
+    ],
+    [
+     "2022-04",
+     11.75
+    ],
+    [
+     "2022-05",
+     12.75
+    ],
+    [
+     "2022-06",
+     13.25
+    ],
+    [
+     "2022-07",
+     13.25
+    ],
+    [
+     "2022-08",
+     13.75
+    ],
+    [
+     "2022-09",
+     13.75
+    ],
+    [
+     "2022-10",
+     13.75
+    ],
+    [
+     "2022-11",
+     13.75
+    ],
+    [
+     "2022-12",
+     13.75
+    ],
+    [
+     "2023-01",
+     13.75
+    ],
+    [
+     "2023-02",
+     13.75
+    ],
+    [
+     "2023-03",
+     13.75
+    ],
+    [
+     "2023-04",
+     13.75
+    ],
+    [
+     "2023-05",
+     13.75
+    ],
+    [
+     "2023-06",
+     13.75
+    ],
+    [
+     "2023-07",
+     13.75
+    ],
+    [
+     "2023-08",
+     13.25
+    ],
+    [
+     "2023-09",
+     12.75
+    ],
+    [
+     "2023-10",
+     12.75
+    ],
+    [
+     "2023-11",
+     12.25
+    ],
+    [
+     "2023-12",
+     11.75
+    ],
+    [
+     "2024-01",
+     11.75
+    ],
+    [
+     "2024-02",
+     11.25
+    ],
+    [
+     "2024-03",
+     10.75
+    ],
+    [
+     "2024-04",
+     10.75
+    ],
+    [
+     "2024-05",
+     10.5
+    ],
+    [
+     "2024-06",
+     10.5
+    ],
+    [
+     "2024-07",
+     10.5
+    ],
+    [
+     "2024-08",
+     10.5
+    ],
+    [
+     "2024-09",
+     10.75
+    ],
+    [
+     "2024-10",
+     10.75
+    ],
+    [
+     "2024-11",
+     11.25
+    ],
+    [
+     "2024-12",
+     12.25
+    ],
+    [
+     "2025-01",
+     13.25
+    ],
+    [
+     "2025-02",
+     13.25
+    ],
+    [
+     "2025-03",
+     14.25
+    ],
+    [
+     "2025-04",
+     14.25
+    ],
+    [
+     "2025-05",
+     14.75
+    ],
+    [
+     "2025-06",
+     15
+    ],
+    [
+     "2025-07",
+     15
+    ],
+    [
+     "2025-08",
+     15
+    ],
+    [
+     "2025-09",
+     15
+    ],
+    [
+     "2025-10",
+     15
+    ],
+    [
+     "2025-11",
+     15
+    ],
+    [
+     "2025-12",
+     15
+    ],
+    [
+     "2026-01",
+     15
+    ],
+    [
+     "2026-02",
+     15
+    ],
+    [
+     "2026-03",
+     14.75
+    ],
+    [
+     "2026-04",
+     14.5
+    ],
+    [
+     "2026-05",
+     14.5
+    ],
+    [
+     "2026-06",
+     14.25
+    ],
+    [
+     "2026-07",
+     14.25
+    ],
+    [
+     "2026-08",
+     14
+    ],
+    [
+     "2026-09",
+     13.75
+    ],
+    [
+     "2026-10",
+     13.75
+    ],
+    [
+     "2026-11",
+     13.75
+    ],
+    [
+     "2026-12",
+     13.75
+    ]
+   ],
+   "fuente": "BIS, tasas de política monetaria · Copom",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "nota": "Tasa vigente a fin de mes."
+  },
+  "tasa_real": {
+   "label": "Tasa real",
+   "unidad": "% anual",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2024-12",
+     7.08
+    ],
+    [
+     "2025-01",
+     8.31
+    ],
+    [
+     "2025-02",
+     7.8
+    ],
+    [
+     "2025-03",
+     8.31
+    ],
+    [
+     "2025-04",
+     8.26
+    ],
+    [
+     "2025-05",
+     8.95
+    ],
+    [
+     "2025-06",
+     9.16
+    ],
+    [
+     "2025-07",
+     9.28
+    ],
+    [
+     "2025-08",
+     9.39
+    ],
+    [
+     "2025-09",
+     9.35
+    ],
+    [
+     "2025-10",
+     9.86
+    ],
+    [
+     "2025-11",
+     10.09
+    ],
+    [
+     "2025-12",
+     10.3
+    ],
+    [
+     "2026-01",
+     10.11
+    ],
+    [
+     "2026-02",
+     10.78
+    ],
+    [
+     "2026-03",
+     10.19
+    ],
+    [
+     "2026-04",
+     9.68
+    ],
+    [
+     "2026-05",
+     9.34
+    ],
+    [
+     "2026-06",
+     9.18
+    ],
+    [
+     "2026-07",
+     9.39
+    ],
+    [
+     "2026-08",
+     9.38
+    ],
+    [
+     "2026-09",
+     8.77
+    ],
+    [
+     "2026-10",
+     8.72
+    ],
+    [
+     "2026-11",
+     8.52
+    ]
+   ],
+   "fuente": "Cálculo propio con BIS e IBGE",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "nota": "(1 + Selic) / (1 + IPCA de 12 meses) − 1."
+  }
+ },
+ "focus": {
+  "fecha": "2026-12-21",
+  "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
+  "fuente": "Banco Central do Brasil, Boletim Focus",
+  "filas": [
+   {
+    "variable": "IPCA",
+    "unidad": "%",
+    "2026": 5.2,
+    "2027": 5.38,
+    "2028": 4.07
+   },
+   {
+    "variable": "PIB",
+    "unidad": "%",
+    "2026": 1.69,
+    "2027": 0.6,
+    "2028": 1.6
+   },
+   {
+    "variable": "Selic",
+    "unidad": "% fin de año",
+    "2026": 13.75,
+    "2027": 12.75,
+    "2028": 11.0
+   },
+   {
+    "variable": "Câmbio",
+    "unidad": "BRL por USD",
+    "2026": 5.68,
+    "2027": 5.55,
+    "2028": 5.6
+   }
+  ],
+  "nota": "Medianas. El câmbio es la media de diciembre de cada año, no el cierre. La Selic de 2026 ya está definida."
+ },
+ "exportaciones": {
+  "anio": 2025,
+  "total_musd": 348700,
+  "productos": [
+   {
+    "nombre": "Petróleo",
+    "musd": 44000,
+    "pct": 12.6
+   },
+   {
+    "nombre": "Soja",
+    "musd": 43000,
+    "pct": 12.3
+   },
+   {
+    "nombre": "Mineral de hierro",
+    "musd": 26000,
+    "pct": 7.5
+   },
+   {
+    "nombre": "Café",
+    "musd": 15000,
+    "pct": 4.3
+   },
+   {
+    "nombre": "Carne bovina",
+    "musd": 14000,
+    "pct": 4.0
+   }
+  ],
+  "destinos": [
+   {
+    "nombre": "China",
+    "pct": 28.9
+   },
+   {
+    "nombre": "Estados Unidos",
+    "pct": 10.8
+   }
+  ],
+  "fuente": "MDIC/Secex; productos vía DHL",
+  "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/janeiro/exportacoes-brasileiras-alcancam-us-349-bi-em-2025-e-batem-recorde-historico",
+  "nota": "Los pct de productos se calcularon sobre montos redondeados a miles de millones. DHL da 28,7% para China. EE.UU. pesaba 12,0% en 2024. Argentina es el tercer destino, sin porcentaje confirmado."
+ },
+ "calificaciones": [
+  {
+   "agencia": "Moody's",
+   "nota": "Ba1",
+   "perspectiva": "estable",
+   "desde": "2024-10",
+   "url": "https://www.seudinheiro.com/2026/economia/a-moodys-esta-de-olho-no-brasil-e-esses-sao-os-pontos-fortes-e-fracos-para-o-rating-soberano-subir-mlim/",
+   "detalle": "Un escalón bajo el grado de inversión. La perspectiva bajó de positiva a estable en mayo de 2025."
+  },
+  {
+   "agencia": "S&P",
+   "nota": "BB",
+   "perspectiva": "estable",
+   "desde": "2023-12",
+   "url": "https://www.infomoney.com.br/economia/sp-mantem-rating-do-brasil-em-bb-com-perspectiva-estavel/",
+   "detalle": "Dos escalones bajo el grado de inversión. Reafirmada el 25-jun-2026 (fecha según un blog)."
+  },
+  {
+   "agencia": "Fitch",
+   "nota": "BB",
+   "perspectiva": "estable",
+   "desde": null,
+   "url": "https://www.sec.gov/Archives/edgar/data/205317/000119312526043280/d39289dfwp.htm",
+   "detalle": "Dos escalones bajo el grado de inversión. Reafirmada el 16-jun-2026 (fecha según un blog). No se confirmó desde cuándo rige."
+  }
+ ],
+ "calificaciones_hist": {
+  "S&P": [
+   [
+    "2023",
+    "BB"
+   ],
+   [
+    "2025",
+    "BB"
+   ],
+   [
+    "2026",
+    "BB"
+   ]
+  ],
+  "Moody's": [
+   [
+    "2016",
+    "Ba2"
+   ],
+   [
+    "2024",
+    "Ba1"
+   ],
+   [
+    "2025",
+    "Ba1"
+   ],
+   [
+    "2026",
+    "Ba1"
+   ]
+  ],
+  "Fitch": [
+   [
+    "2025",
+    "BB"
+   ],
+   [
+    "2026",
+    "BB"
+   ]
+  ]
+ },
+ "proyecciones": [
+  {
+   "fuente": "Focus (mercado) · 21-dic-2026",
+   "pib2026": 1.69,
+   "pib2027": 0.6,
+   "ipc2026": 5.2,
+   "ipc2027": 5.38,
+   "fecha": "2026-12-21",
+   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
+   "nota": "Medianas. Décima baja seguida del PIB de 2027."
+  },
+  {
+   "fuente": "Banco Central · RPM y Copom dic 2026",
+   "pib2026": 1.7,
+   "pib2027": 0.7,
+   "ipc2026": 5.5,
+   "ipc2027": 5.1,
+   "fecha": "2026-12-17",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+   "nota": "El PIB de 2027 bajó desde 1,4%. IPCA del escenario de referencia del comunicado del 9-dic."
+  },
+  {
+   "fuente": "IFI (Senado) · RAF 119, dic 2026",
+   "pib2026": 1.7,
+   "pib2027": 0.9,
+   "ipc2026": null,
+   "ipc2027": null,
+   "fecha": "2026-12-18",
+   "url": "https://www12.senado.leg.br/ifi/noticias/divida-publica-pode-chegar-a-109-7-do-pib-em-2037-sinaliza-ifi",
+   "nota": "Antes: 2,0% y 1,8%."
+  },
+  {
+   "fuente": "OCDE · Economic Outlook dic 2026",
+   "pib2026": 1.8,
+   "pib2027": 1.6,
+   "ipc2026": 4.7,
+   "ipc2027": 4.5,
+   "fecha": "2026-12",
+   "url": "https://spdiario.com.br/noticias/economia/ocde-corta-projecao-do-pib-do-brasil-para-1-8-e-ve-2027-ainda-mais-fraco.html",
+   "nota": "IPCA promedio anual, no cierre de año."
+  },
+  {
+   "fuente": "FMI · WEO oct 2026",
+   "pib2026": 2.2,
+   "pib2027": 1.9,
+   "ipc2026": 4.4,
+   "ipc2027": 4.1,
+   "fecha": "2026-10-12",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/fmi-preve-crescimento-de-22-do-pib-do-brasil-em-2026",
+   "nota": "Anterior a la caída del PIB del tercer trimestre."
+  },
+  {
+   "fuente": "Hacienda (SPE)",
+   "pib2026": 1.9,
+   "pib2027": 1.8,
+   "ipc2026": 4.9,
+   "ipc2027": 3.8,
+   "fecha": null,
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/fmi-preve-crescimento-de-22-do-pib-do-brasil-em-2026",
+   "nota": "Citado por la prensa; no se contrastó con el boletín oficial ni se confirmó su fecha."
+  }
+ ],
+ "hitos": [
+  {
+   "fecha": "2023-08-02",
+   "titulo": "El Copom inicia un ciclo de recortes",
+   "detalle": "La Selic baja de 13,75% a 13,25%; el ciclo la llevaría a 10,50% en mayo de 2024.",
+   "url": "https://oinvestimentocerto.com/tabela-selic/"
+  },
+  {
+   "fecha": "2023-12",
+   "titulo": "S&P sube la nota de Brasil a BB",
+   "detalle": "La mejora desde BB- llega tras la aprobación de la reforma tributaria.",
+   "url": "https://www.suno.com.br/noticias/sp-global-ratings-eleva-rating-brasil-va/amp/"
+  },
+  {
+   "fecha": "2024-09-18",
+   "titulo": "El Copom vuelve a subir la tasa",
+   "detalle": "La Selic pasa de 10,50% a 10,75% y abre un ciclo que terminaría en 15%.",
+   "url": "https://oinvestimentocerto.com/tabela-selic/"
+  },
+  {
+   "fecha": "2024-12-31",
+   "titulo": "El dólar cierra 2024 en 6,19 reales",
+   "detalle": "La PTAX había cerrado 2023 en 4,84.",
+   "url": "https://trivisiontechglobal.com/pt/economia/dolar/"
+  },
+  {
+   "fecha": "2025-06-18",
+   "titulo": "La Selic llega a 15%",
+   "detalle": "Se mantendría en ese nivel hasta marzo de 2026.",
+   "url": "https://boombust.com.br/selic-hoje/"
+  },
+  {
+   "fecha": "2026-03-18",
+   "titulo": "Primer recorte de la Selic, a 14,75%",
+   "detalle": "Fue el primero de cinco recortes seguidos de 0,25 puntos.",
+   "url": "https://oinvestimentocerto.com/calendario-copom/"
+  },
+  {
+   "fecha": "2026-07-22",
+   "titulo": "EE.UU. aplica un arancel de 25% a Brasil",
+   "detalle": "Lo impone bajo la Sección 301, con lista de exenciones; dos días después suma 12,5% por trabajo forzoso.",
+   "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026-periodo-eleitoral/julho/alcance-das-medidas-tarifarias-dos-estados-unidos-sobre-exportacoes-brasileiras"
+  },
+  {
+   "fecha": "2026-10-25",
+   "titulo": "Lula es reelegido con 51,79% de los votos",
+   "detalle": "Vence en segunda vuelta a Flávio Bolsonaro (48,21%).",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026"
+  },
+  {
+   "fecha": "2026-11-04",
+   "titulo": "El Copom frena los recortes en 13,75%",
+   "detalle": "La pausa se repetiría, por unanimidad, el 9 de diciembre.",
+   "url": "https://oinvestimentocerto.com/calendario-copom/"
+  },
+  {
+   "fecha": "2026-12-02",
+   "titulo": "El PIB cae 0,4% en el tercer trimestre",
+   "detalle": "Es la primera caída trimestral desde el segundo trimestre de 2021, por los servicios.",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos"
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "El Congreso promulga la enmienda del ajuste fiscal",
+   "detalle": "La EC 143/2026 limita a 1,8% el alza real del gasto cuando sube la deuda y recorta 30% el gasto administrativo.",
+   "url": "https://www.congressoemfoco.com.br/noticia/132407/congresso-promulga-pec-do-ajuste-fiscal-entenda-o-que-preve-o-texto"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "El Banco Central recorta a 0,7% el PIB de 2027",
+   "detalle": "La previsión anterior era 1,4%; también eleva la inflación esperada.",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+  }
+ ],
+ "noticias": [
+  {
+   "fecha": "2026-12-21",
+   "fuente": "InfoMoney",
+   "titular": "Focus eleva la inflación prevista y baja la Selic de 2027",
+   "resumen": "La mediana del IPCA de 2027 sube a 5,38% y la de la Selic baja de 13,00% a 12,75%.",
+   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "CNN Brasil",
+   "titular": "La bolsa sube con Petrobras; el dólar cierra a 5,65 reales",
+   "resumen": "El Ibovespa gana 1,41% y cierra en 167.388 puntos.",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-21-dezembro-2026/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "TrendsCE",
+   "titular": "Lula confirma tres ministros y nombra canciller para 2027",
+   "resumen": "El presidente sigue armando el gabinete del nuevo mandato.",
+   "url": "https://trendsce.com.br/2026/12/21/lula-ministros-governo-2027"
+  },
+  {
+   "fecha": "2026-12-20",
+   "fuente": "Mix Vale",
+   "titular": "El salario mínimo será de 1.743 reales desde enero",
+   "resumen": "El alza es de 122 reales (7,53%); falta el decreto presidencial.",
+   "url": "https://www.mixvale.com.br/2026/12/20/ministerio-confirma-salario-minimo-de-r-1-743-para-2027/"
+  },
+  {
+   "fecha": "2026-12-18",
+   "fuente": "IFI / Senado",
+   "titular": "La deuda pública puede llegar a 109,7% del PIB en 2037",
+   "resumen": "La IFI ve una mejora del resultado primario, insuficiente para compensar los intereses.",
+   "url": "https://www12.senado.leg.br/ifi/noticias/divida-publica-pode-chegar-a-109-7-do-pib-em-2037-sinaliza-ifi"
+  },
+  {
+   "fecha": "2026-12-17",
+   "fuente": "Agência Brasil",
+   "titular": "El Banco Central baja de 1,4% a 0,7% el PIB previsto para 2027",
+   "resumen": "El recorte refleja sobre todo el menor arrastre estadístico de 2026.",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+  },
+  {
+   "fecha": "2026-12-11",
+   "fuente": "Diário do Grande ABC",
+   "titular": "El Congreso promulga la enmienda del ajuste con nuevos topes de gasto",
+   "resumen": "La Cámara la aprobó en segunda vuelta por 362 votos contra 121.",
+   "url": "https://www.dgabc.com.br/Noticia/4373875/congresso-promulga-pec-do-ajuste-fiscal-com-novas-travas-de-gastos"
+  },
+  {
+   "fecha": "2026-12-11",
+   "fuente": "Agência Brasil",
+   "titular": "La actividad crece 0,1% en octubre",
+   "resumen": "El IBC-Br queda bajo lo esperado (0,20%) y cae 0,7% frente a octubre de 2025.",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc"
+  },
+  {
+   "fecha": "2026-12-09",
+   "fuente": "Mais Região",
+   "titular": "El Copom mantiene la Selic en 13,75% en su última reunión del año",
+   "resumen": "La decisión es unánime y prolonga la pausa iniciada en noviembre.",
+   "url": "https://www.maisregiao.com.br/noticia/96764/copom-mantem-selic-em-13-75-ao-ano-na-ultima-reuniao-de-2026"
+  },
+  {
+   "fecha": "2026-12-04",
+   "fuente": "Agência Brasil",
+   "titular": "La pobreza baja a 24,8%, mínimo de la serie",
+   "resumen": "Unos 3,4 millones de personas salieron de la pobreza en 2025, según el IBGE.",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica"
+  }
+ ],
+ "agenda": [
+  {
+   "fecha": "2026-12-30",
+   "evento": "EE.UU.: cierre de comentarios, arancel a aviones y azúcar",
+   "url": "https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures"
+  },
+  {
+   "fecha": "2027-01-01",
+   "evento": "Rige el nuevo salario mínimo (1.743 reales)",
+   "url": "https://portalbrasil.net/indices/salariominimo/salario-minimo-2027/"
+  },
+  {
+   "fecha": "2027-01-06",
+   "evento": "IBGE: desempleo, PNAD Contínua mensual",
+   "url": "https://www.ibge.gov.br/"
+  },
+  {
+   "fecha": "2027-01-07",
+   "evento": "IBGE: producción industrial (PIM-PF)",
+   "url": "https://www.ibge.gov.br/"
+  },
+  {
+   "fecha": "2027-01-12",
+   "evento": "IBGE: IPCA de diciembre y cierre de 2026",
+   "url": "https://www.jb.com.br/editorias/2026/12/21/aposentado-acima-minimo-reajuste-inpc-janeiro-2027.html"
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Copom: primera decisión de 2027",
+   "url": "https://www.infomoney.com.br/economia/banco-central-divulga-calendario-das-reunioes-do-copom-para-2027/"
+  },
+  {
+   "fecha": "2027-02-02",
+   "evento": "Acta del Copom de enero",
+   "url": "https://divulgalapa.com.br/reunioes-copom-2027/"
+  },
+  {
+   "fecha": "2027-03-17",
+   "evento": "Copom: segunda decisión de 2027",
+   "url": "https://www.infomoney.com.br/economia/banco-central-divulga-calendario-das-reunioes-do-copom-para-2027/"
+  }
+ ],
+ "hechos": [
+  {
+   "tema": "Elecciones",
+   "hecho": "Lula fue reelegido el 25-oct-2026 con 51,79% de los votos válidos (64,3 millones) frente a 48,21% de Flávio Bolsonaro; la diferencia fue de 4,4 millones de votos.",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026"
+  },
+  {
+   "tema": "Plan fiscal del ganador",
+   "hecho": "El 7-dic el Gobierno presentó un paquete de 100,4 mil millones de reales para 2027. Sumado al aprobado en noviembre, el impacto estimado era de 161,2 mil millones en 2027 y 645,9 mil millones hasta 2030.",
+   "url": "https://ric.com.br/economia/novo-ajuste-fiscal-de-lula-tem-corte-de-emendas-alta-de-impostos/"
+  },
+  {
+   "tema": "Enmienda del ajuste",
+   "hecho": "La EC 143/2026, promulgada el 11-dic, baja de 2,5% a 1,8% el tope de alza real del gasto cuando sube la deuda. Los cambios en el Congreso redujeron el ahorro previsto para 2027 de 78,4 a unos 59 mil millones de reales, según una fuente; el ministro de Planificación habla de unos 8 mil millones menos.",
+   "url": "https://iclnoticias.com.br/congresso-promulga-pec-ajuste-fiscal/"
+  },
+  {
+   "tema": "Nuevo ministro",
+   "hecho": "Luiz Carlos Trabuco, expresidente del consejo de Bradesco, fue elegido para Hacienda y asumiría en enero de 2027. El ministro saliente, Dario Durigan, dijo que se mantendrá el marco fiscal.",
+   "url": "https://francesnews.com.br/post/2026/12/08/48808-pacote-de-ajuste-fiscal-coloca-futuro-ministro-da-fazenda-diante-do-primeiro-desafio-no-governo-lula"
+  },
+  {
+   "tema": "Costo de los intereses",
+   "hecho": "El sector público pagó intereses por 9,03% del PIB en 12 meses a octubre, frente a 7,84% un año antes. El déficit primario es de solo 0,40%: casi todo el déficit nominal (9,43%) son intereses.",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202611_Texto_de_estatisticas_fiscais.pdf"
+  },
+  {
+   "tema": "Deuda",
+   "hecho": "La deuda bruta llegó a 83,7% del PIB en octubre (11,3 billones de reales), 0,8 puntos más que en septiembre. Cerró 2025 en 78,64%.",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202611_Texto_de_estatisticas_fiscais.pdf"
+  },
+  {
+   "tema": "Deuda a futuro",
+   "hecho": "La IFI proyecta que la deuda supere 100% del PIB en 2033 y llegue a 109,7% en 2037, aun con el paquete fiscal, que mejora el primario en 21,7 mil millones de reales en 2027.",
+   "url": "https://www.canalrural.com.br/economia/pacote-fiscal-melhora-primario-mas-ifi-ve-divida-em-1097-do-pib-em-2037/"
+  },
+  {
+   "tema": "Aranceles de EE.UU.",
+   "hecho": "Los bienes brasileños sin exención pagan, sobre el arancel normal, 25% (Sección 301 Brasil, desde el 22-jul) más 12,5% (Sección 301 por trabajo forzoso, desde el 24-jul): 37,5% en total. No se aplican a bienes ya gravados por la Sección 232.",
+   "url": "https://airliftusa.com/tariff-updates/brazil"
+  },
+  {
+   "tema": "Más aranceles en consulta",
+   "hecho": "El 25-nov EE.UU. propuso 10% sobre aviones terminados y un cargo por kilo al azúcar. Aún no rigen; los comentarios cierran el 30-dic.",
+   "url": "https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures"
+  },
+  {
+   "tema": "Inflación prevista",
+   "hecho": "El Copom proyecta el IPCA en 5,5% en 2026, 5,1% en 2027 y 3,6% en el segundo trimestre de 2028, sobre la meta de 3%. El BC prevé un pico cercano a 6,05% interanual en febrero de 2027.",
+   "url": "https://www.infomoney.com.br/economia/ipca-deve-acelerar-nos-proximos-meses-e-bater-em-605-anuais-em-fevereiro-diz-bc/"
+  },
+  {
+   "tema": "Riesgo de incumplir la meta",
+   "hecho": "La probabilidad de que la inflación supere el techo de la meta en el segundo trimestre de 2028 subió de 6% a 26%, según el Banco Central.",
+   "url": "https://economicnewsbrasil.com.br/2026/12/17/relatorio-de-politica-monetaria-dezembro-2026/"
+  },
+  {
+   "tema": "Alimentos y servicios",
+   "hecho": "Alimentos y bebidas subieron 1,70% en noviembre. La inflación subyacente de servicios aceleró de 5,24% a 5,41% en 12 meses.",
+   "url": "https://riconnect.rico.com.vc/analises/resultado-ipca-acumulado/"
+  },
+  {
+   "tema": "Empleo",
+   "hecho": "La ocupación marcó un récord de 103,7 millones de personas y la desocupación bajó a 5,1% en agosto–octubre. El ingreso medio real fue de 3.812 reales, 1% más en un año.",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/taxa-de-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro"
+  },
+  {
+   "tema": "Comercio exterior",
+   "hecho": "Las exportaciones sumaron 356.750 M USD entre enero y noviembre (+12,3%) y el superávit, 78.470 M USD (+33,6%), pese a los aranceles de EE.UU.",
+   "url": "https://jornalggn.com.br/economia/balanca-comercial-superavit-novembro-2026/"
+  },
+  {
+   "tema": "Financiamiento externo",
+   "hecho": "El déficit corriente bajó a 2,34% del PIB en 12 meses, desde 3,39% un año antes, y lo cubre la inversión directa (87,5 mil millones de USD, 3,37% del PIB).",
+   "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202611_Texto_de_estatisticas_do_setor_externo.pdf"
+  }
+ ],
+ "dudas": [
+  "La atribución de cada cifra a una URL concreta es la que indica el buscador o la más cercana de la misma búsqueda; puede haber desajustes, sobre todo en 'vía …'.",
+  "Riesgo país: sin serie oficial desde julio de 2024. Los 220 pb (22-nov) tienen una sola fuente y no son comparables con el EMBI+ anual 2015–2023.",
+  "Reservas: el dato del 17-dic viene de un medio que cita la serie 13982 del BC. Para noviembre hay cifras distintas: 359.797 (Trading Economics), 364.400 (Daily Journal) y 316.400 M USD (CEIC); se usó la primera por continuidad con octubre.",
+  "Dólar: 5,655 es dólar comercial del 21-dic; las series usan PTAX, con otra metodología. La CNN habla de +0,07% y Suno de -0,07% en el día: el cierre previo de 5,66 apoya la baja.",
+  "Tasa real ex ante y expectativa a 12 meses: una sola fuente (ranking MoneYou), sin contraste con la serie suavizada del Focus.",
+  "Salario mínimo 2027 (1.743 reales): anunciado, sin decreto publicado al 20-dic.",
+  "PNAD de noviembre: la web del IBGE indica 6-ene-2027 y una fuente secundaria, 29-dic-2026. Se usó la del IBGE.",
+  "Aranceles: una guía fecha el de 25% el 24-jul en vez del 22-jul. No se halló qué parte de las exportaciones brasileñas queda afectada tras las exenciones.",
+  "Productos exportados 2025: los cinco montos redondeados suman 40,7% del total y la fuente dice «casi 43%»; probablemente las categorías no coinciden.",
+  "Ahorro de la enmienda fiscal en 2027 tras los cambios: unos 59 mil millones de reales según ICL; el ministro de Planificación habla de una pérdida de solo 8 mil millones sobre lo previsto.",
+  "Proyecciones de Hacienda: citadas por la prensa, sin contrastar con el Boletim MacroFiscal. No se hallaron Banco Mundial ni Cepal para 2027.",
+  "Vacíos: exportaciones e importaciones 2015–2024 (salvo 2019), reservas 2015–2023, Selic de cierre 2015–2020, pobreza 2015–2023, resultado nominal 2015–2022, PIB y desempleo trimestral 2023–2024, DBGG proyectada 2027, participación de Argentina en las exportaciones, y calificaciones anuales 2015–2022. actividad_mensual se omitió: solo se confirmó octubre de 2026 (-0,7%)."
+ ]
+}

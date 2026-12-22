@@ -1,0 +1,1542 @@
+{
+ "iso": "PRY",
+ "corte": "2026-12-22",
+ "indicadores": [
+  {
+   "id": "ipc",
+   "label": "Inflación interanual",
+   "valor": 2.2,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": 1.7,
+   "previoPeriodo": "oct 2026",
+   "fuente": "BCP",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/02/inflacion-de-noviembre-cerro-en-06-presionada-por-subas-en-importados-frutas-y-hortalizas/",
+   "nota": "Meta del BCP: 3,5%. Hace un año era 4,1%. Acumulado ene–nov: 2,4%."
+  },
+  {
+   "id": "ipc_mensual",
+   "label": "Inflación mensual",
+   "valor": 0.6,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": -0.1,
+   "previoPeriodo": "oct 2026",
+   "fuente": "BCP",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/02/inflacion-de-noviembre-cerro-en-06-presionada-por-subas-en-importados-frutas-y-hortalizas/",
+   "nota": "Subieron bienes importados (automóviles), frutas, hortalizas y carne vacuna."
+  },
+  {
+   "id": "tasa_politica",
+   "label": "Tasa de política monetaria",
+   "valor": 5.5,
+   "unidad": "% anual",
+   "fecha": "2026-12-17",
+   "periodo": "dic 2026",
+   "previo": 5.5,
+   "previoPeriodo": "oct 2026",
+   "fuente": "BCP",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/17/bcp-cierra-el-ano-con-una-tasa-de-referencia-clavada-en-550/",
+   "nota": "Decisión unánime; sin cambios desde febrero de 2026. Próxima reunión: 22-ene-2027."
+  },
+  {
+   "id": "pib_trim",
+   "label": "PIB, variación interanual",
+   "valor": 4.0,
+   "unidad": "%",
+   "fecha": "2026-06-30",
+   "periodo": "2T 2026",
+   "previo": 7.3,
+   "previoPeriodo": "1T 2026",
+   "fuente": "BCP",
+   "url": "https://www.bcp.gov.py/en/web/institucional/w/2-cuentas-nacionales-trimestrales-segundo-trimestre-2026/-/categories/263455",
+   "nota": "Primer semestre: 5,7%. El 1T se publicó primero como 5,8%; el 7,3% es el dato posterior y es el que cuadra con el semestre. No se halló el PIB oficial del 3T."
+  },
+  {
+   "id": "actividad",
+   "label": "Actividad económica (IMAEP), interanual",
+   "valor": 1.5,
+   "unidad": "%",
+   "fecha": "2026-10-31",
+   "periodo": "oct 2026",
+   "previo": 3.9,
+   "previoPeriodo": "sep 2026",
+   "fuente": "BCP",
+   "url": "https://revistaplus.com.py/2026/12/10/la-economia-crecio-15-en-octubre-impulsada-por-la-electricidad-y-las-manufacturas/",
+   "nota": "Acumulado ene–oct: 5,1%. Sin agricultura ni binacionales: 1,0% en octubre y 4,5% acumulado."
+  },
+  {
+   "id": "desempleo",
+   "label": "Desocupación",
+   "valor": 4.1,
+   "unidad": "%",
+   "fecha": "2026-09-30",
+   "periodo": "3T 2026",
+   "previo": 4.1,
+   "previoPeriodo": "2T 2026",
+   "fuente": "INE (EPHC)",
+   "url": "https://www.infobae.com/america/agencias/2026/10/30/el-desempleo-en-paraguay-se-mantiene-en-el-41-en-el-tercer-trimestre-de-2026/",
+   "nota": "En el 3T 2025 era 4,9%."
+  },
+  {
+   "id": "dolar",
+   "label": "Dólar interbancario",
+   "valor": 6212.33,
+   "unidad": "G. por USD",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": 6241.03,
+   "previoPeriodo": "18 dic 2026",
+   "fuente": "BCP / La Nación",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/21/el-dolar-arranca-la-semana-con-bruscas-fluctuaciones/",
+   "nota": "Cierre de las 13:00; el acumulado de la jornada fue 6.182,42. La tabla del BCP muestra 6.196,49 / 6.201,32 (compra/venta) ese día. Baja 5,5% frente al cierre de 2025 (6.576; cálculo propio)."
+  },
+  {
+   "id": "reservas",
+   "label": "Reservas internacionales netas",
+   "valor": 11871.3,
+   "unidad": "M USD",
+   "fecha": "2026-11-06",
+   "periodo": "6 nov 2026",
+   "previo": 11271.5,
+   "previoPeriodo": "oct 2026",
+   "fuente": "BCP / ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/11/11/reservas-internacionales-aumentaron-us-600-millones-en-medio-de-la-incertidumbre/",
+   "nota": "Son reservas NETAS (RIN), la medida que publica el BCP. No es cierre de mes y proviene de una sola fuente. Máximo de cierre mensual: 11.740,1 en agosto de 2026."
+  },
+  {
+   "id": "riesgo_pais",
+   "label": "Riesgo país (EMBI)",
+   "valor": 138,
+   "unidad": "pb",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": 127,
+   "previoPeriodo": "oct 2026",
+   "fuente": "JP Morgan (EMBI), vía La Nación",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/05/paraguay-se-mantiene-entre-los-paises-con-menor-riesgo-pais-de-america-latina/",
+   "nota": "Máximo de 155 pb el 20 de noviembre. No se halló dato de diciembre. Otra fuente da 139 al 27-nov."
+  },
+  {
+   "id": "resultado_fiscal",
+   "label": "Resultado fiscal, 12 meses",
+   "valor": -3.1,
+   "unidad": "% PIB",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": -3.0,
+   "previoPeriodo": "sep 2026",
+   "fuente": "MEF (Situfin)",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/16/deficit-fiscal-de-paraguay-llego-a-g-96-billones-a-noviembre-y-representa-el-24-del-pib/",
+   "nota": "Administración Central. Acumulado ene–nov: −2,4% (G. 9,6 billones, USD 1.560,5 M). En nov 2025 el anualizado era −2,0%. El MEF admite un cierre de 3,5–3,6%."
+  },
+  {
+   "id": "resultado_primario",
+   "label": "Resultado primario",
+   "valor": -1.5,
+   "unidad": "% PIB",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": -0.1,
+   "previoPeriodo": "nov 2025",
+   "fuente": "MEF (Situfin)",
+   "url": "https://revistaplus.com.py/2026/12/17/deficit-fiscal-alcanza-el-24-del-pib-al-cierre-de-noviembre/",
+   "nota": "Una sola fuente, que no aclara la ventana; el nivel es coherente con 12 meses (déficit total 3,1% e intereses cercanos a 1,9%)."
+  },
+  {
+   "id": "deuda_publica",
+   "label": "Deuda pública total",
+   "valor": 35.5,
+   "unidad": "% PIB",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026 (aprox.)",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "MEF",
+   "url": "https://www.abc.com.py/economia/2026/12/16/deficit-fiscal-llego-a-us-1560-millones-a-noviembre-y-el-gasto-crece-por-encima-de-los-ingresos/",
+   "nota": "Dato aproximado, no comparable con el 41,2% de fin de 2025: el salto no está explicado."
+  },
+  {
+   "id": "cuenta_corriente",
+   "label": "Cuenta corriente",
+   "valor": -2.8,
+   "unidad": "% PIB",
+   "fecha": "2025-12-31",
+   "periodo": "2025 (prelim.)",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCP (IPoM sep 2026)",
+   "url": "https://www.bcp.gov.py/documents/20117/2742716/IPoM+septiembre+2026.pdf/8161f64c-3def-394d-1a89-dad1bc391f2e",
+   "nota": "El FMI calcula −2,5% para 2025. Para 2026 el BCP proyecta −1,1% y el FMI −2,6%."
+  },
+  {
+   "id": "exportaciones",
+   "label": "Exportaciones, acumulado",
+   "valor": 19494.9,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": 15694.6,
+   "previoPeriodo": "ene–nov 2025",
+   "fuente": "BCP",
+   "url": "https://marketdata.com.py/noticias/exportaciones-crecen-242-a-noviembre-y-podrian-contribuir-a-moderar-las-presiones-cambiarias-en-2027-157733",
+   "nota": "+24,2% interanual. Incluye reexportaciones (4.881,4). Registradas: 12.347,1 (+19%)."
+  },
+  {
+   "id": "importaciones",
+   "label": "Importaciones, acumulado",
+   "valor": 18922.1,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCP",
+   "url": "https://marketdata.com.py/noticias/exportaciones-crecen-242-a-noviembre-y-podrian-contribuir-a-moderar-las-presiones-cambiarias-en-2027-157733",
+   "nota": "+14,2% interanual."
+  },
+  {
+   "id": "saldo_comercial",
+   "label": "Saldo comercial, acumulado",
+   "valor": 572.8,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": -871,
+   "previoPeriodo": "ene–nov 2025",
+   "fuente": "BCP",
+   "url": "https://marketdata.com.py/noticias/exportaciones-crecen-242-a-noviembre-y-podrian-contribuir-a-moderar-las-presiones-cambiarias-en-2027-157733",
+   "nota": "El valor previo es aproximado."
+  },
+  {
+   "id": "pobreza",
+   "label": "Pobreza monetaria",
+   "valor": 16.0,
+   "unidad": "% de la población",
+   "fecha": "2025-12-31",
+   "periodo": "2025",
+   "previo": 19.6,
+   "previoPeriodo": "2024",
+   "fuente": "INE",
+   "url": "https://revistaplus.com.py/2026/03/30/pobreza-en-paraguay-bajo-en-2025-y-se-situa-en-16/",
+   "nota": "Unas 985.000 personas. Extrema: 2,4% (3,7% en 2024). Serie 2022–2025 recalculada con el Censo 2022; no comparable con publicaciones anteriores."
+  },
+  {
+   "id": "salario_minimo",
+   "label": "Salario mínimo mensual",
+   "valor": 3044000,
+   "unidad": "G.",
+   "fecha": "2026-07-01",
+   "periodo": "desde jul 2026",
+   "previo": 2899048,
+   "previoPeriodo": "jul 2025 – jun 2026",
+   "fuente": "Decreto 6225",
+   "url": "https://www.infobae.com/america/agencias/2026/06/17/el-presidente-de-paraguay-reajusta-en-5-el-salario-minimo/",
+   "nota": "Reajuste de 5%, por encima de la inflación (2,4% en mayo). Unos USD 500 al momento del anuncio."
+  },
+  {
+   "id": "expectativa_ipc_12m",
+   "label": "Inflación esperada a cierre de 2027",
+   "valor": 3.5,
+   "unidad": "%",
+   "fecha": "2026-12-11",
+   "periodo": "EVE dic 2026",
+   "previo": 3.5,
+   "previoPeriodo": "EVE nov 2026",
+   "fuente": "BCP (EVE)",
+   "url": "https://revistaplus.com.py/2026/12/18/dolar-en-g-6-500-e-inflacion-de-35-las-previsiones-para-2027/",
+   "nota": "Mediana para diciembre de 2027, horizonte cercano a 12 meses. Para cierre de 2026: 2,8%."
+  },
+  {
+   "id": "morosidad",
+   "label": "Morosidad del sistema",
+   "valor": 2.7,
+   "unidad": "%",
+   "fecha": "2026-09-30",
+   "periodo": "IEF nov 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCP (Informe de Estabilidad Financiera)",
+   "url": "https://1000noticias.com.py/2026/11/26/informe-de-estabilidad-financiera-confirma-baja-morosidad-y-expansion-del-credito-en-paraguay/",
+   "nota": "Anterior a la resolución de Ueno Bank; el mes de corte no es explícito y se asigna a septiembre. Una sola fuente. En las financieras (no bancos): 7,82% en octubre."
+  },
+  {
+   "id": "credito",
+   "label": "Crédito, variación interanual",
+   "valor": 16.5,
+   "unidad": "%",
+   "fecha": "2026-08-31",
+   "periodo": "ago 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCP",
+   "url": "https://1000noticias.com.py/2026/10/05/indicadores-del-bcp-revelan-crecimiento-en-creditos-y-ahorros-con-baja-morosidad/",
+   "nota": "Moneda extranjera +24,5%; guaraníes +12,9%. Anterior a la crisis de noviembre."
+  },
+  {
+   "id": "depositos",
+   "label": "Depósitos, variación interanual",
+   "valor": 18.7,
+   "unidad": "%",
+   "fecha": "2026-09-30",
+   "periodo": "sep 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCP (Informe de Estabilidad Financiera)",
+   "url": "https://1000noticias.com.py/2026/11/26/informe-de-estabilidad-financiera-confirma-baja-morosidad-y-expansion-del-credito-en-paraguay/",
+   "nota": "Anterior a la crisis de noviembre."
+  },
+  {
+   "id": "maquila",
+   "label": "Exportaciones de maquila, acumulado",
+   "valor": 1432.6,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCP",
+   "url": "https://marketdata.com.py/noticias/etanol-aluminio-y-biodiesel-impulsan-las-exportaciones-de-maquila-que-crecen-258-157779",
+   "nota": "+25,8% según el BCP; el MIC informa 1.430 y +23%."
+  },
+  {
+   "id": "remesas",
+   "label": "Remesas familiares, 2025",
+   "valor": 1350.4,
+   "unidad": "M USD",
+   "fecha": "2025-12-31",
+   "periodo": "2025",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCP / ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/06/26/las-remesas-familiares-aportaron-us-11907-millones-a-partir-de-2008/",
+   "nota": "+34,3% frente a 2024. En ene–oct 2026 superan 1.000, con caída de 9% interanual."
+  }
+ ],
+ "series": {
+  "reservas": {
+   "label": "Reservas internacionales netas",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2021",
+     9946.6
+    ],
+    [
+     "2022",
+     9825
+    ],
+    [
+     "2023",
+     10196.8
+    ],
+    [
+     "2024",
+     9872.3
+    ],
+    [
+     "2025",
+     11000.8
+    ],
+    [
+     "2026*",
+     11871.3
+    ]
+   ],
+   "fuente": "BCP / ABC Color",
+   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/01/18/colchon-externo-del-pais-trepo-a-us-11000-millones-en-2025/",
+   "nota": "Reservas netas. 2022 y 2023, aproximadas. 2026*: 6 de noviembre."
+  },
+  "exportaciones": {
+   "label": "Exportaciones totales de bienes",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2024",
+     15806.1
+    ],
+    [
+     "2025",
+     16720.3
+    ],
+    [
+     "2026*",
+     19494.9
+    ]
+   ],
+   "fuente": "BCP",
+   "url": "https://www.bcp.gov.py/documents/20117/2224539/Informe_Diciembre_2025.pdf",
+   "nota": "Incluye reexportaciones. 2026*: enero–noviembre."
+  },
+  "deuda_publica": {
+   "label": "Deuda pública total",
+   "unidad": "% PIB",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2019",
+     22.9
+    ],
+    [
+     "2020",
+     33.8
+    ],
+    [
+     "2022",
+     35.9
+    ],
+    [
+     "2023",
+     38.4
+    ],
+    [
+     "2024",
+     40.0
+    ],
+    [
+     "2025",
+     41.2
+    ]
+   ],
+   "fuente": "MEF",
+   "url": "https://www.mef.gov.py/sites/default/files/2025-07/Boletin_DGPE_Enero_-_Diciembre_2025_1.pdf",
+   "nota": "Sector público total. Sin dato confirmado de 2021. No se incluye el «cerca de 35,5%» de noviembre de 2026: el salto no está explicado y puede deberse a otro PIB de referencia."
+  },
+  "resultado_fiscal": {
+   "label": "Resultado fiscal, Administración Central",
+   "unidad": "% PIB",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2022",
+     -3.0
+    ],
+    [
+     "2023",
+     -4.1
+    ],
+    [
+     "2024",
+     -2.5
+    ],
+    [
+     "2025",
+     -2.0
+    ],
+    [
+     "2026*",
+     -3.1
+    ],
+    [
+     "2027 (ppto.)",
+     -3.9
+    ]
+   ],
+   "fuente": "MEF (Administración Central) y FMI",
+   "url": "https://economia.com.py/paraguay-asume-dos-anos-de-deficit-elevado-para-saldar-deudas-pendientes-y-retomar-la-regla-fiscal-en-2028/",
+   "nota": "2023 incluye el reconocimiento de deudas atrasadas. 2026*: 12 meses a noviembre; el MEF admite un cierre de 3,5–3,6%. 2027: déficit del Presupuesto sancionado."
+  },
+  "soja": {
+   "label": "Producción de soja",
+   "unidad": "millones de toneladas",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2024",
+     11.07
+    ],
+    [
+     "2025",
+     10.04
+    ],
+    [
+     "2026*",
+     12.6
+    ]
+   ],
+   "fuente": "Capeco",
+   "url": "https://capeco.org.py/en/2026/01/14/se-confirma-que-produccion-de-soja-zafra-2024-2025-alcanzo-10-millones-de-toneladas/",
+   "nota": "Año de cosecha: 2025 = zafra 2024/25. 2026*: estimación preliminar."
+  },
+  "ipc_interanual": {
+   "label": "Inflación interanual",
+   "unidad": "%",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-01",
+     3.8
+    ],
+    [
+     "2025-02",
+     4.3
+    ],
+    [
+     "2025-03",
+     4.4
+    ],
+    [
+     "2025-04",
+     4.0
+    ],
+    [
+     "2025-05",
+     3.6
+    ],
+    [
+     "2025-06",
+     4.0
+    ],
+    [
+     "2025-07",
+     4.3
+    ],
+    [
+     "2025-08",
+     4.6
+    ],
+    [
+     "2025-09",
+     4.3
+    ],
+    [
+     "2025-10",
+     4.1
+    ],
+    [
+     "2025-11",
+     4.1
+    ],
+    [
+     "2025-12",
+     3.1
+    ],
+    [
+     "2026-01",
+     2.7
+    ],
+    [
+     "2026-02",
+     2.3
+    ],
+    [
+     "2026-03",
+     1.9
+    ],
+    [
+     "2026-04",
+     2.3
+    ],
+    [
+     "2026-05",
+     2.4
+    ],
+    [
+     "2026-06",
+     2.1
+    ],
+    [
+     "2026-07",
+     1.6
+    ],
+    [
+     "2026-08",
+     1.5
+    ],
+    [
+     "2026-09",
+     1.7
+    ],
+    [
+     "2026-10",
+     1.7
+    ],
+    [
+     "2026-11",
+     2.2
+    ]
+   ],
+   "fuente": "BCP",
+   "url": "https://www.bcp.gov.py/en/web/institucional/w/informe-de-inflaci%C3%B3n-noviembre-2025",
+   "nota": ""
+  },
+  "ipc_mensual": {
+   "label": "Inflación mensual",
+   "unidad": "%",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2026-02",
+     0.0
+    ],
+    [
+     "2026-03",
+     0.8
+    ],
+    [
+     "2026-04",
+     0.8
+    ],
+    [
+     "2026-05",
+     0.1
+    ],
+    [
+     "2026-06",
+     -0.3
+    ],
+    [
+     "2026-07",
+     -0.1
+    ],
+    [
+     "2026-08",
+     0.0
+    ],
+    [
+     "2026-09",
+     0.1
+    ],
+    [
+     "2026-10",
+     -0.1
+    ],
+    [
+     "2026-11",
+     0.6
+    ]
+   ],
+   "fuente": "BCP",
+   "url": "https://www.bcp.gov.py/en/web/institucional/w/informe-de-inflaci%C3%B3n-agosto-2026",
+   "nota": ""
+  },
+  "dolar_fechas": {
+   "label": "Dólar en fechas clave",
+   "unidad": "G. por USD",
+   "frecuencia": "evento",
+   "puntos": [
+    [
+     "2026-06-29",
+     6081.67
+    ],
+    [
+     "2026-07-29",
+     5970.62
+    ],
+    [
+     "2026-08-28",
+     5922.01
+    ],
+    [
+     "2026-10-09",
+     5694
+    ],
+    [
+     "2026-10-26",
+     5833.41
+    ],
+    [
+     "2026-11-04",
+     6144.02
+    ],
+    [
+     "2026-11-05",
+     6388.47
+    ],
+    [
+     "2026-11-13",
+     6215.89
+    ],
+    [
+     "2026-12-16",
+     6278.11
+    ],
+    [
+     "2026-12-18",
+     6241.03
+    ],
+    [
+     "2026-12-21",
+     6212.33
+    ]
+   ],
+   "fuente": "BCP, ABC Color, La Nación",
+   "url": "https://www.abc.com.py/economia/2026/11/11/reservas-internacionales-aumentaron-us-600-millones-en-medio-de-la-incertidumbre/",
+   "nota": "Fechas sueltas confirmadas en prensa y BCP; entre una y otra la línea sólo une puntos."
+  },
+  "riesgo_pais_mensual": {
+   "label": "Riesgo país (EMBI)",
+   "unidad": "pb",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-12",
+     101
+    ],
+    [
+     "2026-06",
+     98
+    ],
+    [
+     "2026-08",
+     107
+    ],
+    [
+     "2026-09",
+     115
+    ],
+    [
+     "2026-10",
+     127
+    ],
+    [
+     "2026-11",
+     138
+    ]
+   ],
+   "fuente": "JP Morgan",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/05/paraguay-se-mantiene-entre-los-paises-con-menor-riesgo-pais-de-america-latina/",
+   "nota": "Cierre de mes; los huecos son meses sin dato confirmado."
+  },
+  "tasa_decisiones": {
+   "label": "Decisiones de política monetaria",
+   "unidad": "% anual",
+   "frecuencia": "evento",
+   "puntos": [
+    [
+     "2023-07",
+     8.5
+    ],
+    [
+     "2023-08",
+     8.25
+    ],
+    [
+     "2023-09",
+     8.0
+    ],
+    [
+     "2023-10",
+     7.75
+    ],
+    [
+     "2023-11",
+     7.25
+    ],
+    [
+     "2023-12",
+     6.75
+    ],
+    [
+     "2024-01",
+     6.5
+    ],
+    [
+     "2024-02",
+     6.25
+    ],
+    [
+     "2024-03",
+     6.0
+    ],
+    [
+     "2026-01",
+     5.75
+    ],
+    [
+     "2026-02-20",
+     5.5
+    ],
+    [
+     "2026-03-20",
+     5.5
+    ],
+    [
+     "2026-04-21",
+     5.5
+    ],
+    [
+     "2026-05-22",
+     5.5
+    ],
+    [
+     "2026-08-26",
+     5.5
+    ],
+    [
+     "2026-09-22",
+     5.5
+    ],
+    [
+     "2026-10-23",
+     5.5
+    ],
+    [
+     "2026-12-17",
+     5.5
+    ]
+   ],
+   "fuente": "BCP",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/17/bcp-cierra-el-ano-con-una-tasa-de-referencia-clavada-en-550/",
+   "nota": "Octubre y diciembre de 2023 se deducen del recorte siguiente (medio punto a 7,25% y de 6,75% a 6,50%)."
+  },
+  "tasa_mensual": {
+   "label": "Tasa de política",
+   "unidad": "% anual",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2023-07",
+     8.5
+    ],
+    [
+     "2023-08",
+     8.25
+    ],
+    [
+     "2023-09",
+     8.0
+    ],
+    [
+     "2023-10",
+     7.75
+    ],
+    [
+     "2023-11",
+     7.25
+    ],
+    [
+     "2023-12",
+     6.75
+    ],
+    [
+     "2024-01",
+     6.5
+    ],
+    [
+     "2024-02",
+     6.25
+    ],
+    [
+     "2024-03",
+     6.0
+    ],
+    [
+     "2024-04",
+     6.0
+    ],
+    [
+     "2024-05",
+     6.0
+    ],
+    [
+     "2024-06",
+     6.0
+    ],
+    [
+     "2024-07",
+     6.0
+    ],
+    [
+     "2024-08",
+     6.0
+    ],
+    [
+     "2024-09",
+     6.0
+    ],
+    [
+     "2024-10",
+     6.0
+    ],
+    [
+     "2024-11",
+     6.0
+    ],
+    [
+     "2024-12",
+     6.0
+    ],
+    [
+     "2025-01",
+     6.0
+    ],
+    [
+     "2025-02",
+     6.0
+    ],
+    [
+     "2025-03",
+     6.0
+    ],
+    [
+     "2025-04",
+     6.0
+    ],
+    [
+     "2025-05",
+     6.0
+    ],
+    [
+     "2025-06",
+     6.0
+    ],
+    [
+     "2025-07",
+     6.0
+    ],
+    [
+     "2025-08",
+     6.0
+    ],
+    [
+     "2025-09",
+     6.0
+    ],
+    [
+     "2025-10",
+     6.0
+    ],
+    [
+     "2025-11",
+     6.0
+    ],
+    [
+     "2025-12",
+     6.0
+    ],
+    [
+     "2026-01",
+     5.75
+    ],
+    [
+     "2026-02",
+     5.5
+    ],
+    [
+     "2026-03",
+     5.5
+    ],
+    [
+     "2026-04",
+     5.5
+    ],
+    [
+     "2026-05",
+     5.5
+    ],
+    [
+     "2026-06",
+     5.5
+    ],
+    [
+     "2026-07",
+     5.5
+    ],
+    [
+     "2026-08",
+     5.5
+    ],
+    [
+     "2026-09",
+     5.5
+    ],
+    [
+     "2026-10",
+     5.5
+    ],
+    [
+     "2026-11",
+     5.5
+    ],
+    [
+     "2026-12",
+     5.5
+    ]
+   ],
+   "fuente": "BCP",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/17/bcp-cierra-el-ano-con-una-tasa-de-referencia-clavada-en-550/",
+   "nota": "Tasa vigente a fin de mes, según las decisiones del comité."
+  },
+  "tasa_real": {
+   "label": "Tasa real",
+   "unidad": "% anual",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-01",
+     2.12
+    ],
+    [
+     "2025-02",
+     1.63
+    ],
+    [
+     "2025-03",
+     1.53
+    ],
+    [
+     "2025-04",
+     1.92
+    ],
+    [
+     "2025-05",
+     2.32
+    ],
+    [
+     "2025-06",
+     1.92
+    ],
+    [
+     "2025-07",
+     1.63
+    ],
+    [
+     "2025-08",
+     1.34
+    ],
+    [
+     "2025-09",
+     1.63
+    ],
+    [
+     "2025-10",
+     1.83
+    ],
+    [
+     "2025-11",
+     1.83
+    ],
+    [
+     "2025-12",
+     2.81
+    ],
+    [
+     "2026-01",
+     2.97
+    ],
+    [
+     "2026-02",
+     3.13
+    ],
+    [
+     "2026-03",
+     3.53
+    ],
+    [
+     "2026-04",
+     3.13
+    ],
+    [
+     "2026-05",
+     3.03
+    ],
+    [
+     "2026-06",
+     3.33
+    ],
+    [
+     "2026-07",
+     3.84
+    ],
+    [
+     "2026-08",
+     3.94
+    ],
+    [
+     "2026-09",
+     3.74
+    ],
+    [
+     "2026-10",
+     3.74
+    ],
+    [
+     "2026-11",
+     3.23
+    ]
+   ],
+   "fuente": "Cálculo propio con BCP",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/17/bcp-cierra-el-ano-con-una-tasa-de-referencia-clavada-en-550/",
+   "nota": "(1 + tasa) / (1 + inflación de 12 meses) − 1."
+  }
+ },
+ "exportaciones": {
+  "anio": 2025,
+  "total_musd": 16720.3,
+  "productos": [
+   {
+    "nombre": "Soja en grano",
+    "musd": 2354,
+    "pct": 14.1
+   },
+   {
+    "nombre": "Carne bovina",
+    "musd": 2095,
+    "pct": 12.5
+   },
+   {
+    "nombre": "Principales cereales",
+    "musd": 1082,
+    "pct": 6.5
+   }
+  ],
+  "destinos": [
+   {
+    "nombre": "Brasil",
+    "pct": 31.0
+   },
+   {
+    "nombre": "Argentina",
+    "pct": 29.6
+   },
+   {
+    "nombre": "Chile",
+    "pct": 9.4
+   }
+  ],
+  "fuente": "BCP y MEF, comercio exterior, diciembre 2025",
+  "url": "https://www.bcp.gov.py/documents/20117/2224539/Informe_Diciembre_2025.pdf",
+  "nota": "El % de productos se calculó sobre las exportaciones totales (con reexportaciones). El % de destinos lo publica el BCP sobre una base menor, de unos USD 11.080 M (implícita en sus cifras). No usar el mismo denominador. La lista de productos no es completa: faltan aceite y harina de soja, maíz por separado y electricidad."
+ },
+ "calificaciones": [
+  {
+   "agencia": "Moody's",
+   "nota": "Baa3",
+   "perspectiva": "Estable",
+   "desde": "2024-07",
+   "url": "https://www.bcp.gov.py/en/web/institucional/w/moodys-reafirma-la-calificacion-soberana-de-paraguay-en-grado-de-inversion-con-perspectiva-estable",
+   "detalle": "Grado de inversión desde julio de 2024; ratificada en julio de 2026."
+  },
+  {
+   "agencia": "S&P",
+   "nota": "BBB-",
+   "perspectiva": "Estable",
+   "desde": "2025-12-18",
+   "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/paraguay-alcanza-grado-inversion-standard-poors-se-posiciona",
+   "detalle": "Subió desde BB+; la fecha es la del anuncio del MEF. Ratificada el 1-dic-2026, tras la crisis de Ueno."
+  },
+  {
+   "agencia": "Fitch",
+   "nota": "BB+",
+   "perspectiva": "Positiva",
+   "desde": null,
+   "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/fitch-ratings-mantiene-calificacion-soberana-paraguay-bb",
+   "detalle": "Un escalón por debajo del grado de inversión. Ratificada el 30-sep-2026, antes de la crisis; no se halló la fecha de inicio de la nota ni de la perspectiva."
+  }
+ ],
+ "calificaciones_hist": {
+  "S&P": [
+   [
+    "2025",
+    "BBB-"
+   ],
+   [
+    "2026",
+    "BBB-"
+   ]
+  ],
+  "Moody's": [
+   [
+    "2024",
+    "Baa3"
+   ],
+   [
+    "2025",
+    "Baa3"
+   ],
+   [
+    "2026",
+    "Baa3"
+   ]
+  ],
+  "Fitch": [
+   [
+    "2026",
+    "BB+"
+   ]
+  ]
+ },
+ "proyecciones": [
+  {
+   "fuente": "BCP · dic 2026",
+   "pib2026": 5.0,
+   "pib2027": 3.5,
+   "ipc2026": 2.8,
+   "ipc2027": 3.5,
+   "fecha": "2026-12-15",
+   "url": "https://www.ultimahora.com/el-bcp-ratifica-crecimiento-de-5-para-este-ano-y-modera-al-3-5-en-2027",
+   "nota": "Inflación a cierre de año."
+  },
+  {
+   "fuente": "FMI · WEO oct 2026",
+   "pib2026": 4.5,
+   "pib2027": 4.0,
+   "ipc2026": 3.1,
+   "ipc2027": 3.3,
+   "fecha": "2026-10",
+   "url": "https://marketdata.com.py/noticias/fmi-proyecta-un-crecimiento-del-45-para-paraguay-en-2026-por-encima-del-promedio-regional-156320/",
+   "nota": "La inflación parece ser promedio anual (4,0% en 2025), no cierre."
+  },
+  {
+   "fuente": "CEPAL · Balance Preliminar dic 2026",
+   "pib2026": 4.5,
+   "pib2027": 4.0,
+   "ipc2026": null,
+   "ipc2027": null,
+   "fecha": "2026-12-16",
+   "url": "https://revistaplus.com.py/2026/12/16/cepal-proyecta-que-paraguay-crecera-por-encima-del-promedio-regional-en-2026-y-2027/",
+   "nota": ""
+  },
+  {
+   "fuente": "Banco Mundial · oct 2026",
+   "pib2026": 4.7,
+   "pib2027": null,
+   "ipc2026": null,
+   "ipc2027": null,
+   "fecha": "2026-10",
+   "url": "https://marketdata.com.py/noticias/fmi-proyecta-un-crecimiento-del-45-para-paraguay-en-2026-por-encima-del-promedio-regional-156320/",
+   "nota": "Citado en la nota sobre el FMI."
+  },
+  {
+   "fuente": "Encuesta EVE del BCP · dic 2026",
+   "pib2026": 4.7,
+   "pib2027": 4.0,
+   "ipc2026": 2.8,
+   "ipc2027": 3.5,
+   "fecha": "2026-12-11",
+   "url": "https://revistaplus.com.py/2026/12/18/dolar-en-g-6-500-e-inflacion-de-35-las-previsiones-para-2027/",
+   "nota": "Dólar a cierre de 2026: G. 6.325 (La Nación) o 6.300 (Infonegocios); a cierre de 2027: G. 6.500."
+  },
+  {
+   "fuente": "Itaú · nov 2026",
+   "pib2026": 4.5,
+   "pib2027": null,
+   "ipc2026": null,
+   "ipc2027": null,
+   "fecha": "2026-11-24",
+   "url": "https://prensamercosur.org/2026/11/24/paraguay-itau-mantiene-su-optimismo-sobre-paraguay-y-proyecta-crecimiento-de-45-en-2026/",
+   "nota": ""
+  }
+ ],
+ "hitos": [
+  {
+   "fecha": "2024-07",
+   "titulo": "Moody's otorga el primer grado de inversión (Baa3)",
+   "detalle": "Paraguay entra en grado de inversión por primera vez con una de las tres grandes agencias.",
+   "url": "https://altra.com.py/paraguay-alcanza-el-grado-de-inversion-de-sp/"
+  },
+  {
+   "fecha": "2025-12-18",
+   "titulo": "S&P sube a BBB- y da el segundo grado de inversión",
+   "detalle": "La nota pasó de BB+ a BBB- con perspectiva estable.",
+   "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/paraguay-alcanza-grado-inversion-standard-poors-se-posiciona"
+  },
+  {
+   "fecha": "2026-02-20",
+   "titulo": "El BCP baja la tasa a 5,50%",
+   "detalle": "Fue el segundo recorte seguido de 25 puntos básicos; desde entonces no se movió.",
+   "url": "https://www.bcp.gov.py/documents/20117/2254845/Press+release+CPM+February+2026_vf.pdf/edae0f40-0b5e-e492-4256-d1094dd7f0d4?t=1771870707255"
+  },
+  {
+   "fecha": "2026-09-01",
+   "titulo": "El Gobierno propone un déficit de 3,9% para 2027",
+   "detalle": "El proyecto de Presupuesto pide apartarse del tope de 1,5% y volver a él en 2028.",
+   "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/mef-pone-disposicion-ciudadania-proyecto-pgn-2027-presentado"
+  },
+  {
+   "fecha": "2026-09-30",
+   "titulo": "Fitch mantiene BB+ con perspectiva positiva",
+   "detalle": "Es la única de las tres agencias que no da grado de inversión.",
+   "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/fitch-ratings-mantiene-calificacion-soberana-paraguay-bb"
+  },
+  {
+   "fecha": "2026-11-02",
+   "titulo": "El BCP inicia la resolución de Ueno Bank",
+   "detalle": "La solvencia había caído por debajo del 50% del mínimo legal; se anunció el 3 de noviembre.",
+   "url": "https://www.abc.com.py/economia/2026/11/03/ueno-bank-bcp-explica-la-resolucion-y-que-va-a-pasar-ahora/"
+  },
+  {
+   "fecha": "2026-11-06",
+   "titulo": "El Senado destituye a Peña; asume Pedro Alliana",
+   "detalle": "El juicio político por el caso Ueno terminó con 44 votos en el Senado.",
+   "url": "https://www.laestrella.com.pa/mundo/america/senado-de-paraguay-destituye-a-santiago-pena-con-44-votos-tras-la-caida-de-ueno-bank-JH27138881"
+  },
+  {
+   "fecha": "2026-11-20",
+   "titulo": "El riesgo país toca 155 puntos, su máximo del año",
+   "detalle": "Cerró noviembre en 138, once puntos más que en octubre.",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/05/paraguay-se-mantiene-entre-los-paises-con-menor-riesgo-pais-de-america-latina/"
+  },
+  {
+   "fecha": "2026-11-24",
+   "titulo": "El BCP reduce temporalmente el encaje legal",
+   "detalle": "La decisión llegó tres semanas después de abierta la resolución de Ueno Bank.",
+   "url": "https://marketdata.com.py/noticias/bcp-no-detecta-traslado-de-depositos-al-dolar-tras-caso-ueno-y-reporta-dinamica-normal-de-ahorros-157829/"
+  },
+  {
+   "fecha": "2026-12-01",
+   "titulo": "S&P ratifica BBB- con perspectiva estable",
+   "detalle": "Advirtió que podría bajar la nota en 24 meses si la incertidumbre frena la inversión.",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/02/standard-poors-mantuvo-en-bbb-con-perspectiva-estable-la-calificacion-de-paraguay/"
+  },
+  {
+   "fecha": "2026-12-02",
+   "titulo": "Diputados sanciona el Presupuesto 2027",
+   "detalle": "Gasto de G. 165,6 billones y déficit de 3,9% del PIB.",
+   "url": "https://www.rdn.com.py/2026/12/02/diputados-sanciona-el-pgn-2027-con-deficit-del-39"
+  },
+  {
+   "fecha": "2026-12-14",
+   "titulo": "Diez entidades reciben la primera parte de Ueno",
+   "detalle": "Se transfirieron activos y depósitos por unos USD 213 millones.",
+   "url": "https://www.abc.com.py/economia/2026/12/14/bcp-inicia-transferencia-de-ueno-bank-a-10-entidades-financieras/"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "El BCP eleva el déficit de Ueno a G. 12,7 billones",
+   "detalle": "Unos USD 2.000 millones frente a obligaciones por G. 22,2 billones: detectó créditos de alto riesgo.",
+   "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/18/el-bcp-detecta-creditos-de-alto-riesgo-y-agrava-el-deficit-de-ueno/"
+  }
+ ],
+ "noticias": [
+  {
+   "fecha": "2026-12-21",
+   "fuente": "ABC Color",
+   "titular": "MEF concreta primera emisión de Letras del Tesoro para calzar presupuesto 2026",
+   "resumen": "Colocó unos USD 184 millones en la primera de cuatro subastas para cerrar el Presupuesto 2026.",
+   "url": "https://www.abc.com.py/economia/2026/12/21/mef-concreta-primera-emision-de-letras-del-tesoro-para-calzar-presupuesto-2026/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "La Nación",
+   "titular": "El dólar arranca la semana con bruscas fluctuaciones",
+   "resumen": "El interbancario cerró a las 13:00 en G. 6.212,33.",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/21/el-dolar-arranca-la-semana-con-bruscas-fluctuaciones/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "La Nación",
+   "titular": "Maquila alcanza exportaciones récord por USD 1.430 millones y crece un 23 % hasta noviembre",
+   "resumen": "Brasil compró el 60% de los envíos y Argentina el 14%.",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/21/maquila-alcanza-exportaciones-record-por-usd-1430-millones-y-crece-un-23-hasta-noviembre/"
+  },
+  {
+   "fecha": "2026-12-18",
+   "fuente": "Revista Plus",
+   "titular": "BCP mantiene la tasa de política monetaria en 5,50% y prevé menor crecimiento para 2027",
+   "resumen": "Proyecta 5,0% de crecimiento en 2026 y 3,5% en 2027.",
+   "url": "https://revistaplus.com.py/2026/12/18/bcp-mantiene-la-tasa-de-politica-monetaria-en-550-y-preve-menor-crecimiento-para-2027/"
+  },
+  {
+   "fecha": "2026-12-18",
+   "fuente": "Revista Plus",
+   "titular": "Dólar en G. 6.500 e inflación de 3,5%: las previsiones para 2027",
+   "resumen": "La encuesta del BCP mantiene en 3,5% la inflación esperada para 2027.",
+   "url": "https://revistaplus.com.py/2026/12/18/dolar-en-g-6-500-e-inflacion-de-35-las-previsiones-para-2027/"
+  },
+  {
+   "fecha": "2026-12-18",
+   "fuente": "El Trueno",
+   "titular": "La CEPAL eleva al 4,5% el crecimiento de Paraguay en 2026, más del doble del promedio regional",
+   "resumen": "Para América Latina y el Caribe la CEPAL espera 1,9% en 2026.",
+   "url": "https://eltrueno.com.py/2026/12/18/la-cepal-eleva-al-45-el-crecimiento-de-paraguay-en-2026-mas-del-doble-del-promedio-regional/"
+  },
+  {
+   "fecha": "2026-12-17",
+   "fuente": "ABC Color",
+   "titular": "La economía pierde ritmo: la actividad creció 1,5% y las ventas cayeron 0,8% en Paraguay",
+   "resumen": "La actividad había crecido 3,9% en septiembre.",
+   "url": "https://www.abc.com.py/economia/2026/12/17/la-economia-pierde-ritmo-la-actividad-crecio-15-y-las-ventas-cayeron-08-en-paraguay/"
+  },
+  {
+   "fecha": "2026-12-16",
+   "fuente": "ABC Color",
+   "titular": "Déficit fiscal llegó a US$ 1.560 millones a noviembre y el gasto crece por encima de los ingresos",
+   "resumen": "El gasto sube 9,7% y los ingresos 1,4%.",
+   "url": "https://www.abc.com.py/economia/2026/12/16/deficit-fiscal-llego-a-us-1560-millones-a-noviembre-y-el-gasto-crece-por-encima-de-los-ingresos/"
+  },
+  {
+   "fecha": "2026-12-14",
+   "fuente": "ABC Color",
+   "titular": "BCP inicia transferencia de Ueno Bank a 10 entidades financieras",
+   "resumen": "La operación abarca activos por G. 1,3 billones, unos USD 213 millones.",
+   "url": "https://www.abc.com.py/economia/2026/12/14/bcp-inicia-transferencia-de-ueno-bank-a-10-entidades-financieras/"
+  },
+  {
+   "fecha": "2026-12-11",
+   "fuente": "La Nación",
+   "titular": "Exportaciones mantienen dinamismo con crecimiento de 24,2 % al cierre de noviembre",
+   "resumen": "Las ventas externas sumaron USD 19.494,9 millones entre enero y noviembre.",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/11/exportaciones-mantienen-dinamismo-con-crecimiento-de-242-al-cierre-de-noviembre/"
+  }
+ ],
+ "agenda": [
+  {
+   "fecha": "2026-12-28",
+   "evento": "MEF: segunda subasta de Letras del Tesoro",
+   "url": "https://www.abc.com.py/economia/2026/12/21/mef-concreta-primera-emision-de-letras-del-tesoro-para-calzar-presupuesto-2026/"
+  },
+  {
+   "fecha": "2027-01-06",
+   "evento": "MEF: tercera subasta de Letras del Tesoro",
+   "url": "https://www.abc.com.py/economia/2026/12/21/mef-concreta-primera-emision-de-letras-del-tesoro-para-calzar-presupuesto-2026/"
+  },
+  {
+   "fecha": "2027-01-13",
+   "evento": "MEF: cuarta subasta de Letras del Tesoro",
+   "url": "https://www.abc.com.py/economia/2026/12/21/mef-concreta-primera-emision-de-letras-del-tesoro-para-calzar-presupuesto-2026/"
+  },
+  {
+   "fecha": "2027-01-22",
+   "evento": "BCP: reunión de política monetaria",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/17/bcp-cierra-el-ano-con-una-tasa-de-referencia-clavada-en-550/"
+  }
+ ],
+ "hechos": [
+  {
+   "tema": "Ueno Bank: tamaño",
+   "hecho": "Tenía depósitos por unos USD 2.800 millones, 71% del sector privado, y 2.941.996 clientes a junio de 2026. No se halló su cuota del sistema bancario.",
+   "url": "https://www.france24.com/es/minuto-a-minuto/20261110-qu%C3%A9-pas%C3%B3-con-el-dinero-de-ueno-bank-en-paraguay-y-cu%C3%A1nto-falta-recuperar"
+  },
+  {
+   "tema": "Ueno Bank: causa y agujero",
+   "hecho": "El BCP abrió la resolución el 2 de noviembre porque la solvencia estaba por debajo del 50% del mínimo legal. En diciembre cifró el déficit en G. 12 billones (USD 1.900 millones) y los activos transferibles en G. 9,5 billones (USD 1.500 millones).",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/03/caso-ueno-bank-bcp-confirma-deficit-de-usd-1900-millones-y-aplica-transferencia-de-activos/"
+  },
+  {
+   "tema": "Ueno Bank: mecanismo",
+   "hecho": "El Fondo de Garantía de Depósitos cubre hasta G. 228,3 millones por persona (75 salarios mínimos), unos USD 740 millones en total. Lo que excede pasa por un «balance de exclusión»: activos y depósitos se adjudican a otras entidades en licitación. El remanente va a una liquidación extrajudicial con 180 días para pagar a los acreedores.",
+   "url": "https://www.france24.com/es/minuto-a-minuto/20261110-qu%C3%A9-pas%C3%B3-con-el-dinero-de-ueno-bank-en-paraguay-y-cu%C3%A1nto-falta-recuperar"
+  },
+  {
+   "tema": "Ueno Bank: depositantes",
+   "hecho": "El pago empezó el 6 de noviembre con adelantos de hasta G. 10 millones. En diciembre se anunció una segunda ronda de hasta G. 250 millones por persona.",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/04/el-banco-central-de-paraguay-comenzara-con-la-segunda-ronda-de-pagos-a-clientes-afectados-de-ueno-bank/"
+  },
+  {
+   "tema": "Ueno Bank: quién asumió los activos",
+   "hecho": "Diez bancos y financieras recibieron desde el 14 de diciembre G. 1,34 billones (USD 213 millones), cerca de 14% de los activos transferibles. La segunda licitación reunió 7 ofertas y el 15 se abría un tercer llamado. No se hallaron los nombres de las diez entidades ni el resultado de la segunda.",
+   "url": "https://www.abc.com.py/economia/2026/12/11/bcp-recibio-7-ofertas-por-activos-y-pasivos-de-ueno-en-segunda-licitacion/"
+  },
+  {
+   "tema": "Ueno Bank: fondos públicos",
+   "hecho": "El Instituto de Previsión Social denunció al banco por más de USD 516 millones. ABC citó antes USD 345 millones en certificados, así que el alcance de cada cifra es distinto.",
+   "url": "https://www.swissinfo.ch/spa/la-seguridad-social-de-paraguay-denuncia-a-ueno-bank-por-m%C3%A1s-de-516-millones-de-d%C3%B3lares/92360695"
+  },
+  {
+   "tema": "Ueno Bank: efecto en el dólar",
+   "hecho": "El dólar pasó de G. 5.833 el 26 de octubre a G. 6.388 el 5 de noviembre (+9,5%). El 21 de diciembre estaba en G. 6.212. El BCP vendió USD 27,4 millones en noviembre, sus primeras ventas en diez meses.",
+   "url": "https://www.abc.com.py/economia/2026/11/11/reservas-internacionales-aumentaron-us-600-millones-en-medio-de-la-incertidumbre/"
+  },
+  {
+   "tema": "Ueno Bank: efecto en la calificación",
+   "hecho": "No se halló ninguna rebaja. S&P ratificó BBB- estable el 1 de diciembre, pero avisó que podría recortarla en 24 meses. Moody's (julio) y Fitch (septiembre) se pronunciaron antes de la crisis.",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/02/standard-poors-mantuvo-en-bbb-con-perspectiva-estable-la-calificacion-de-paraguay/"
+  },
+  {
+   "tema": "Crisis política",
+   "hecho": "El 6 de noviembre el Senado destituyó al presidente Santiago Peña con 44 votos, tras la acusación aprobada por 78 diputados. Asumió el vicepresidente Pedro Alliana.",
+   "url": "https://www.laestrella.com.pa/mundo/america/senado-de-paraguay-destituye-a-santiago-pena-con-44-votos-tras-la-caida-de-ueno-bank-JH27138881"
+  },
+  {
+   "tema": "Regla fiscal: historial",
+   "hecho": "La ley limita el déficit a 1,5% del PIB. Se superó en 2024 (2,5%) y en 2025 (2,0%, el mejor resultado desde 2019). En 2026 va en 3,1% en 12 meses y el MEF admite un cierre de 3,5–3,6%, frente al 3,2% que proyectaba.",
+   "url": "https://economia.com.py/paraguay-asume-dos-anos-de-deficit-elevado-para-saldar-deudas-pendientes-y-retomar-la-regla-fiscal-en-2028/"
+  },
+  {
+   "tema": "Regla fiscal: 2027",
+   "hecho": "El Presupuesto 2027 sancionado prevé un déficit de 3,9% del PIB para pagar obligaciones acumuladas. El regreso a 1,5% quedó para 2028.",
+   "url": "https://www.mef.gov.py/es/institucional/sala-de-prensa/noticias/mef-pone-disposicion-ciudadania-proyecto-pgn-2027-presentado"
+  },
+  {
+   "tema": "Gasto e ingresos",
+   "hecho": "Entre enero y noviembre de 2026 el gasto creció 9,7% y los ingresos 1,4%. El déficit acumulado es de USD 1.560,5 millones, 2,4% del PIB.",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/16/deficit-fiscal-de-paraguay-llego-a-g-96-billones-a-noviembre-y-representa-el-24-del-pib/"
+  },
+  {
+   "tema": "Actividad",
+   "hecho": "La economía creció 7,1% en 2025. En 2026 pasó de 7,3% en el primer trimestre a 4,0% en el segundo y a 1,5% en octubre, con servicios (−0,5%) y sector primario (−3,5%) en baja.",
+   "url": "https://revistaplus.com.py/2026/12/10/la-economia-crecio-15-en-octubre-impulsada-por-la-electricidad-y-las-manufacturas/"
+  },
+  {
+   "tema": "Comercio exterior",
+   "hecho": "Las exportaciones subieron 24,2% hasta noviembre y el saldo pasó de un déficit de USD 871 millones a un superávit de 572,8. La soja aportó USD 3.392,9 millones (+44,5%); la carne bovina, 1.848 (−3,4%).",
+   "url": "https://www.abc.com.py/negocios/2026/12/15/el-comercio-exterior-de-paraguay-movilizo-us-38417-millones-a-noviembre/"
+  },
+  {
+   "tema": "Energía",
+   "hecho": "Las divisas de Itaipú y Yacyretá cayeron de USD 614 millones en 2024 a 455 millones en 2025.",
+   "url": "https://economia.com.py/ingresos-de-binacionales-caen-259-mientras-paraguay-cede-35-de-su-energia-a-brasil-y-argentina/"
+  }
+ ],
+ "regla_fiscal": {
+  "tope": 1.5,
+  "unidad": "% PIB",
+  "ley": "Ley 5098/2013",
+  "url": "https://economia.com.py/paraguay-asume-dos-anos-de-deficit-elevado-para-saldar-deudas-pendientes-y-retomar-la-regla-fiscal-en-2028/",
+  "anios": [
+   {
+    "anio": 2023,
+    "deficit": null,
+    "tipo": "dato",
+    "cumple": false,
+    "nota": "Cifra no confirmada: una tabla del MEF muestra −4,1 seguido de −2,6, sin años visibles. El incumplimiento se deduce de que 2025 (2,0%) fue el mejor resultado desde 2019."
+   },
+   {
+    "anio": 2024,
+    "deficit": 2.5,
+    "tipo": "dato",
+    "cumple": false,
+    "nota": "2,6 en otra tabla del MEF."
+   },
+   {
+    "anio": 2025,
+    "deficit": 2.0,
+    "tipo": "dato",
+    "cumple": false,
+    "nota": "Sin deuda flotante no reconocida con proveedores."
+   },
+   {
+    "anio": 2026,
+    "deficit": 3.1,
+    "tipo": "12 meses a noviembre",
+    "cumple": false,
+    "nota": "Cierre estimado por el MEF: 3,5–3,6."
+   },
+   {
+    "anio": 2027,
+    "deficit": 3.9,
+    "tipo": "presupuesto sancionado",
+    "cumple": false,
+    "nota": "No se halló la promulgación. Regreso al tope previsto en 2028."
+   }
+  ]
+ },
+ "dudas": [
+  "PIB 1T 2026: 5,8% en la primera publicación y 7,3% después. Se usa 7,3% porque cuadra con el 5,7% del semestre. Itaú y La Nación citan 5,4% para el 3T, pero no se halló el dato oficial de cuentas nacionales.",
+  "Deuda pública: 41,2% del PIB a fin de 2025 y «cerca de 35,5%» en noviembre de 2026. El salto no está explicado; conviene no graficarlo como desendeudamiento.",
+  "Reservas anteriores a 2024: ABC Color y La Nación asignan cifras parecidas a años distintos. Hace falta el anexo estadístico del BCP.",
+  "Dólar: un sitio dice que 2026 empezó en G. 6.227,60, lo que contradice el cierre de 2025 (6.576) y los 6.658 del 30 de enero; se descartó.",
+  "Inflación núcleo: 1,3% o 2,4% según el medio; queda sin valor.",
+  "Dolarización bancaria e índice de la bolsa: no se hallaron. Morosidad, crédito y depósitos son anteriores a la resolución de Ueno Bank y tienen una sola fuente.",
+  "Resultado primario anual 2015–2025: no se halló. La tabla del FMI aparece sin años visibles y no se usó. Tampoco se usó la tabla de exportaciones del prospecto de bonos de 2026, por lo mismo.",
+  "Ueno Bank: no se hallaron su cuota de mercado, los nombres de las diez entidades ni el resultado de la segunda y tercera licitación.",
+  "Agenda: solo cuatro fechas confirmadas. Faltan los calendarios 2027 de IPC, PIB y empleo."
+ ],
+ "ueno": {
+  "fecha": "2026-12-17",
+  "fuente": "BCP, vía La Nación",
+  "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/18/el-bcp-detecta-creditos-de-alto-riesgo-y-agrava-el-deficit-de-ueno/",
+  "obligaciones": 22.2,
+  "activos": 9.5,
+  "deficit": 12.7,
+  "transferido": 1.34,
+  "deficit_usd": 2000,
+  "garantia_usd": 740
+ }
+}

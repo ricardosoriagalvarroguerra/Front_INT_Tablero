@@ -1,0 +1,2273 @@
+{
+ "iso": "ARG",
+ "corte": "2026-12-22",
+ "indicadores": [
+  {
+   "id": "ipc",
+   "label": "Inflación interanual",
+   "valor": 31.9,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": 33.1,
+   "previoPeriodo": "oct 2026",
+   "fuente": "INDEC",
+   "url": "https://portalciudad.com.ar/inflacion-noviembre-2026/",
+   "nota": "Publicado el 15-dic-2026. Acumulado ene–nov: 28,3%."
+  },
+  {
+   "id": "ipc_mensual",
+   "label": "Inflación mensual",
+   "valor": 1.5,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": 2.2,
+   "previoPeriodo": "oct 2026",
+   "fuente": "INDEC",
+   "url": "https://www.losandes.com.ar/economia/fuerte-desaceleracion-la-inflacion-noviembre-fue-del-15-y-acumulo-un-283-lo-que-va-2026-n6018032",
+   "nota": "Por debajo del 1,8% que esperaba el REM."
+  },
+  {
+   "id": "ipc_nucleo",
+   "label": "Inflación núcleo interanual",
+   "valor": 29.2,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "nov 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "INDEC (vía prensa)",
+   "url": "https://criteria.com.ar/semaforo-financiero/inflacion-noviembre-2026-ipc/",
+   "nota": "Una sola fuente para el interanual; no se pudo abrir la página para comprobar cuál de las notas lo trae. Núcleo mensual: 1,4%."
+  },
+  {
+   "id": "tasa_politica",
+   "label": "Tasa de política monetaria",
+   "valor": null,
+   "unidad": "% n.a.",
+   "fecha": "2026-12-21",
+   "periodo": "dic 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "1816, vía Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/21/las-novedades-de-la-semana-pasada-alejaron-el-pesimismo-electoral-de-inversores/",
+   "nota": "No se confirmó una tasa de política única vigente. La consultora 1816 describe un corredor de facto de 20–25% anual: el BCRA toma al 20% en repo y coloca al 25% en simultáneas."
+  },
+  {
+   "id": "pib_trim",
+   "label": "PIB, variación interanual",
+   "valor": -1.3,
+   "unidad": "%",
+   "fecha": "2026-09-30",
+   "periodo": "T3 2026",
+   "previo": 1.9,
+   "previoPeriodo": "T2 2026",
+   "fuente": "INDEC",
+   "url": "https://www.airedesantafe.com.ar/economia/el-indec-informo-que-el-pib-descendio-13-interanual-el-3-trimestre-2026-y-16-respecto-del-trimestre-anterior-n680401",
+   "nota": "Preliminar. Desestacionalizado: −1,6% frente al trimestre anterior, segunda baja seguida."
+  },
+  {
+   "id": "actividad",
+   "label": "Actividad económica (EMAE), interanual",
+   "valor": -1.8,
+   "unidad": "%",
+   "fecha": "2026-10-31",
+   "periodo": "oct 2026",
+   "previo": -1.2,
+   "previoPeriodo": "sep 2026",
+   "fuente": "INDEC",
+   "url": "https://www.rionegro.com.ar/economia/actividad-estancada-cayo-18-en-octubre-2026-y-no-hubo-rebote-mensual-tras-entrar-en-recesion-tecnica-4844490/",
+   "nota": "Preliminar. 0,0% frente a septiembre (desestacionalizado). Cuarta baja interanual consecutiva."
+  },
+  {
+   "id": "desempleo",
+   "label": "Desempleo",
+   "valor": 8.3,
+   "unidad": "%",
+   "fecha": "2026-09-30",
+   "periodo": "T3 2026",
+   "previo": 7.9,
+   "previoPeriodo": "T2 2026",
+   "fuente": "INDEC (EPH, 31 aglomerados)",
+   "url": "https://www.eldiarioar.com/economia/disparo-desempleo-8-3-hay-1-2-millones-desocupados_1_13747897.html",
+   "nota": "6,6% en el T3 2025. 1.224.000 desocupados. Informalidad: 44,1%."
+  },
+  {
+   "id": "dolar",
+   "label": "Dólar mayorista",
+   "valor": 1628,
+   "unidad": "ARS por USD",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": 1608,
+   "previoPeriodo": "cierre nov 2026",
+   "fuente": "Infobae y BAE Negocios",
+   "url": "https://www.infobae.com/economia/2026/12/21/el-riesgo-pais-perforo-el-piso-de-los-800-puntos-y-las-acciones-argentinas-volvieron-a-subir/",
+   "nota": "El previo es el fin de mes que publica indicadores.ar con datos del BCRA."
+  },
+  {
+   "id": "reservas",
+   "label": "Reservas brutas del BCRA",
+   "valor": 52128,
+   "unidad": "M USD",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": 47434,
+   "previoPeriodo": "30 nov 2026",
+   "fuente": "BCRA (vía Infobae)",
+   "url": "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/",
+   "nota": "Dato preliminar. Máximo desde el 3-sep-2019. Previo: Dolarito."
+  },
+  {
+   "id": "riesgo_pais",
+   "label": "Riesgo país (EMBI)",
+   "valor": 791,
+   "unidad": "pb",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": 985,
+   "previoPeriodo": "nov 2026",
+   "fuente": "JP Morgan (EMBI), vía BAE Negocios",
+   "url": "https://www.baenegocios.com/finanzas/el-bcra-acelero-las-compras-de-dolares-y-las-reservas-superaron-los-usd-52-000-millones/",
+   "nota": "Infobae da 785 para el mismo cierre. Cierre de noviembre: 985 (Investy); Bloomberg Línea da 977, que es el dato usado para comparar países."
+  },
+  {
+   "id": "resultado_fiscal",
+   "label": "Resultado financiero del SPN",
+   "valor": 0.4,
+   "unidad": "% del PIB",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": 0.2,
+   "previoPeriodo": "año 2025",
+   "fuente": "Ministerio de Economía",
+   "url": "https://rosariofinanzas.ar/noticias/luis-caputo-superavit-fiscal-primario-de-2-billones-en-noviembre-y-1-5-del-pbi-en-11-meses",
+   "nota": "ACUMULADO de 11 meses, no 12 meses móviles. Noviembre: +$33.148 millones."
+  },
+  {
+   "id": "resultado_primario",
+   "label": "Resultado primario del SPN",
+   "valor": 1.5,
+   "unidad": "% del PIB",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": 1.4,
+   "previoPeriodo": "año 2025",
+   "fuente": "Ministerio de Economía",
+   "url": "https://rosariofinanzas.ar/noticias/luis-caputo-superavit-fiscal-primario-de-2-billones-en-noviembre-y-1-5-del-pbi-en-11-meses",
+   "nota": "ACUMULADO de 11 meses, no 12 meses móviles. Noviembre: +$2.025.404 millones."
+  },
+  {
+   "id": "deuda_publica",
+   "label": "Deuda bruta de la Administración Central",
+   "valor": 71.4,
+   "unidad": "% del PIB",
+   "fecha": "2026-06-30",
+   "periodo": "T2 2026",
+   "previo": 73.4,
+   "previoPeriodo": "T1 2026",
+   "fuente": "Secretaría de Finanzas (vía Cancillería)",
+   "url": "https://cancilleria.gob.ar/userfiles/ut/2026-10_panorama_economico_argentino_0.pdf",
+   "nota": "En dólares: 474.198 M (jun-2026) y 486.628 M (30-sep-2026); no se halló el % del PIB de septiembre. Con dólar promedio el T1 es 70,9%, no 73,4%."
+  },
+  {
+   "id": "cuenta_corriente",
+   "label": "Cuenta corriente",
+   "valor": null,
+   "unidad": "% del PIB",
+   "fecha": null,
+   "periodo": null,
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "Sin dato observado (nota: FMI)",
+   "url": "https://www.0221.com.ar/el-fmi-recorto-las-proyecciones-crecimiento-la-argentina-2026-y-2027-n135704",
+   "nota": "No se encontró el dato observado de 2026. El FMI (WEO oct-2026) PROYECTA un superávit de 0,6% del PIB en 2026 y en 2027."
+  },
+  {
+   "id": "exportaciones",
+   "label": "Exportaciones de bienes",
+   "valor": 96586,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "INDEC (ICA)",
+   "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/",
+   "nota": "+21,3% interanual. Noviembre: 9.202 M (+13,1%; precios +24,1%, cantidades −8,8%). Cifras estimadas."
+  },
+  {
+   "id": "saldo_comercial",
+   "label": "Saldo comercial de bienes",
+   "valor": 27876,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": 9394,
+   "previoPeriodo": "ene–nov 2025",
+   "fuente": "INDEC (ICA)",
+   "url": "https://www.forbesargentina.com/money/la-argentina-acumulo-superavit-comercial-us-27876-millones-primeros-once-meses-ano-n104896",
+   "nota": "Importaciones: 68.710 M (−2,2%). Noviembre: +3.259 M."
+  },
+  {
+   "id": "pobreza",
+   "label": "Pobreza (personas)",
+   "valor": 32.3,
+   "unidad": "%",
+   "fecha": "2026-06-30",
+   "periodo": "S1 2026",
+   "previo": 28.2,
+   "previoPeriodo": "S2 2025",
+   "fuente": "INDEC (EPH)",
+   "url": "https://www.infobae.com/economia/2026/09/24/la-pobreza-subio-al-323-en-el-primer-semestre-de-ano-y-afecto-a-155-millones-de-personas/",
+   "nota": "31,6% en el S1 2025. Indigencia: 7,5%. Un titular de Perfil dice 32,9%; el resto coincide en 32,3%."
+  },
+  {
+   "id": "salario_minimo",
+   "label": "Salario mínimo vital y móvil",
+   "valor": 406400,
+   "unidad": "ARS por mes",
+   "fecha": "2026-12-01",
+   "periodo": "dic 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "Consejo del Salario, Res. 4/2026",
+   "url": "https://calcularsueldo.com.ar/sueldos/smvm",
+   "nota": "Sube a $414.200 en enero de 2027 (+$7.800)."
+  },
+  {
+   "id": "expectativa_ipc_12m",
+   "label": "Inflación esperada a 12 meses",
+   "valor": null,
+   "unidad": "%",
+   "fecha": "2026-11-30",
+   "periodo": "REM nov 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCRA (REM)",
+   "url": "https://www.infobae.com/economia/2026/12/04/las-consultoras-que-releva-el-bcra-estiman-una-inflacion-de-18-para-noviembre-y-proyectaron-menor-crecimiento-para-este-ano/",
+   "nota": "No se halló la cifra a 12 meses. El REM sí da la inflación a diciembre: 31,1% en 2026 y 23,2% en 2027."
+  },
+  {
+   "id": "reservas_netas",
+   "label": "Reservas netas del BCRA (estimación)",
+   "valor": 11837,
+   "unidad": "M USD",
+   "fecha": "2026-12-17",
+   "periodo": "17 dic 2026",
+   "previo": 9459,
+   "previoPeriodo": "30 nov 2026",
+   "fuente": "Saladillo Campo (autor de la estimación sin identificar)",
+   "url": "https://saladillocampo.com.ar/blog/2026/12/19/dolar-y-reservas-el-bcra-alcanza-un-maximo-en-siete-anos-y-el-agro-sigue-siendo-clave/",
+   "nota": "Una sola fuente y sin consultora identificada. «Súper netas»: 7.141 M. No es la métrica del FMI: su staff estima una ACUMULACIÓN de 7.300 M a fin de noviembre frente a una meta de 8.000 M."
+  },
+  {
+   "id": "banda_piso",
+   "label": "Piso de la banda cambiaria",
+   "valor": 687.99,
+   "unidad": "ARS por USD",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BCRA (vía dolarclaro e indicadores.ar)",
+   "url": "https://dolarclaro.com/bandas-cambiarias/",
+   "nota": "Cronograma diario; ajusta por la inflación de dos meses antes."
+  },
+  {
+   "id": "banda_techo",
+   "label": "Techo de la banda cambiaria",
+   "valor": 2018.66,
+   "unidad": "ARS por USD",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": 1989.12,
+   "previoPeriodo": "30 nov 2026",
+   "fuente": "BCRA (vía dolarclaro e indicadores.ar)",
+   "url": "https://dolarclaro.com/bandas-cambiarias/",
+   "nota": "Llegará a 2.032,88 el 31-dic-2026."
+  },
+  {
+   "id": "dolar_ccl",
+   "label": "Dólar CCL",
+   "valor": 1760.6,
+   "unidad": "ARS por USD",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BYMA (vía BAE Negocios)",
+   "url": "https://www.baenegocios.com/finanzas/el-bcra-acelero-las-compras-de-dolares-y-las-reservas-superaron-los-usd-52-000-millones/",
+   "nota": "El Tribuno da 1.762,40. MEP: 1.669,62."
+  },
+  {
+   "id": "dolar_blue",
+   "label": "Dólar blue (venta)",
+   "valor": 1705,
+   "unidad": "ARS por USD",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "El Tribuno",
+   "url": "https://eltribuno.com/nacionales/2026-12-21-19-58-0-el-riesgo-pais-bajo-a-791-puntos-pero-subieron-todas-las-cotizaciones-del-dolar",
+   "nota": "+0,90% en el día."
+  },
+  {
+   "id": "brecha",
+   "label": "Brecha CCL / mayorista",
+   "valor": 8.1,
+   "unidad": "%",
+   "fecha": "2026-12-21",
+   "periodo": "21 dic 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "BAE Negocios",
+   "url": "https://www.baenegocios.com/finanzas/el-bcra-acelero-las-compras-de-dolares-y-las-reservas-superaron-los-usd-52-000-millones/",
+   "nota": "Con el blue la brecha es 4,7% (cálculo propio: 1.705 / 1.628)."
+  },
+  {
+   "id": "saldo_energetico",
+   "label": "Saldo comercial energético",
+   "valor": 12599,
+   "unidad": "M USD",
+   "fecha": "2026-11-30",
+   "periodo": "ene–nov 2026",
+   "previo": 7815,
+   "previoPeriodo": "año 2025",
+   "fuente": "Secretaría de Energía / INDEC",
+   "url": "https://www.ambito.com/economia/la-balanza-energetica-tuvo-su-mejor-mes-2026-un-superavit-us1779-millones-noviembre-n6357672",
+   "nota": "Noviembre: +1.779 M, el mejor mes de 2026. El previo es un año completo."
+  },
+  {
+   "id": "petroleo",
+   "label": "Producción de petróleo",
+   "valor": 981,
+   "unidad": "miles de barriles/día",
+   "fecha": "2026-10-31",
+   "periodo": "oct 2026",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "Secretaría de Energía (vía iProfesional)",
+   "url": "https://www.iprofesional.com/energia/471243-nuevo-record-de-produccion-petrolera-con-el-millon-de-barriles-a-la-vista",
+   "nota": "+16,4% interanual, récord. Otra fuente cita 983. El IAPG afirma que en noviembre se superó el millón; falta el dato oficial."
+  },
+  {
+   "id": "vencimientos_me_2027",
+   "label": "Vencimientos en moneda extranjera 2027",
+   "valor": 28411,
+   "unidad": "M USD",
+   "fecha": "2026-12-21",
+   "periodo": "año 2027",
+   "previo": null,
+   "previoPeriodo": null,
+   "fuente": "Examedia",
+   "url": "https://www.examedia.com.ar/portada/post/88459193",
+   "nota": "Incluye Bonares y Globales, organismos, FMI y Bopreal. Las estimaciones van de unos 25.000 a 28.400 M según lo que se incluya; ver vencimientos_2027."
+  }
+ ],
+ "series": {
+  "riesgo_pais": {
+   "label": "Riesgo país, cierre de año",
+   "unidad": "pb",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2015",
+     438
+    ],
+    [
+     "2016",
+     455
+    ],
+    [
+     "2017",
+     351
+    ],
+    [
+     "2018",
+     817
+    ],
+    [
+     "2019",
+     1744
+    ],
+    [
+     "2020",
+     1368
+    ],
+    [
+     "2021",
+     1688
+    ],
+    [
+     "2022",
+     2213
+    ],
+    [
+     "2023",
+     1906
+    ],
+    [
+     "2024",
+     635
+    ],
+    [
+     "2025",
+     571
+    ],
+    [
+     "2026*",
+     791
+    ]
+   ],
+   "fuente": "Tasómetro (EMBI, J.P. Morgan)",
+   "url": "https://tasometro.com.ar/riesgo-pais/historico/",
+   "nota": "2026*: 21 de diciembre. JP Morgan vía Tasómetro."
+  },
+  "reservas": {
+   "label": "Reservas brutas, cierre de año",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2024",
+     29640
+    ],
+    [
+     "2025",
+     41095
+    ],
+    [
+     "2026*",
+     52128
+    ]
+   ],
+   "fuente": "BCRA (vía prensa)",
+   "url": "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/",
+   "nota": "2026*: 21 de diciembre."
+  },
+  "exportaciones": {
+   "label": "Exportaciones de bienes",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2023",
+     66789
+    ],
+    [
+     "2024",
+     79721
+    ],
+    [
+     "2025",
+     87111
+    ],
+    [
+     "2026*",
+     96586
+    ]
+   ],
+   "fuente": "INDEC (ICA) y Cancillería",
+   "url": "https://cancilleria.gob.ar/es/cei/actualidad/intercambio-comercial-argentino-ano-2024",
+   "nota": "2026*: enero–noviembre."
+  },
+  "importaciones": {
+   "label": "Importaciones de bienes",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2023",
+     73714
+    ],
+    [
+     "2024",
+     60822
+    ],
+    [
+     "2025",
+     75791
+    ],
+    [
+     "2026*",
+     68710
+    ]
+   ],
+   "fuente": "INDEC (ICA) y Cancillería",
+   "url": "https://cancilleria.gob.ar/es/cei/actualidad/intercambio-comercial-argentino-ano-2024",
+   "nota": "2026*: enero–noviembre."
+  },
+  "saldo_comercial_anual": {
+   "label": "Saldo comercial de bienes",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2015",
+     -3419
+    ],
+    [
+     "2016",
+     1968
+    ],
+    [
+     "2017",
+     -8308
+    ],
+    [
+     "2018",
+     -3701
+    ],
+    [
+     "2019",
+     15992
+    ],
+    [
+     "2020",
+     12530
+    ],
+    [
+     "2021",
+     14750
+    ],
+    [
+     "2022",
+     6923
+    ],
+    [
+     "2023",
+     -6925
+    ],
+    [
+     "2024",
+     18927
+    ],
+    [
+     "2025",
+     11320
+    ],
+    [
+     "2026*",
+     27876
+    ]
+   ],
+   "fuente": "INDEC (vía indicadores.ar)",
+   "url": "https://indicadores.ar/indicadores-economicos/balanza-comercial",
+   "nota": "2015 sale de una tabla secundaria. 2026*: enero–noviembre."
+  },
+  "pobreza_sem": {
+   "label": "Pobreza, personas",
+   "unidad": "%",
+   "frecuencia": "semestral",
+   "puntos": [
+    [
+     "2017-S2",
+     25.7
+    ],
+    [
+     "2018-S2",
+     32.0
+    ],
+    [
+     "2019-S1",
+     35.4
+    ],
+    [
+     "2019-S2",
+     35.5
+    ],
+    [
+     "2020-S1",
+     40.9
+    ],
+    [
+     "2020-S2",
+     42.0
+    ],
+    [
+     "2021-S2",
+     37.3
+    ],
+    [
+     "2022-S1",
+     36.5
+    ],
+    [
+     "2022-S2",
+     39.2
+    ],
+    [
+     "2023-S1",
+     40.1
+    ],
+    [
+     "2023-S2",
+     41.7
+    ],
+    [
+     "2024-S1",
+     52.9
+    ],
+    [
+     "2024-S2",
+     38.1
+    ],
+    [
+     "2025-S1",
+     31.6
+    ],
+    [
+     "2025-S2",
+     28.2
+    ],
+    [
+     "2026-S1",
+     32.3
+    ]
+   ],
+   "fuente": "INDEC (EPH)",
+   "url": "https://www.indec.gob.ar/uploads/informesdeprensa/eph_pobreza_03_2442F61D046F.pdf",
+   "nota": "Sin dato confirmado en 2017-S1, 2018-S1 y 2021-S1."
+  },
+  "resultado_primario": {
+   "label": "Resultado primario del SPN",
+   "unidad": "% del PIB",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2023",
+     -2.9
+    ],
+    [
+     "2024",
+     1.8
+    ],
+    [
+     "2025",
+     1.4
+    ],
+    [
+     "2026*",
+     1.5
+    ]
+   ],
+   "fuente": "Ministerio de Economía",
+   "url": "https://www.argentina.gob.ar/noticias/en-el-ano-2025-el-sector-publico-nacional-registro-un-superavit-financiero-de-1453819",
+   "nota": "Sector público nacional. 2023: primera estimación oficial (vía swissinfo); la UBA calcula −2,7%. 2026*: acumulado enero–noviembre."
+  },
+  "resultado_fiscal": {
+   "label": "Resultado financiero del SPN",
+   "unidad": "% del PIB",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2023",
+     -6.1
+    ],
+    [
+     "2024",
+     0.3
+    ],
+    [
+     "2025",
+     0.2
+    ],
+    [
+     "2026*",
+     0.4
+    ]
+   ],
+   "fuente": "Ministerio de Economía",
+   "url": "https://www.argentina.gob.ar/noticias/en-el-ano-2025-el-sector-publico-nacional-registro-un-superavit-financiero-de-1453819",
+   "nota": "Sector público nacional. 2026*: acumulado enero–noviembre."
+  },
+  "saldo_energetico": {
+   "label": "Saldo comercial energético",
+   "unidad": "M USD",
+   "frecuencia": "anual",
+   "puntos": [
+    [
+     "2022",
+     -4359
+    ],
+    [
+     "2023",
+     -46
+    ],
+    [
+     "2024",
+     5668
+    ],
+    [
+     "2025",
+     7815
+    ],
+    [
+     "2026*",
+     12599
+    ]
+   ],
+   "fuente": "INDEC / Secretaría de Energía (vía El Cronista, Econojournal y Ámbito)",
+   "url": "https://econojournal.com.ar/2026/01/la-balanza-energetica-cerro-2025-con-un-superavit-de-us-7-815-millones-a-pesar-de-la-caida-de-precios-internacionales/",
+   "nota": "2026*: enero–noviembre."
+  },
+  "ipc_interanual": {
+   "label": "Inflación interanual",
+   "unidad": "%",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2024-12",
+     117.8
+    ],
+    [
+     "2025-01",
+     84.5
+    ],
+    [
+     "2025-02",
+     66.9
+    ],
+    [
+     "2025-03",
+     55.9
+    ],
+    [
+     "2025-04",
+     47.3
+    ],
+    [
+     "2025-05",
+     43.5
+    ],
+    [
+     "2025-06",
+     39.4
+    ],
+    [
+     "2025-07",
+     36.6
+    ],
+    [
+     "2025-08",
+     33.6
+    ],
+    [
+     "2025-09",
+     31.8
+    ],
+    [
+     "2025-10",
+     31.3
+    ],
+    [
+     "2025-11",
+     31.4
+    ],
+    [
+     "2025-12",
+     31.5
+    ],
+    [
+     "2026-01",
+     32.4
+    ],
+    [
+     "2026-02",
+     33.1
+    ],
+    [
+     "2026-03",
+     32.6
+    ],
+    [
+     "2026-04",
+     32.4
+    ],
+    [
+     "2026-05",
+     33.2
+    ],
+    [
+     "2026-06",
+     33.5
+    ],
+    [
+     "2026-07",
+     33.8
+    ],
+    [
+     "2026-08",
+     33.5
+    ],
+    [
+     "2026-09",
+     33.4
+    ],
+    [
+     "2026-10",
+     33.1
+    ],
+    [
+     "2026-11",
+     31.9
+    ]
+   ],
+   "fuente": "INDEC (vía AjusteYa, inflacion.app y Bloomberg Línea)",
+   "url": "https://inflacion.app/ipc/ipc-historico-mensual/",
+   "nota": ""
+  },
+  "ipc_mensual": {
+   "label": "Inflación mensual",
+   "unidad": "%",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-01",
+     2.2
+    ],
+    [
+     "2025-02",
+     2.4
+    ],
+    [
+     "2025-03",
+     3.7
+    ],
+    [
+     "2025-04",
+     2.8
+    ],
+    [
+     "2025-05",
+     1.5
+    ],
+    [
+     "2025-06",
+     1.6
+    ],
+    [
+     "2025-07",
+     1.9
+    ],
+    [
+     "2025-08",
+     1.9
+    ],
+    [
+     "2025-09",
+     2.1
+    ],
+    [
+     "2025-10",
+     2.3
+    ],
+    [
+     "2025-11",
+     2.5
+    ],
+    [
+     "2025-12",
+     2.8
+    ],
+    [
+     "2026-01",
+     2.9
+    ],
+    [
+     "2026-02",
+     2.9
+    ],
+    [
+     "2026-03",
+     3.4
+    ],
+    [
+     "2026-04",
+     2.6
+    ],
+    [
+     "2026-05",
+     2.1
+    ],
+    [
+     "2026-06",
+     1.9
+    ],
+    [
+     "2026-07",
+     2.1
+    ],
+    [
+     "2026-08",
+     1.7
+    ],
+    [
+     "2026-09",
+     1.9
+    ],
+    [
+     "2026-10",
+     2.2
+    ],
+    [
+     "2026-11",
+     1.5
+    ]
+   ],
+   "fuente": "INDEC (vía AjusteYa, inflacion.app y Bloomberg Línea)",
+   "url": "https://inflacion.app/ipc/ipc-historico-mensual/",
+   "nota": ""
+  },
+  "dolar_mensual": {
+   "label": "Dólar mayorista, fin de mes",
+   "unidad": "ARS por USD",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2026-01",
+     1448
+    ],
+    [
+     "2026-02",
+     1409
+    ],
+    [
+     "2026-03",
+     1383
+    ],
+    [
+     "2026-04",
+     1381
+    ],
+    [
+     "2026-05",
+     1410
+    ],
+    [
+     "2026-06",
+     1483
+    ],
+    [
+     "2026-07",
+     1488
+    ],
+    [
+     "2026-08",
+     1509
+    ],
+    [
+     "2026-09",
+     1518
+    ],
+    [
+     "2026-10",
+     1537
+    ],
+    [
+     "2026-11",
+     1608
+    ],
+    [
+     "2026-12*",
+     1628
+    ]
+   ],
+   "fuente": "BCRA (vía indicadores.ar)",
+   "url": "https://indicadores.ar/indicadores-economicos/bandas-cambiarias",
+   "nota": "Mayorista, último día del mes. Diciembre*: 21 de diciembre."
+  },
+  "reservas_mensual": {
+   "label": "Reservas brutas, fin de mes",
+   "unidad": "M USD",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-07",
+     41034
+    ],
+    [
+     "2025-08",
+     40026
+    ],
+    [
+     "2025-09",
+     42230
+    ],
+    [
+     "2025-10",
+     39382
+    ],
+    [
+     "2025-11",
+     41773
+    ],
+    [
+     "2025-12",
+     41095
+    ],
+    [
+     "2026-04",
+     44483
+    ],
+    [
+     "2026-07",
+     47596
+    ],
+    [
+     "2026-09",
+     46092
+    ],
+    [
+     "2026-11",
+     47434
+    ],
+    [
+     "2026-12*",
+     52128
+    ]
+   ],
+   "fuente": "BCRA (vía indicadores.ar, Dolarito y prensa)",
+   "url": "https://indicadores.ar/indicadores-economicos/reservas",
+   "nota": "Cierre de mes; los huecos son meses sin dato confirmado. Diciembre*: 21 de diciembre."
+  },
+  "riesgo_pais_mensual": {
+   "label": "Riesgo país, fin de mes",
+   "unidad": "pb",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-12",
+     571
+    ],
+    [
+     "2026-01",
+     496
+    ],
+    [
+     "2026-02",
+     572
+    ],
+    [
+     "2026-03",
+     617
+    ],
+    [
+     "2026-04",
+     567
+    ],
+    [
+     "2026-05",
+     493
+    ],
+    [
+     "2026-06",
+     426
+    ],
+    [
+     "2026-07",
+     430
+    ],
+    [
+     "2026-08",
+     512
+    ],
+    [
+     "2026-09",
+     607
+    ],
+    [
+     "2026-10",
+     787
+    ],
+    [
+     "2026-11",
+     985
+    ],
+    [
+     "2026-12*",
+     791
+    ]
+   ],
+   "fuente": "Investy (2026) y Tasómetro (dic-2024 y dic-2025)",
+   "url": "https://investy.com.ar/riesgo-pais",
+   "nota": "Cierre de mes. Diciembre*: 21 de diciembre."
+  },
+  "saldo_comercial_mensual": {
+   "label": "Saldo comercial mensual",
+   "unidad": "M USD",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-11",
+     2535
+    ],
+    [
+     "2025-12",
+     1926.5
+    ],
+    [
+     "2026-01",
+     2188.6
+    ],
+    [
+     "2026-02",
+     796.8
+    ],
+    [
+     "2026-03",
+     2581.2
+    ],
+    [
+     "2026-04",
+     2712.8
+    ],
+    [
+     "2026-05",
+     3449.8
+    ],
+    [
+     "2026-06",
+     2235.2
+    ],
+    [
+     "2026-07",
+     2098.1
+    ],
+    [
+     "2026-08",
+     2159.3
+    ],
+    [
+     "2026-09",
+     2976.5
+    ],
+    [
+     "2026-11",
+     3259
+    ]
+   ],
+   "fuente": "INDEC (vía Robexia y Forbes Argentina)",
+   "url": "https://macro.robexia.com/es/argentina_trade-balance",
+   "nota": "Sin dato confirmado de octubre de 2026."
+  },
+  "actividad_mensual": {
+   "label": "EMAE, variación interanual",
+   "unidad": "%",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2025-01",
+     6.4
+    ],
+    [
+     "2025-02",
+     5.7
+    ],
+    [
+     "2025-03",
+     5.5
+    ],
+    [
+     "2025-04",
+     7.8
+    ],
+    [
+     "2025-05",
+     5.2
+    ],
+    [
+     "2025-06",
+     6.3
+    ],
+    [
+     "2025-07",
+     2.8
+    ],
+    [
+     "2025-08",
+     2.2
+    ],
+    [
+     "2025-09",
+     4.8
+    ],
+    [
+     "2025-10",
+     3.2
+    ],
+    [
+     "2025-11",
+     -0.3
+    ],
+    [
+     "2026-01",
+     1.9
+    ],
+    [
+     "2026-02",
+     -2.1
+    ],
+    [
+     "2026-03",
+     5.5
+    ],
+    [
+     "2026-04",
+     1.6
+    ],
+    [
+     "2026-05",
+     0.2
+    ],
+    [
+     "2026-06",
+     2.7
+    ],
+    [
+     "2026-07",
+     -1.4
+    ],
+    [
+     "2026-08",
+     -1.7
+    ],
+    [
+     "2026-09",
+     -1.2
+    ],
+    [
+     "2026-10",
+     -1.8
+    ]
+   ],
+   "fuente": "INDEC",
+   "url": "https://www.indec.gob.ar/uploads/informesdeprensa/emae_01_26EA4F3D1D3C.pdf",
+   "nota": "EMAE. 2026 según la primera publicación de cada mes. Sin dato de dic 2025."
+  },
+  "pib_interanual": {
+   "label": "PIB, variación interanual",
+   "unidad": "%",
+   "frecuencia": "trimestral",
+   "puntos": [
+    [
+     "2025-T3",
+     3.2
+    ],
+    [
+     "2025-T4",
+     2.2
+    ],
+    [
+     "2026-T1",
+     2.4
+    ],
+    [
+     "2026-T2",
+     1.9
+    ],
+    [
+     "2026-T3",
+     -1.3
+    ]
+   ],
+   "fuente": "INDEC (vía pymenoticias)",
+   "url": "https://www.pymenoticias.com/post/argentina-pib-tercer-trimestre-inversion-industria-comercio",
+   "nota": "Según el informe del INDEC del tercer trimestre de 2026."
+  },
+  "desempleo_trim": {
+   "label": "Desempleo",
+   "unidad": "%",
+   "frecuencia": "trimestral",
+   "puntos": [
+    [
+     "2025-T1",
+     7.9
+    ],
+    [
+     "2025-T2",
+     7.6
+    ],
+    [
+     "2025-T3",
+     6.6
+    ],
+    [
+     "2025-T4",
+     7.5
+    ],
+    [
+     "2026-T1",
+     7.8
+    ],
+    [
+     "2026-T2",
+     7.9
+    ],
+    [
+     "2026-T3",
+     8.3
+    ]
+   ],
+   "fuente": "INDEC (EPH)",
+   "url": "https://www.indec.gob.ar/uploads/informesdeprensa/mercado_trabajo_eph_1trim269E33A05E47.pdf",
+   "nota": "EPH, 31 aglomerados urbanos."
+  },
+  "tasa_mensual": {
+   "label": "Tasa de política",
+   "unidad": "% anual",
+   "frecuencia": "mensual",
+   "puntos": [
+    [
+     "2015-01",
+     26.56
+    ],
+    [
+     "2015-02",
+     26.3301
+    ],
+    [
+     "2015-03",
+     26.2199
+    ],
+    [
+     "2015-04",
+     25.9701
+    ],
+    [
+     "2015-05",
+     26.0401
+    ],
+    [
+     "2015-06",
+     26.0401
+    ],
+    [
+     "2015-07",
+     25.9237
+    ],
+    [
+     "2015-08",
+     25.8188
+    ],
+    [
+     "2015-09",
+     26.0367
+    ],
+    [
+     "2015-10",
+     28.9307
+    ],
+    [
+     "2015-11",
+     29.0366
+    ],
+    [
+     "2015-12",
+     33.0009
+    ],
+    [
+     "2016-01",
+     30.7503
+    ],
+    [
+     "2016-02",
+     31.1461
+    ],
+    [
+     "2016-03",
+     38.0008
+    ],
+    [
+     "2016-04",
+     37.9997
+    ],
+    [
+     "2016-05",
+     35.2503
+    ],
+    [
+     "2016-06",
+     30.7503
+    ],
+    [
+     "2016-07",
+     30.2498
+    ],
+    [
+     "2016-08",
+     28.2505
+    ],
+    [
+     "2016-09",
+     26.7498
+    ],
+    [
+     "2016-10",
+     26.7498
+    ],
+    [
+     "2016-11",
+     24.7503
+    ],
+    [
+     "2016-12",
+     24.7503
+    ],
+    [
+     "2017-01",
+     24.75
+    ],
+    [
+     "2017-02",
+     24.75
+    ],
+    [
+     "2017-03",
+     24.75
+    ],
+    [
+     "2017-04",
+     26.25
+    ],
+    [
+     "2017-05",
+     26.25
+    ],
+    [
+     "2017-06",
+     26.25
+    ],
+    [
+     "2017-07",
+     26.25
+    ],
+    [
+     "2017-08",
+     26.25
+    ],
+    [
+     "2017-09",
+     26.25
+    ],
+    [
+     "2017-10",
+     27.75
+    ],
+    [
+     "2017-11",
+     28.75
+    ],
+    [
+     "2017-12",
+     28.75
+    ],
+    [
+     "2018-01",
+     27.25
+    ],
+    [
+     "2018-02",
+     27.25
+    ],
+    [
+     "2018-03",
+     27.25
+    ],
+    [
+     "2018-04",
+     30.25
+    ],
+    [
+     "2018-05",
+     40
+    ],
+    [
+     "2018-06",
+     40
+    ],
+    [
+     "2018-07",
+     40
+    ],
+    [
+     "2018-08",
+     60
+    ],
+    [
+     "2018-09",
+     65
+    ],
+    [
+     "2018-10",
+     68.048
+    ],
+    [
+     "2018-11",
+     60.753
+    ],
+    [
+     "2018-12",
+     59.252
+    ],
+    [
+     "2019-01",
+     53.687
+    ],
+    [
+     "2019-02",
+     50.127
+    ],
+    [
+     "2019-03",
+     68.155
+    ],
+    [
+     "2019-04",
+     73.93
+    ],
+    [
+     "2019-05",
+     70.73
+    ],
+    [
+     "2019-06",
+     62.688
+    ],
+    [
+     "2019-07",
+     60.396
+    ],
+    [
+     "2019-08",
+     83.264
+    ],
+    [
+     "2019-09",
+     78.372
+    ],
+    [
+     "2019-10",
+     68.002
+    ],
+    [
+     "2019-11",
+     63.002
+    ],
+    [
+     "2019-12",
+     55
+    ],
+    [
+     "2020-01",
+     50
+    ],
+    [
+     "2020-02",
+     40
+    ],
+    [
+     "2020-03",
+     38
+    ],
+    [
+     "2020-04",
+     38
+    ],
+    [
+     "2020-05",
+     38
+    ],
+    [
+     "2020-06",
+     38
+    ],
+    [
+     "2020-07",
+     38
+    ],
+    [
+     "2020-08",
+     38
+    ],
+    [
+     "2020-09",
+     38
+    ],
+    [
+     "2020-10",
+     36
+    ],
+    [
+     "2020-11",
+     38
+    ],
+    [
+     "2020-12",
+     38
+    ],
+    [
+     "2021-01",
+     38
+    ],
+    [
+     "2021-02",
+     38
+    ],
+    [
+     "2021-03",
+     38
+    ],
+    [
+     "2021-04",
+     38
+    ],
+    [
+     "2021-05",
+     38
+    ],
+    [
+     "2021-06",
+     38
+    ],
+    [
+     "2021-07",
+     38
+    ],
+    [
+     "2021-08",
+     38
+    ],
+    [
+     "2021-09",
+     38
+    ],
+    [
+     "2021-10",
+     38
+    ],
+    [
+     "2021-11",
+     38
+    ],
+    [
+     "2021-12",
+     38
+    ],
+    [
+     "2022-01",
+     40
+    ],
+    [
+     "2022-02",
+     42.5
+    ],
+    [
+     "2022-03",
+     44.5
+    ],
+    [
+     "2022-04",
+     47
+    ],
+    [
+     "2022-05",
+     49
+    ],
+    [
+     "2022-06",
+     52
+    ],
+    [
+     "2022-07",
+     60
+    ],
+    [
+     "2022-08",
+     69.5
+    ],
+    [
+     "2022-09",
+     75
+    ],
+    [
+     "2022-10",
+     75
+    ],
+    [
+     "2022-11",
+     75
+    ],
+    [
+     "2022-12",
+     75
+    ],
+    [
+     "2023-01",
+     75
+    ],
+    [
+     "2023-02",
+     75
+    ],
+    [
+     "2023-03",
+     78
+    ],
+    [
+     "2023-04",
+     91
+    ],
+    [
+     "2023-05",
+     97
+    ],
+    [
+     "2023-06",
+     97
+    ],
+    [
+     "2023-07",
+     97
+    ],
+    [
+     "2023-08",
+     118
+    ],
+    [
+     "2023-09",
+     118
+    ],
+    [
+     "2023-10",
+     133
+    ],
+    [
+     "2023-11",
+     133
+    ],
+    [
+     "2023-12",
+     100
+    ],
+    [
+     "2024-01",
+     100
+    ],
+    [
+     "2024-02",
+     100
+    ],
+    [
+     "2024-03",
+     80
+    ],
+    [
+     "2024-04",
+     60
+    ],
+    [
+     "2024-05",
+     40
+    ],
+    [
+     "2024-06",
+     40
+    ],
+    [
+     "2024-07",
+     40
+    ],
+    [
+     "2024-08",
+     40
+    ],
+    [
+     "2024-09",
+     40
+    ],
+    [
+     "2024-10",
+     40
+    ],
+    [
+     "2024-11",
+     35
+    ],
+    [
+     "2024-12",
+     32
+    ],
+    [
+     "2025-01",
+     29
+    ],
+    [
+     "2025-02",
+     29
+    ],
+    [
+     "2025-03",
+     29
+    ],
+    [
+     "2025-04",
+     29
+    ],
+    [
+     "2025-05",
+     29
+    ],
+    [
+     "2025-06",
+     29
+    ]
+   ],
+   "fuente": "BIS, tasas de política monetaria",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "nota": "La serie del BIS termina en junio de 2025: el banco central dejó de fijar una tasa de referencia y pasó a controlar agregados monetarios."
+  }
+ },
+ "exportaciones": {
+  "anio": 2025,
+  "total_musd": 87111,
+  "productos": [],
+  "destinos": [
+   {
+    "nombre": "Brasil",
+    "pct": 14.7
+   },
+   {
+    "nombre": "China",
+    "pct": 11.3
+   },
+   {
+    "nombre": "Unión Europea",
+    "pct": 9.7
+   },
+   {
+    "nombre": "Estados Unidos",
+    "pct": 9.6
+   }
+  ],
+  "fuente": "Cancillería (CEI) con datos del INDEC",
+  "url": "https://cancilleria.gob.ar/es/cei/actualidad/analisis-del-comercio-de-bienes-de-la-argentina-en-2025",
+  "nota": "Sin montos por producto: no se encontraron. Cancillería destaca harina y pellets de soja, aceite de soja, carne bovina, pick-ups y oro. Los porcentajes por destino vienen de la nota de intercambio, cuyo total es 87.077 M."
+ },
+ "calificaciones": [
+  {
+   "agencia": "Moody's",
+   "nota": "B3",
+   "perspectiva": "Positiva",
+   "desde": "2026-07-21",
+   "url": "https://www.infobae.com/economia/2026/07/21/la-agencia-moodys-elevo-la-calificacion-de-la-deuda-soberana-de-la-argentina/"
+  },
+  {
+   "agencia": "S&P",
+   "nota": "B-",
+   "perspectiva": "Estable",
+   "desde": "2026-06-10",
+   "url": "https://www.lanacion.com.ar/economia/sp-subio-la-calificacion-de-deuda-de-la-argentina-nid10062026/"
+  },
+  {
+   "agencia": "Fitch",
+   "nota": "B-",
+   "perspectiva": "Estable",
+   "desde": "2026-05-05",
+   "url": "https://www.lanacion.com.ar/economia/guerra-de-calificadoras-por-la-nota-a-la-argentina-nid07052026/"
+  }
+ ],
+ "calificaciones_hist": {
+  "S&P": [
+   [
+    "2026",
+    "B-"
+   ]
+  ],
+  "Moody's": [
+   [
+    "2026",
+    "B3"
+   ]
+  ],
+  "Fitch": [
+   [
+    "2026",
+    "B-"
+   ]
+  ]
+ },
+ "proyecciones": [
+  {
+   "fuente": "FMI · tercera revisión, dic 2026",
+   "pib2026": 1.0,
+   "pib2027": 3.0,
+   "ipc2026": 30,
+   "ipc2027": 20,
+   "fecha": "2026-12-16",
+   "url": "https://www.infobae.com/economia/2026/12/16/inflacion-actividad-economica-y-proyecciones-las-principales-proyecciones-del-fmi-para-la-argentina-en-2027/",
+   "nota": "C5N cita 3,5% para el PIB de 2027; la mayoría de las notas da 3%."
+  },
+  {
+   "fuente": "BCRA · REM nov 2026 (mediana)",
+   "pib2026": 0.6,
+   "pib2027": null,
+   "ipc2026": 31.1,
+   "ipc2027": 23.2,
+   "fecha": "2026-12-04",
+   "url": "https://www.infobae.com/economia/2026/12/04/las-consultoras-que-releva-el-bcra-estiman-una-inflacion-de-18-para-noviembre-y-proyectaron-menor-crecimiento-para-este-ano/",
+   "nota": "Inflación a diciembre de cada año. PIB 2027 no hallado."
+  },
+  {
+   "fuente": "FMI · WEO oct 2026",
+   "pib2026": 2.1,
+   "pib2027": 3.5,
+   "ipc2026": 32.5,
+   "ipc2027": 21.2,
+   "fecha": "2026-10",
+   "url": "https://www.0221.com.ar/el-fmi-recorto-las-proyecciones-crecimiento-la-argentina-2026-y-2027-n135704",
+   "nota": "Las notas no aclaran si la inflación es promedio o fin de período."
+  },
+  {
+   "fuente": "FMI · WEO abr 2026",
+   "pib2026": 3.5,
+   "pib2027": 4.0,
+   "ipc2026": 30.4,
+   "ipc2027": 15.7,
+   "fecha": "2026-04",
+   "url": "https://www.0221.com.ar/el-fmi-recorto-las-proyecciones-crecimiento-la-argentina-2026-y-2027-n135704",
+   "nota": "Pronóstico superado; sirve para mostrar la revisión. El 15,7% de 2027 figura como «estimación previa», sin precisar si es de abril o de julio."
+  }
+ ],
+ "vencimientos_2027": {
+  "total_musd": 28411,
+  "alcance": "Bonares y Globales, organismos, FMI y Bopreal",
+  "url": "https://www.examedia.com.ar/portada/post/88459193",
+  "por_acreedor": [
+   {
+    "nombre": "Bonistas (Con Interés)",
+    "musd": 9763,
+    "url": "https://coninteres.com/articulos/2026-09-28-deuda-bonistas-vencimientos-2027.html"
+   },
+   {
+    "nombre": "FMI (Con Interés)",
+    "musd": 7387,
+    "url": "https://coninteres.com/articulos/2026-09-28-deuda-bonistas-vencimientos-2027.html"
+   }
+  ],
+  "por_mes": [
+   {
+    "mes": "2027-01",
+    "musd": 4750,
+    "detalle": "Tesoro: bonistas y organismos",
+    "url": "https://www.ambito.com/economia/el-desafio-los-vencimientos-deuda-cuantos-dolares-tendra-que-conseguir-el-gobierno-mes-mes-2027-n6351216"
+   },
+   {
+    "mes": "2027-04",
+    "musd": 1100,
+    "detalle": "350 organismos y 750 Bopreal",
+    "url": "https://www.ambito.com/economia/el-desafio-los-vencimientos-deuda-cuantos-dolares-tendra-que-conseguir-el-gobierno-mes-mes-2027-n6351216"
+   },
+   {
+    "mes": "2027-07",
+    "musd": 6010,
+    "detalle": "5.660 con bonistas privados",
+    "url": "https://www.ambito.com/economia/el-desafio-los-vencimientos-deuda-cuantos-dolares-tendra-que-conseguir-el-gobierno-mes-mes-2027-n6351216"
+   }
+  ],
+  "nota": "Las piezas vienen de fuentes distintas y no suman el total. Ámbito cita 12.100–12.240 M con bonistas privados y tenedores públicos; Rosario Finanzas, unos 24.500 M del Tesoro y 1.500 M del BCRA; para el FMI, GMA Capital da 5.981 M."
+ },
+ "programa_fmi": {
+  "tipo": "Acuerdo de Facilidades Extendidas",
+  "aprobado": "2025-04",
+  "monto_total_musd": null,
+  "desembolsado_musd": 16700,
+  "revisiones_aprobadas": 3,
+  "ultima_revision": "2026-12-15",
+  "ultimo_desembolso_musd": 900,
+  "meta_reservas": {
+   "concepto": "Acumulación de reservas netas a dic-2026",
+   "meta_musd": 8000,
+   "estimado_musd": 7300,
+   "estimado_a": "2026-11-30"
+  },
+  "meta_fiscal": "Superávit primario de 1,4% del PIB en 2026; dispensa por el incumplimiento de la meta primaria de junio de 2026",
+  "url": "https://www.bloomberglinea.com/latinoamerica/argentina/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-argentina-y-habilito-un-desembolso-de-us900-millones/",
+  "nota": "Monto total del acuerdo no hallado en las búsquedas. El Intransigente informa que el giro efectivo del 17-dic fue de unos 845 M."
+ },
+ "hitos": [
+  {
+   "fecha": "2023-12",
+   "titulo": "El BCRA elimina las LELIQ y pasa a controlar agregados",
+   "detalle": "La tasa de pases a un día queda al inicio como única referencia.",
+   "url": "https://www.cda.org.ar/detalle_noticia.php?id=42271"
+  },
+  {
+   "fecha": "2025-04",
+   "titulo": "El FMI aprueba un nuevo acuerdo de Facilidades Extendidas",
+   "detalle": "Los desembolsos acumulados llegan a unos US$16.700 millones en diciembre de 2026.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-argentina-y-habilito-un-desembolso-de-us900-millones/"
+  },
+  {
+   "fecha": "2025-10",
+   "titulo": "Swap de US$20.000 millones con el Tesoro de EE. UU.",
+   "detalle": "La línea se acordó en octubre de 2025 y se prorrogó un año en diciembre de 2026.",
+   "url": "https://elargentino.com.ar/politica/15/12/2026/bessent-y-caputo-confirmaron-el-swap-y-hablaron-de-la-deuda-de-2027/"
+  },
+  {
+   "fecha": "2025-12-15",
+   "titulo": "El BCRA anuncia bandas indexadas y compra de reservas",
+   "detalle": "Desde enero de 2026 las bandas ajustan por la inflación de dos meses antes.",
+   "url": "https://www.rosario3.com/ecos365/contenidos/2025/12/15/noticia_0008.html"
+  },
+  {
+   "fecha": "2026-05-05",
+   "titulo": "Fitch sube la nota soberana a B-",
+   "detalle": "Pasa de CCC+ a B-, con perspectiva estable.",
+   "url": "https://www.lanacion.com.ar/economia/guerra-de-calificadoras-por-la-nota-a-la-argentina-nid07052026/"
+  },
+  {
+   "fecha": "2026-06-10",
+   "titulo": "S&P sube la nota soberana a B-",
+   "detalle": "Pasa de CCC+ a B-, con perspectiva estable.",
+   "url": "https://www.lanacion.com.ar/economia/sp-subio-la-calificacion-de-deuda-de-la-argentina-nid10062026/"
+  },
+  {
+   "fecha": "2026-07-21",
+   "titulo": "Moody's sube la nota a B3 con perspectiva positiva",
+   "detalle": "Las tres grandes calificadoras quedan alineadas en el equivalente a B-.",
+   "url": "https://www.infobae.com/economia/2026/07/21/la-agencia-moodys-elevo-la-calificacion-de-la-deuda-soberana-de-la-argentina/"
+  },
+  {
+   "fecha": "2026-09-24",
+   "titulo": "La pobreza sube a 32,3% en el primer semestre",
+   "detalle": "Había sido 28,2% en el segundo semestre de 2025.",
+   "url": "https://www.infobae.com/economia/2026/09/24/la-pobreza-subio-al-323-en-el-primer-semestre-de-ano-y-afecto-a-155-millones-de-personas/"
+  },
+  {
+   "fecha": "2026-12-01",
+   "titulo": "El riesgo país retrocede tras superar los 1.000 puntos",
+   "detalle": "En julio había tocado un mínimo de unos 403 puntos.",
+   "url": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-cerro-a-la-baja-tras-superar-los-1000-puntos-el-dolar-subio-por-segundo-dia-y-cayeron-las-acciones-argentinas/"
+  },
+  {
+   "fecha": "2026-12-15",
+   "titulo": "El FMI aprueba la tercera revisión",
+   "detalle": "Habilita unos US$900 millones e incluye una dispensa por la meta fiscal de junio.",
+   "url": "https://www.mdzol.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-al-pais-2002467.html"
+  },
+  {
+   "fecha": "2026-12-16",
+   "titulo": "El INDEC confirma la recesión técnica",
+   "detalle": "El PIB cayó 1,6% en el tercer trimestre, segunda baja trimestral seguida.",
+   "url": "https://misionesonline.net/2026/12/16/recesion-tecnica-argentina/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "titulo": "Las reservas superan los US$52.000 millones",
+   "detalle": "Es el mayor nivel desde septiembre de 2019.",
+   "url": "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/"
+  }
+ ],
+ "noticias": [
+  {
+   "fecha": "2026-12-21",
+   "fuente": "Infobae",
+   "titular": "El Banco Central volvió a comprar dólares y las reservas superaron los USD 52.000 millones por primera vez desde 2019",
+   "resumen": "Las reservas brutas cerraron en US$52.128 millones y las compras de 2026 suman US$17.094 millones.",
+   "url": "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "Infobae",
+   "titular": "El riesgo país perforó el piso de los 800 puntos y las acciones argentinas volvieron a subir",
+   "resumen": "El indicador cerró en 785 puntos según este medio; otros informan 791.",
+   "url": "https://www.infobae.com/economia/2026/12/21/el-riesgo-pais-perforo-el-piso-de-los-800-puntos-y-las-acciones-argentinas-volvieron-a-subir/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "El Destape",
+   "titular": "La actividad económica cayó 1,8% en octubre según el INDEC y marcó su peor baja interanual desde septiembre de 2024",
+   "resumen": "Fue la cuarta caída interanual seguida, sin variación frente a septiembre.",
+   "url": "http://www.eldestapeweb.com/economia/actividad-economica-cayo-1-8-octubre-indec-marco-peor-baja-interanual-septiembre-2024-20261221161925"
+  },
+  {
+   "fecha": "2026-12-19",
+   "fuente": "La Arena",
+   "titular": "Fuerte aumento del desempleo en todo el país",
+   "resumen": "La desocupación llegó a 8,3% en el tercer trimestre, 1,7 puntos más que un año antes.",
+   "url": "http://www.laarena.com.ar/la-pampa/fuerte-aumento-del-desempleo-en-todo-el-pais-202612190250"
+  },
+  {
+   "fecha": "2026-12-18",
+   "fuente": "Infobae",
+   "titular": "Tras un nuevo récord exportador, noviembre cerró con un superávit comercial de 3.259 millones de dólares",
+   "resumen": "Las exportaciones sumaron US$9.202 millones, 13,1% más que un año antes.",
+   "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/"
+  },
+  {
+   "fecha": "2026-12-17",
+   "fuente": "El Intransigente",
+   "titular": "Luis Caputo informó un superávit financiero de $33.148 millones en noviembre",
+   "resumen": "El superávit primario del mes fue de unos $2 billones; en 11 meses acumula cerca de 1,5% del PIB.",
+   "url": "https://elintransigente.com/2026/12/17/luis-caputo-informo-superavit-financiero-33-148-millones-noviembre/"
+  },
+  {
+   "fecha": "2026-12-16",
+   "fuente": "Misiones Online",
+   "titular": "El PBI cayó 1,6% en el tercer trimestre y se confirma que la Argentina entró en recesión técnica",
+   "resumen": "La inversión retrocedió 4,1% y las exportaciones 3,0% frente al trimestre anterior.",
+   "url": "https://misionesonline.net/2026/12/16/recesion-tecnica-argentina/"
+  },
+  {
+   "fecha": "2026-12-16",
+   "fuente": "Infobae",
+   "titular": "Inflación, actividad económica y equilibrio fiscal: las principales proyecciones del FMI para la Argentina en 2027",
+   "resumen": "El organismo prevé 3% de crecimiento y 20% de inflación en 2027.",
+   "url": "https://www.infobae.com/economia/2026/12/16/inflacion-actividad-economica-y-proyecciones-las-principales-proyecciones-del-fmi-para-la-argentina-en-2027/"
+  },
+  {
+   "fecha": "2026-12-15",
+   "fuente": "MDZ",
+   "titular": "El FMI aprobó la tercera revisión del acuerdo con la Argentina y girará US$900 millones al país",
+   "resumen": "El Directorio completó la revisión y habilitó el desembolso inmediato.",
+   "url": "https://www.mdzol.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-al-pais-2002467.html"
+  },
+  {
+   "fecha": "2026-12-15",
+   "fuente": "El Argentino",
+   "titular": "Bessent y Caputo confirmaron el swap y hablaron de la deuda de 2027",
+   "resumen": "La línea de US$20.000 millones con el Tesoro de EE. UU. se extiende un año.",
+   "url": "https://elargentino.com.ar/politica/15/12/2026/bessent-y-caputo-confirmaron-el-swap-y-hablaron-de-la-deuda-de-2027/"
+  }
+ ],
+ "agenda": [
+  {
+   "fecha": "2026-12-31",
+   "evento": "Vence la meta de reservas netas con el FMI (US$8.000 M)"
+  },
+  {
+   "fecha": "2027-01-01",
+   "evento": "Salario mínimo sube a $414.200",
+   "url": "https://www.examedia.com.ar/portada/post/88387048"
+  },
+  {
+   "fecha": "2027-01-09",
+   "evento": "Pago de Bonares y Globales (unos US$4.370 M)",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-argentina-y-habilito-un-desembolso-de-us900-millones/"
+  },
+  {
+   "fecha": "2027-01-13",
+   "evento": "INDEC: inflación de diciembre (una sola fuente)"
+  },
+  {
+   "fecha": "2027-01-25",
+   "evento": "INDEC: EMAE de noviembre (una sola fuente)"
+  },
+  {
+   "fecha": "2027-04",
+   "evento": "Vencen US$1.100 M: organismos y Bopreal",
+   "url": "https://www.ambito.com/economia/el-desafio-los-vencimientos-deuda-cuantos-dolares-tendra-que-conseguir-el-gobierno-mes-mes-2027-n6351216"
+  },
+  {
+   "fecha": "2027-07",
+   "evento": "Vencen US$6.010 M, el mes más pesado de 2027",
+   "url": "https://www.ambito.com/economia/el-desafio-los-vencimientos-deuda-cuantos-dolares-tendra-que-conseguir-el-gobierno-mes-mes-2027-n6351216"
+  }
+ ],
+ "hechos": [
+  {
+   "tema": "Recesión",
+   "hecho": "El PIB cayó 1,6% trimestral en el T3 2026, tras una baja de 1,0% en el T2, y 1,3% interanual. Los primeros nueve meses siguen 1% por encima de 2025.",
+   "url": "https://www.airedesantafe.com.ar/economia/el-indec-informo-que-el-pib-descendio-13-interanual-el-3-trimestre-2026-y-16-respecto-del-trimestre-anterior-n680401"
+  },
+  {
+   "tema": "Inversión",
+   "hecho": "La formación bruta de capital fijo cayó 11,3% interanual en el T3 2026 (estimación preliminar) y 4,1% frente al trimestre anterior.",
+   "url": "https://misionesonline.net/2026/12/16/recesion-tecnica-argentina/"
+  },
+  {
+   "tema": "Economía a dos velocidades",
+   "hecho": "En octubre, minas y canteras creció 11,5% interanual y hoteles y restaurantes 8,4%; comercio cayó 5,6% e industria 2,6%.",
+   "url": "https://www.rionegro.com.ar/economia/actividad-estancada-cayo-18-en-octubre-2026-y-no-hubo-rebote-mensual-tras-entrar-en-recesion-tecnica-4844490/"
+  },
+  {
+   "tema": "Empleo",
+   "hecho": "El desempleo llegó a 8,3% en el T3 2026, con 1,22 millones de desocupados. En los partidos del GBA es 10,2%; la informalidad alcanza al 44,1% de los ocupados.",
+   "url": "https://www.eldiarioar.com/economia/disparo-desempleo-8-3-hay-1-2-millones-desocupados_1_13747897.html"
+  },
+  {
+   "tema": "Inflación",
+   "hecho": "La inflación mensual bajó de 3,4% en marzo a 1,5% en noviembre. La interanual apenas se movió en 2026: entre 31,9% y 33,8%.",
+   "url": "https://inflacion.app/ipc/ipc-historico-mensual/"
+  },
+  {
+   "tema": "Pobreza",
+   "hecho": "La pobreza subió de 28,2% a 32,3% entre el S2 2025 y el S1 2026: 15,56 millones de personas. Entre menores de 18 años es 45,2%.",
+   "url": "https://www.infobae.com/economia/2026/09/24/la-pobreza-subio-al-323-en-el-primer-semestre-de-ano-y-afecto-a-155-millones-de-personas/"
+  },
+  {
+   "tema": "Medición de la pobreza",
+   "hecho": "El CEDLAS estima que entre el S2 2023 y el S1 2025 la pobreza bajó unos 2 puntos, no los 10 que muestra la serie oficial.",
+   "url": "https://www.cedlas.econo.unlp.edu.ar/wp/wp-content/uploads/doc_cedlas370.pdf"
+  },
+  {
+   "tema": "Comercio exterior",
+   "hecho": "El superávit de ene–nov 2026 fue de US$27.876 millones, casi el triple que un año antes (US$9.394 millones). Las exportaciones subieron 21,3% y las importaciones bajaron 2,2%.",
+   "url": "https://www.forbesargentina.com/money/la-argentina-acumulo-superavit-comercial-us-27876-millones-primeros-once-meses-ano-n104896"
+  },
+  {
+   "tema": "Precio, no volumen",
+   "hecho": "En noviembre las exportaciones crecieron 13,1% porque los precios subieron 24,1%; las cantidades cayeron 8,8%.",
+   "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/"
+  },
+  {
+   "tema": "Energía",
+   "hecho": "El saldo energético pasó de un déficit de US$4.359 millones en 2022 a un superávit de US$12.599 millones en ene–nov 2026.",
+   "url": "https://www.ambito.com/economia/la-balanza-energetica-tuvo-su-mejor-mes-2026-un-superavit-us1779-millones-noviembre-n6357672"
+  },
+  {
+   "tema": "Reservas",
+   "hecho": "El BCRA compró US$17.094 millones en 2026. Aun así, el FMI prevé que la cobertura cierre el año por debajo de 45% de su métrica ARA.",
+   "url": "https://www.infobae.com/economia/2026/12/16/reservas-riesgo-pais-y-un-nuevo-perdon-las-claves-para-entender-el-nuevo-reporte-del-fmi-sobre-la-economia-argentina/"
+  },
+  {
+   "tema": "Riesgo país",
+   "hecho": "Pasó de unos 403 puntos el 10 de julio a más de 1.000 a fines de noviembre y volvió a 791 el 21 de diciembre.",
+   "url": "https://www.baenegocios.com/finanzas/el-bcra-acelero-las-compras-de-dolares-y-las-reservas-superaron-los-usd-52-000-millones/"
+  },
+  {
+   "tema": "Fiscal",
+   "hecho": "El superávit primario de 11 meses, con criterio del FMI, suma $17,080 billones frente a una meta anual de $16,256 billones.",
+   "url": "https://lapostadiario.com/caputo-anuncio-superavit-record-en-noviembre-y-el-gobierno-ya-sobrecumple-la-meta-fiscal-con-el-fmi/"
+  },
+  {
+   "tema": "Presión del gasto",
+   "hecho": "En noviembre el gasto primario real creció 7,3% interanual y los ingresos 0,7%. En el año, los ingresos caen 2,9% real.",
+   "url": "https://www.newsdigitales.com/economia/352804-toto-caputo-abrio-la-billetera-en-noviembre-y-aun-asi-mostro-superavit/"
+  },
+  {
+   "tema": "Banda cambiaria",
+   "hecho": "El mayorista (1.628) está lejos del techo (2.018,66): tendría que subir 24% para tocarlo.",
+   "url": "https://dolarclaro.com/bandas-cambiarias/"
+  }
+ ],
+ "dudas": [
+  "Sin dato observado: tasa de política, cuenta corriente y expectativa de inflación a 12 meses.",
+  "Series no logradas: dólar anual, tasa de política anual, decisiones de tasa y deuda pública anual en % del PIB. Reservas, exportaciones, importaciones y resultado fiscal anuales tienen huecos grandes.",
+  "Riesgo país del 21-dic: 791 (BAE, El Tribuno), 785 (Infobae) o 793 (El Esquiú).",
+  "Reservas netas: 11.837 M sale de una sola fuente que no identifica a la consultora. No confundir con la acumulación que mide el FMI (7.300 M a fin de noviembre).",
+  "Meta de reservas del FMI: las notas discrepan sobre si ya se cumplió con el desembolso de diciembre.",
+  "Vencimientos de 2027: de unos 25.000 a 28.411 M según se incluyan organismos, FMI, Bopreal y tenedores públicos.",
+  "Resultado fiscal y primario de 2026: acumulado de 11 meses. Diciembre suele ser deficitario, así que el cierre anual puede ser menor.",
+  "Núcleo interanual (29,2%): una sola fuente.",
+  "PIB interanual de T1 y T2 2026: 2,4% y 1,9% (revisado, una fuente) frente a 2,3% y 2,0% (primera publicación).",
+  "Proyecciones de Banco Mundial, OCDE y CEPAL: no aparecieron. Tampoco el monto total del acuerdo con el FMI ni el historial de calificaciones 2015–2025.",
+  "Fechas del INDEC de enero de 2027: un solo calendario no oficial.",
+  "Fecha de la mejora de Fitch (5-may-2026): deducida de «el martes por la noche» en una nota del 7 de mayo.",
+  "Inflación 2015–2016: no se buscó una fuente alternativa al FMI para el vacío estadístico."
+ ]
+}

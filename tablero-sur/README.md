@@ -1,0 +1,63 @@
+# Tablero Sur · Paraguay, Argentina y Brasil
+
+Tres economías con el mismo sistema: coyuntura, series históricas, comparación regional y análisis
+propio de cada país. Cada pestaña abre con su conclusión y debajo muestra los gráficos que la sostienen.
+
+Comparte el diseño **«tinta sobre papel»** de los tableros URU, BOL e INT: una sola tinta, sin cajas,
+y color sólo cuando significa algo (azul = favorable, naranja = desfavorable; en líneas, ocre, azul y
+negro identifican a Paraguay, Argentina y Brasil).
+
+## Arranque
+
+```bash
+npm install
+npm run dev        # http://localhost:5190
+npm run build      # revisa tipos y deja la versión estática en dist/
+npm run verificar  # paneles, fuentes, y series que coinciden con sus indicadores
+```
+
+No necesita backend: los datos viajan en `src/datos/`. `dist/` usa rutas relativas y sirve desde
+cualquier carpeta o alojamiento estático.
+
+## Qué hay
+
+| Pestaña | Contenido |
+|---|---|
+| **Resumen** | Conclusión, siete cifras, gráfico central, semáforo de ocho dimensiones, noticias y agenda |
+| **Precios y tasas · Actividad · Fiscal y deuda · Externo** | Coyuntura e historia de cada tema; Fiscal incluye un simulador de deuda a diez años |
+| **Propia de cada país** | Paraguay: *Ueno, agro y crédito*. Argentina: *Cambio y reservas*. Brasil: *Selic y deuda* |
+| **Comparar** | Seis indicadores de tres países, ranking de nueve por año, semáforo y riesgo país |
+| **Análisis** | Trayectoria crecimiento–inflación, pronósticos por fuente, desvíos frente a su historia, riesgos y escenarios |
+| **Histórico** | Tabla año por año desde 2015 y nueve series largas |
+| **Biblioteca** | Todos los gráficos con búsqueda, tabla, CSV, lectura y fuente |
+
+Atajos: `P` `A` `B` país · `1`–`8`, `H`, `0` pestañas · `/` buscar · `N` nota imprimible · `F` fuentes · `D` tema.
+Enlace directo: `#arg/fiscal`.
+
+## Datos: de dónde salen y qué límites tienen
+
+- **Series anuales comparables**: FMI, World Economic Outlook de octubre de 2026 (2015–2031).
+- **Tasas de política**: BIS para Argentina y Brasil; decisiones del BCP para Paraguay.
+- **Coyuntura nacional**: INDEC, BCRA, Ministerio de Economía; IBGE, Banco Central do Brasil, Secex, IFI;
+  BCP, MEF, INE y Capeco. **Estas cifras se tomaron de resúmenes de búsqueda y prensa económica, sin poder
+  abrir cada publicación.** El enlace de cada una lleva a la fuente: conviene abrirla antes de citarla.
+- Los meses sin dato confirmado quedan como hueco en el gráfico; no se interpolan.
+- `*` marca un período incompleto (por ejemplo, `’26*` = enero–noviembre) o una proyección.
+- La deuda de Brasil aparece con dos definiciones: 83,7% del PIB (Banco Central) y 97% (FMI, más amplia).
+- Las **probabilidades de los escenarios** y los cortes del **semáforo** son criterio del tablero, no una
+  estimación estadística. Los cortes son iguales para los tres países y se leen en cada gráfico.
+- Lo que no se pudo confirmar está listado por país en **Fuentes** (`F`).
+
+`npm run datos` actualiza las series del FMI y agrega historia larga del Banco Mundial y del Banco Central
+do Brasil; requiere salida a internet hacia esos sitios.
+
+## Estructura
+
+```
+src/datos/*.json     cifras con fuente, enlace, período y nota
+src/paises/*.ts      pestañas, conclusiones, lecturas, riesgos y escenarios de cada país
+src/catalogo.ts      un solo catálogo de gráficos alimenta pestañas, biblioteca y visor
+src/propios.ts       gráficos que sólo tiene un país (banda cambiaria, Ueno, motores de la deuda…)
+src/viz/             formas gráficas en SVG con d3
+scripts/             actualización y verificación
+```
